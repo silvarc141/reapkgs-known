@@ -1,4 +1,172 @@
 {
+  "AB Comparison - 1INnOUT Stereo.jsfx": {
+    "latest": [
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/AB Comparison - 1INnOUT Stereo.jsfx",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/dceb56a072678f61ae6a4b6f869c9e57de8d5563/JSFX/Audio/AB%20Comparison%20-%201INnOUT%20Stereo.jsfx",
+        "sha256": "028wsp1gx29vk8b088c9p3m2v19k8hympjw359hj0mrlac80h0az"
+      }
+    ],
+    "1.2": [
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/AB Comparison - 1INnOUT Stereo.jsfx",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/dceb56a072678f61ae6a4b6f869c9e57de8d5563/JSFX/Audio/AB%20Comparison%20-%201INnOUT%20Stereo.jsfx",
+        "sha256": "028wsp1gx29vk8b088c9p3m2v19k8hympjw359hj0mrlac80h0az"
+      }
+    ]
+  },
+  "RCNoiseBuzz.jsfx": {
+    "latest": [
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCNoiseBuzz.jsfx",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/816dd1874831b2dc6b0ded3a6e6edf670973d0ed/JSFX/Audio/RCNoiseBuzz.jsfx",
+        "sha256": "15m36z224574pszjm5mkfrm8zsk15in9b8w2nzcvcj14zrx1y1m6"
+      }
+    ],
+    "1.3": [
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCNoiseBuzz.jsfx",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/816dd1874831b2dc6b0ded3a6e6edf670973d0ed/JSFX/Audio/RCNoiseBuzz.jsfx",
+        "sha256": "15m36z224574pszjm5mkfrm8zsk15in9b8w2nzcvcj14zrx1y1m6"
+      }
+    ],
+    "1.1": [
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCNoiseBuzz.jsfx",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/dceb56a072678f61ae6a4b6f869c9e57de8d5563/JSFX/Audio/RCNoiseBuzz.jsfx",
+        "sha256": "1d94izbhy8h1gxh2ahshpwz0mnd0k4na5xn0vqzfkwjqm9maqhls"
+      }
+    ]
+  },
+  "AB Comparison.jsfx": {
+    "latest": [
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/AB Comparison.jsfx",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/225dcb55a806ad1775d90a767f9edae92d7100ce/JSFX/Audio/AB%20Comparison.jsfx",
+        "sha256": "042nxawm9acpdkj5wd94kfbr8ghp3j1llbi46374w0a3hqwqv52m"
+      }
+    ],
+    "1.1": [
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/AB Comparison.jsfx",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/225dcb55a806ad1775d90a767f9edae92d7100ce/JSFX/Audio/AB%20Comparison.jsfx",
+        "sha256": "042nxawm9acpdkj5wd94kfbr8ghp3j1llbi46374w0a3hqwqv52m"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/AB Comparison.jsfx",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/6c435acc784b9ed67a126ba2701493b11679a95c/JSFX/Audio/AB%20Comparison.jsfx",
+        "sha256": "14y3cg6355cw31kkqw9j16426lvwy91p5ranv6r2lnwxqan3mf6v"
+      }
+    ]
+  },
+  "RCEveryGain.jsfx": {
+    "latest": [
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCEveryGain.jsfx",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/dc233c3cf6fd00e5e492a848c637b095a8634d5d/JSFX/Audio/RCEveryGain.jsfx",
+        "sha256": "0dpz8384mn2a9rsgl8pl9bbhdpd7c5mqc17yjlh24fx32nd4a698"
+      }
+    ],
+    "1.5": [
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCEveryGain.jsfx",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/dc233c3cf6fd00e5e492a848c637b095a8634d5d/JSFX/Audio/RCEveryGain.jsfx",
+        "sha256": "0dpz8384mn2a9rsgl8pl9bbhdpd7c5mqc17yjlh24fx32nd4a698"
+      }
+    ]
+  },
+  "RCInflator.jsfx": {
+    "latest": [
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCInflator.jsfx",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/3da5db2a1c1d27ccf19c64dfd2d3fc9fbe39285e/JSFX/Audio/RCInflator.jsfx",
+        "sha256": "09z97i4my6260dynilry40462ld0mrsdb3dw90akpdvv58hi1p1d"
+      }
+    ],
+    "0.6": [
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCInflator.jsfx",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/3da5db2a1c1d27ccf19c64dfd2d3fc9fbe39285e/JSFX/Audio/RCInflator.jsfx",
+        "sha256": "09z97i4my6260dynilry40462ld0mrsdb3dw90akpdvv58hi1p1d"
+      }
+    ],
+    "0.5.4": [
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCInflator.jsfx",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/9133c2ae55d7482e15472352b74c745651a2ad86/JSFX/Audio/RCInflator.jsfx",
+        "sha256": "0bgbgx737dqlmxwb9rs3msfdg81sawy7hrwjwf6pkh8nzzx8xp4y"
+      }
+    ],
+    "0.5.3": [
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCInflator.jsfx",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/ae468ad9e84da8e3720ac0903f4de4b2b09f97d4/JSFX/Audio/RCInflator.jsfx",
+        "sha256": "0rgwrvnjn6nfqhwbvyhwabkizf5hnc5pilphij2fknj819jdhfvb"
+      }
+    ],
+    "0.5.2": [
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCInflator.jsfx",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/544e82e87f5c70c0d3869da3df2764833f7e0dee/JSFX/Audio/RCInflator.jsfx",
+        "sha256": "1dlpbb8vcjwaa3bs78k9mb9lm5ighpmvijkqdb90nz6sb2gz2w1w"
+      }
+    ],
+    "0.4": [
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCInflator.jsfx",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/4568b3f76dd97aa687a5ef49d2b8a1ec459d4279/JSFX/Audio/RCInflator.jsfx",
+        "sha256": "0bfkf39c2am6zm2hwmg88nm1ai82wvw0nslb3apkddn3dadid8j0"
+      }
+    ],
+    "0.2": [
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCInflator.jsfx",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/d40d6a97a31250efee6b182e38ad1f74c80d3669/JSFX/Audio/RCInflator.jsfx",
+        "sha256": "12yj4fwcb8084f9fw09rqqqp4da9s1h9488ics2hdc2z622ny56q"
+      }
+    ]
+  },
+  "NoiseBuzz.jsfx": {
+    "latest": [
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/NoiseBuzz.jsfx",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/6f8b317f9082e6e7313ad3f8c5050357279c6584/JSFX/Audio/NoiseBuzz.jsfx",
+        "sha256": "19an4vhyz5s3xvhqi9jdrhnxpbkdmng5q3p89dgfl6y7h49qah3z"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/NoiseBuzz.jsfx",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/6f8b317f9082e6e7313ad3f8c5050357279c6584/JSFX/Audio/NoiseBuzz.jsfx",
+        "sha256": "19an4vhyz5s3xvhqi9jdrhnxpbkdmng5q3p89dgfl6y7h49qah3z"
+      }
+    ]
+  },
+  "RCBitRangeGain.jsfx": {
+    "latest": [
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBitRangeGain.jsfx",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/bbea8c94c1061da0c55576e83dcc45338d78cc67/JSFX/Audio/RCBitRangeGain.jsfx",
+        "sha256": "1cfarlllg540119qkapy6vmw6zkk50j4ds71lqy6bsisy3iqnag1"
+      }
+    ],
+    "1.3": [
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBitRangeGain.jsfx",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/bbea8c94c1061da0c55576e83dcc45338d78cc67/JSFX/Audio/RCBitRangeGain.jsfx",
+        "sha256": "1cfarlllg540119qkapy6vmw6zkk50j4ds71lqy6bsisy3iqnag1"
+      }
+    ],
+    "1.1": [
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBitRangeGain.jsfx",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/3ec444f25cef1206d09bff82bbe48200da3ddb71/JSFX/Audio/RCBitRangeGain.jsfx",
+        "sha256": "1v8lzgrj7fmhrfypblihsbsakrj9fvp38mxwfqcbxzqblvy8qxjk"
+      }
+    ]
+  },
   "RCAutoPanner.jsfx": {
     "latest": [
       {
@@ -15,6 +183,382 @@
       }
     ]
   },
+  "RCBassAmp.jsfx": {
+    "latest": [
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/RCBassAmp.jsfx",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/RCBassAmp.jsfx",
+        "sha256": "1a4sdyhi2gaia5sibw2928r09pj9pn75gxrg0h3nbgq83awngnq3"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/acoustic_common.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/acoustic_common.jsfx-inc",
+        "sha256": "0f70h6fxgnkf3ac6ka839980d515dz2isvzx9bj1b9745jhgazs1"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/cabinet.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/cabinet.jsfx-inc",
+        "sha256": "1ckrjav20gcv6h3pdmf67hw0d0dwb77kjc98ls0sahawjzc3wjvs"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/clean_low.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/clean_low.jsfx-inc",
+        "sha256": "15gqs804px26zn1sg1ak3j3f0k3dj3gsqyl5d3qj08w3sq94rg16"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/compressor.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/compressor.jsfx-inc",
+        "sha256": "0pz5gm5lkccfa7d62x9ix6c8ddcm8xd7znxcgra025w54w0ayq55"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/compressor_buttercomp2.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/compressor_buttercomp2.jsfx-inc",
+        "sha256": "0asniyz98j2hc3xkqjwihvkqcxlm5y1p4nlwhy0963zwmwqj2a9d"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/compressor_common.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/compressor_common.jsfx-inc",
+        "sha256": "1brbjssvabddsdhdq02jan3dcy4fswbd3xp3srvdjjqh9p02khrh"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/compressor_makeup.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/compressor_makeup.jsfx-inc",
+        "sha256": "13dz0dr02az2vjk3dyp41gxb18szgr1zwx7vl4zw81ngdi15mgp3"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/compressor_opto.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/compressor_opto.jsfx-inc",
+        "sha256": "1l8ww09ys00z3nyvpxv63v1xzj0lxhdpv71y5lrfcwgsdss1fav4"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/compressor_purestsquish.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/compressor_purestsquish.jsfx-inc",
+        "sha256": "0ia02g80abr6aphlaryzwskpr9s99ka3jrbzr4zwdmgvrdfhyvwd"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/gate.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/gate.jsfx-inc",
+        "sha256": "12vax0ls0zd0cxw902yf9kaxf8ggcnn2a4qa2zryhy3mpg05pk6v"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/gate_gatelope.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/gate_gatelope.jsfx-inc",
+        "sha256": "0j77frjjwi0bmnc2k8j1zm4ynqgvjk8sns97wmk2pi0s7ii6vhw5"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/gate_softgate.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/gate_softgate.jsfx-inc",
+        "sha256": "1bqadj3znc0ah2izb2nxp0wfzd69q6hixsxfky5bh4hx6fw2z1ll"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/gate_standard.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/gate_standard.jsfx-inc",
+        "sha256": "0jclp2bb4lrlijxh97dia272m7sdnz931hmyxi9jr2gdnf7d5vff"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/global.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/global.jsfx-inc",
+        "sha256": "0azz44dvmzl2xl6byjj4r2caxyqaaivqkxcqic584sd0lxncmlh2"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/input_filters.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/input_filters.jsfx-inc",
+        "sha256": "0qls5i6iz6i2appgg95nys5i5r1sfn24xksij32hggcii1flndid"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/input_hpf.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/input_hpf.jsfx-inc",
+        "sha256": "0f5067rnaizld4q1c86hsklgpb3gaiadi2kyza1j22a82y7l31sq"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/input_lpf.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/input_lpf.jsfx-inc",
+        "sha256": "0x3rcsbqb7p1c3d6jbqlm2rzqkswrrydp14hbhr8wya8zj51f5lm"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/microphone.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/microphone.jsfx-inc",
+        "sha256": "1gfy02aby4nixp47afb9wc5wqfqxfwayiz4dnqlbgcm2slibqxvn"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/microphones.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/microphones.jsfx-inc",
+        "sha256": "0cxcjg1fkkb0yjqhl49wci4gsnmbx0i5ldr1s3h63avxn9igh0q7"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/post_eq.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/post_eq.jsfx-inc",
+        "sha256": "10c5illy1zypzykfv56c4nyrjba999cn1y2ymq8grw0shsldwfmd"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/post_eq_pear.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/post_eq_pear.jsfx-inc",
+        "sha256": "084i2bh0jxjy6wsdp6ma6s247mhrk44ljadkvzn7kyjd3indapk4"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/post_eq_standard.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/post_eq_standard.jsfx-inc",
+        "sha256": "15aimx9y62jhbfaw1dsy930swq8cndjxlrx557xwypf6sxpaxmf2"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/power_amp.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/power_amp.jsfx-inc",
+        "sha256": "1jd14pl2j15qdf1161m8c2zll9zhgp0yj95xxblijassbv29x4wf"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/pre_eq.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/pre_eq.jsfx-inc",
+        "sha256": "16llnxj0v418dxsdc93l523v84xymhcm3acvyrm0icgf56slcly0"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/pre_eq_baxandall.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/pre_eq_baxandall.jsfx-inc",
+        "sha256": "02ryrm9az76gcq5mlxa87q41z0vh23phfbs5hhlp15par15z7ri9"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/pre_eq_common.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/pre_eq_common.jsfx-inc",
+        "sha256": "1qfv116d110jhh46zrkwq3cs1yy0klrilxw6s8k4pnwd3xvlaasv"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/pre_eq_parametric.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/pre_eq_parametric.jsfx-inc",
+        "sha256": "0x6cap0mrc7al8nk33z91zv8s1gc5q406k9x7hig9xxx6akb8mm0"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/pre_eq_smooth.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/pre_eq_smooth.jsfx-inc",
+        "sha256": "11a7m73c037hi71r0r5ahf880y959d1gybxabf5lwj6gmnsbqywg"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/preamp.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/preamp.jsfx-inc",
+        "sha256": "19i908s6f0g5bq5c98jk7iahldqa1f5gaiwwlxibm51r9a92hl85"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/preamp_bassdrive.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/preamp_bassdrive.jsfx-inc",
+        "sha256": "0pn83fxpiqp8d0h884sycsyv72bvq7q7ad25dpplmwp2zz2ff4df"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/preamp_drive.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/preamp_drive.jsfx-inc",
+        "sha256": "1nmh5c0mqmbwb2whdljg1kny2gkazfil3dcv5cms6kbbi5nsxnhx"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/preamp_tunable.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/preamp_tunable.jsfx-inc",
+        "sha256": "172vgg9qcdp2ddgjc4q5jhn5maqzrg1488gly8x0072fb28kzc35"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/speaker.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/speaker.jsfx-inc",
+        "sha256": "0jnq0bh0r160mia4wbfaxwyfk2hnnx2wv47kalrgww03jksr8f9y"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/split_common.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/split_common.jsfx-inc",
+        "sha256": "087a04vin85wqrwnxg918ys11vkw3my73ag1zcix7kqbal1k6bxp"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/stereo_width.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/stereo_width.jsfx-inc",
+        "sha256": "0x4ji9cr7blij857qh61q513lna2mk1kz5q8n9cgp2b1zxgrx1m4"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/visibility.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/visibility.jsfx-inc",
+        "sha256": "1a8r26zy3w3yagfkjb7lm4v5jkxcf3c3pf3jiqgkzclf67l47lhp"
+      }
+    ],
+    "0.1.0": [
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/RCBassAmp.jsfx",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/RCBassAmp.jsfx",
+        "sha256": "1a4sdyhi2gaia5sibw2928r09pj9pn75gxrg0h3nbgq83awngnq3"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/acoustic_common.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/acoustic_common.jsfx-inc",
+        "sha256": "0f70h6fxgnkf3ac6ka839980d515dz2isvzx9bj1b9745jhgazs1"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/cabinet.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/cabinet.jsfx-inc",
+        "sha256": "1ckrjav20gcv6h3pdmf67hw0d0dwb77kjc98ls0sahawjzc3wjvs"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/clean_low.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/clean_low.jsfx-inc",
+        "sha256": "15gqs804px26zn1sg1ak3j3f0k3dj3gsqyl5d3qj08w3sq94rg16"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/compressor.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/compressor.jsfx-inc",
+        "sha256": "0pz5gm5lkccfa7d62x9ix6c8ddcm8xd7znxcgra025w54w0ayq55"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/compressor_buttercomp2.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/compressor_buttercomp2.jsfx-inc",
+        "sha256": "0asniyz98j2hc3xkqjwihvkqcxlm5y1p4nlwhy0963zwmwqj2a9d"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/compressor_common.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/compressor_common.jsfx-inc",
+        "sha256": "1brbjssvabddsdhdq02jan3dcy4fswbd3xp3srvdjjqh9p02khrh"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/compressor_makeup.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/compressor_makeup.jsfx-inc",
+        "sha256": "13dz0dr02az2vjk3dyp41gxb18szgr1zwx7vl4zw81ngdi15mgp3"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/compressor_opto.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/compressor_opto.jsfx-inc",
+        "sha256": "1l8ww09ys00z3nyvpxv63v1xzj0lxhdpv71y5lrfcwgsdss1fav4"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/compressor_purestsquish.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/compressor_purestsquish.jsfx-inc",
+        "sha256": "0ia02g80abr6aphlaryzwskpr9s99ka3jrbzr4zwdmgvrdfhyvwd"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/gate.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/gate.jsfx-inc",
+        "sha256": "12vax0ls0zd0cxw902yf9kaxf8ggcnn2a4qa2zryhy3mpg05pk6v"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/gate_gatelope.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/gate_gatelope.jsfx-inc",
+        "sha256": "0j77frjjwi0bmnc2k8j1zm4ynqgvjk8sns97wmk2pi0s7ii6vhw5"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/gate_softgate.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/gate_softgate.jsfx-inc",
+        "sha256": "1bqadj3znc0ah2izb2nxp0wfzd69q6hixsxfky5bh4hx6fw2z1ll"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/gate_standard.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/gate_standard.jsfx-inc",
+        "sha256": "0jclp2bb4lrlijxh97dia272m7sdnz931hmyxi9jr2gdnf7d5vff"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/global.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/global.jsfx-inc",
+        "sha256": "0azz44dvmzl2xl6byjj4r2caxyqaaivqkxcqic584sd0lxncmlh2"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/input_filters.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/input_filters.jsfx-inc",
+        "sha256": "0qls5i6iz6i2appgg95nys5i5r1sfn24xksij32hggcii1flndid"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/input_hpf.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/input_hpf.jsfx-inc",
+        "sha256": "0f5067rnaizld4q1c86hsklgpb3gaiadi2kyza1j22a82y7l31sq"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/input_lpf.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/input_lpf.jsfx-inc",
+        "sha256": "0x3rcsbqb7p1c3d6jbqlm2rzqkswrrydp14hbhr8wya8zj51f5lm"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/microphone.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/microphone.jsfx-inc",
+        "sha256": "1gfy02aby4nixp47afb9wc5wqfqxfwayiz4dnqlbgcm2slibqxvn"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/microphones.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/microphones.jsfx-inc",
+        "sha256": "0cxcjg1fkkb0yjqhl49wci4gsnmbx0i5ldr1s3h63avxn9igh0q7"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/post_eq.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/post_eq.jsfx-inc",
+        "sha256": "10c5illy1zypzykfv56c4nyrjba999cn1y2ymq8grw0shsldwfmd"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/post_eq_pear.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/post_eq_pear.jsfx-inc",
+        "sha256": "084i2bh0jxjy6wsdp6ma6s247mhrk44ljadkvzn7kyjd3indapk4"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/post_eq_standard.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/post_eq_standard.jsfx-inc",
+        "sha256": "15aimx9y62jhbfaw1dsy930swq8cndjxlrx557xwypf6sxpaxmf2"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/power_amp.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/power_amp.jsfx-inc",
+        "sha256": "1jd14pl2j15qdf1161m8c2zll9zhgp0yj95xxblijassbv29x4wf"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/pre_eq.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/pre_eq.jsfx-inc",
+        "sha256": "16llnxj0v418dxsdc93l523v84xymhcm3acvyrm0icgf56slcly0"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/pre_eq_baxandall.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/pre_eq_baxandall.jsfx-inc",
+        "sha256": "02ryrm9az76gcq5mlxa87q41z0vh23phfbs5hhlp15par15z7ri9"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/pre_eq_common.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/pre_eq_common.jsfx-inc",
+        "sha256": "1qfv116d110jhh46zrkwq3cs1yy0klrilxw6s8k4pnwd3xvlaasv"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/pre_eq_parametric.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/pre_eq_parametric.jsfx-inc",
+        "sha256": "0x6cap0mrc7al8nk33z91zv8s1gc5q406k9x7hig9xxx6akb8mm0"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/pre_eq_smooth.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/pre_eq_smooth.jsfx-inc",
+        "sha256": "11a7m73c037hi71r0r5ahf880y959d1gybxabf5lwj6gmnsbqywg"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/preamp.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/preamp.jsfx-inc",
+        "sha256": "19i908s6f0g5bq5c98jk7iahldqa1f5gaiwwlxibm51r9a92hl85"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/preamp_bassdrive.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/preamp_bassdrive.jsfx-inc",
+        "sha256": "0pn83fxpiqp8d0h884sycsyv72bvq7q7ad25dpplmwp2zz2ff4df"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/preamp_drive.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/preamp_drive.jsfx-inc",
+        "sha256": "1nmh5c0mqmbwb2whdljg1kny2gkazfil3dcv5cms6kbbi5nsxnhx"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/preamp_tunable.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/preamp_tunable.jsfx-inc",
+        "sha256": "172vgg9qcdp2ddgjc4q5jhn5maqzrg1488gly8x0072fb28kzc35"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/speaker.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/speaker.jsfx-inc",
+        "sha256": "0jnq0bh0r160mia4wbfaxwyfk2hnnx2wv47kalrgww03jksr8f9y"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/split_common.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/split_common.jsfx-inc",
+        "sha256": "087a04vin85wqrwnxg918ys11vkw3my73ag1zcix7kqbal1k6bxp"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/stereo_width.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/stereo_width.jsfx-inc",
+        "sha256": "0x4ji9cr7blij857qh61q513lna2mk1kz5q8n9cgp2b1zxgrx1m4"
+      },
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBassAmp/modules/visibility.jsfx-inc",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/fbf9f0c86556f1ed42ca79d90d1aa33a9d7f1a8c/JSFX/Audio/RCBassAmp/modules/visibility.jsfx-inc",
+        "sha256": "1a8r26zy3w3yagfkjb7lm4v5jkxcf3c3pf3jiqgkzclf67l47lhp"
+      }
+    ]
+  },
   "RCJacH_Generate LRC Lyrics and Export to Clipboard.lua": {
     "latest": [
       {
@@ -28,38 +572,6 @@
         "path": "Scripts/RCJacH Scripts/Various/RCJacH_Generate LRC Lyrics and Export to Clipboard.lua",
         "url": "https://github.com/RCJacH/ReaScripts/raw/3ce64f2d072f75d0ab9a3681c71fff9f46dc2966/Various/RCJacH_Generate%20LRC%20Lyrics%20and%20Export%20to%20Clipboard.lua",
         "sha256": "011qwpcck95a2fzaqblzxsb1s4x4xjvkflx0bry7gbkkrslli64l"
-      }
-    ]
-  },
-  "RCJacH_Glue Selected Items Preserve First Item Name.lua": {
-    "latest": [
-      {
-        "path": "Scripts/RCJacH Scripts/Item Editing/RCJacH_Glue Selected Items Preserve First Item Name.lua",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/3ce64f2d072f75d0ab9a3681c71fff9f46dc2966/Item%20Editing/RCJacH_Glue%20Selected%20Items%20Preserve%20First%20Item%20Name.lua",
-        "sha256": "1pw43iqrj2kz5992m4xhfni4j0kpjfmhx6w5syrb10jsnvmbsd99"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/RCJacH Scripts/Item Editing/RCJacH_Glue Selected Items Preserve First Item Name.lua",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/3ce64f2d072f75d0ab9a3681c71fff9f46dc2966/Item%20Editing/RCJacH_Glue%20Selected%20Items%20Preserve%20First%20Item%20Name.lua",
-        "sha256": "1pw43iqrj2kz5992m4xhfni4j0kpjfmhx6w5syrb10jsnvmbsd99"
-      }
-    ]
-  },
-  "RCJacH_Delete content under mouse (contextual).lua": {
-    "latest": [
-      {
-        "path": "Scripts/RCJacH Scripts/Item Editing/RCJacH_Delete content under mouse (contextual).lua",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/3ce64f2d072f75d0ab9a3681c71fff9f46dc2966/Item%20Editing/RCJacH_Delete%20content%20under%20mouse%20(contextual).lua",
-        "sha256": "035ymva7qpahfsvx8kgilnrgyandr61kl42gfrqgd5f9nvsa0ax5"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/RCJacH Scripts/Item Editing/RCJacH_Delete content under mouse (contextual).lua",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/3ce64f2d072f75d0ab9a3681c71fff9f46dc2966/Item%20Editing/RCJacH_Delete%20content%20under%20mouse%20(contextual).lua",
-        "sha256": "035ymva7qpahfsvx8kgilnrgyandr61kl42gfrqgd5f9nvsa0ax5"
       }
     ]
   },
@@ -111,6 +623,38 @@
       }
     ]
   },
+  "RCJacH_Delete content under mouse (contextual).lua": {
+    "latest": [
+      {
+        "path": "Scripts/RCJacH Scripts/Item Editing/RCJacH_Delete content under mouse (contextual).lua",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/3ce64f2d072f75d0ab9a3681c71fff9f46dc2966/Item%20Editing/RCJacH_Delete%20content%20under%20mouse%20(contextual).lua",
+        "sha256": "035ymva7qpahfsvx8kgilnrgyandr61kl42gfrqgd5f9nvsa0ax5"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/RCJacH Scripts/Item Editing/RCJacH_Delete content under mouse (contextual).lua",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/3ce64f2d072f75d0ab9a3681c71fff9f46dc2966/Item%20Editing/RCJacH_Delete%20content%20under%20mouse%20(contextual).lua",
+        "sha256": "035ymva7qpahfsvx8kgilnrgyandr61kl42gfrqgd5f9nvsa0ax5"
+      }
+    ]
+  },
+  "RCJacH_Glue Selected Items Preserve First Item Name.lua": {
+    "latest": [
+      {
+        "path": "Scripts/RCJacH Scripts/Item Editing/RCJacH_Glue Selected Items Preserve First Item Name.lua",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/3ce64f2d072f75d0ab9a3681c71fff9f46dc2966/Item%20Editing/RCJacH_Glue%20Selected%20Items%20Preserve%20First%20Item%20Name.lua",
+        "sha256": "1pw43iqrj2kz5992m4xhfni4j0kpjfmhx6w5syrb10jsnvmbsd99"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/RCJacH Scripts/Item Editing/RCJacH_Glue Selected Items Preserve First Item Name.lua",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/3ce64f2d072f75d0ab9a3681c71fff9f46dc2966/Item%20Editing/RCJacH_Glue%20Selected%20Items%20Preserve%20First%20Item%20Name.lua",
+        "sha256": "1pw43iqrj2kz5992m4xhfni4j0kpjfmhx6w5syrb10jsnvmbsd99"
+      }
+    ]
+  },
   "RCJacH_Spread Items Horizontally.lua": {
     "latest": [
       {
@@ -127,19 +671,51 @@
       }
     ]
   },
-  "RCJacH_MIDI Humanizer.lua": {
+  "RCJacH_Set Airwindows Console TrackFX Pin Mapping.lua": {
     "latest": [
       {
-        "path": "Scripts/RCJacH Scripts/MIDI Editor/RCJacH_MIDI Humanizer.lua",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/6b39571436e61e0abb55612f15e417970fc480ed/MIDI%20Editor/RCJacH_MIDI%20Humanizer.lua",
-        "sha256": "09ndxg8dd06n98psh9scdl9y6qzqai4qb51iihg8qyi8xr9yzacm"
+        "path": "Scripts/RCJacH Scripts/Templating/RCJacH_Set Airwindows Console TrackFX Pin Mapping.lua",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/3ce64f2d072f75d0ab9a3681c71fff9f46dc2966/Templating/RCJacH_Set%20Airwindows%20Console%20TrackFX%20Pin%20Mapping.lua",
+        "sha256": "1xn757y6d4rc5f997ir8b7ilapy2x1ki7sa9q6c7m6ay05mjdd4k"
       }
     ],
-    "0.1": [
+    "1.0a": [
       {
-        "path": "Scripts/RCJacH Scripts/MIDI Editor/RCJacH_MIDI Humanizer.lua",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/6b39571436e61e0abb55612f15e417970fc480ed/MIDI%20Editor/RCJacH_MIDI%20Humanizer.lua",
-        "sha256": "09ndxg8dd06n98psh9scdl9y6qzqai4qb51iihg8qyi8xr9yzacm"
+        "path": "Scripts/RCJacH Scripts/Templating/RCJacH_Set Airwindows Console TrackFX Pin Mapping.lua",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/3ce64f2d072f75d0ab9a3681c71fff9f46dc2966/Templating/RCJacH_Set%20Airwindows%20Console%20TrackFX%20Pin%20Mapping.lua",
+        "sha256": "1xn757y6d4rc5f997ir8b7ilapy2x1ki7sa9q6c7m6ay05mjdd4k"
+      }
+    ]
+  },
+  "RCJacH_Set Parent Send Channel Offset of Selected Tracks.lua": {
+    "latest": [
+      {
+        "path": "Scripts/RCJacH Scripts/Track Properties/RCJacH_Set Parent Send Channel Offset of Selected Tracks.lua",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/3ce64f2d072f75d0ab9a3681c71fff9f46dc2966/Track%20Properties/RCJacH_Set%20Parent%20Send%20Channel%20Offset%20of%20Selected%20Tracks.lua",
+        "sha256": "1vxryk7c335gvp32aq641x12zpbjnpx9ly3yahnizpxwf87863q3"
+      }
+    ],
+    "1.0a": [
+      {
+        "path": "Scripts/RCJacH Scripts/Track Properties/RCJacH_Set Parent Send Channel Offset of Selected Tracks.lua",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/3ce64f2d072f75d0ab9a3681c71fff9f46dc2966/Track%20Properties/RCJacH_Set%20Parent%20Send%20Channel%20Offset%20of%20Selected%20Tracks.lua",
+        "sha256": "1vxryk7c335gvp32aq641x12zpbjnpx9ly3yahnizpxwf87863q3"
+      }
+    ]
+  },
+  "RCJacH_Set Parent Send Channel Offset to Sequentially Stereos for Selected Tracks.lua": {
+    "latest": [
+      {
+        "path": "Scripts/RCJacH Scripts/Track Properties/RCJacH_Set Parent Send Channel Offset to Sequentially Stereos for Selected Tracks.lua",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/3ce64f2d072f75d0ab9a3681c71fff9f46dc2966/Track%20Properties/RCJacH_Set%20Parent%20Send%20Channel%20Offset%20to%20Sequentially%20Stereos%20for%20Selected%20Tracks.lua",
+        "sha256": "166cpp5bimkqw05wpif1x5wf0bnmc3wxd507ahjmxqmkm05asb1f"
+      }
+    ],
+    "1.0a": [
+      {
+        "path": "Scripts/RCJacH Scripts/Track Properties/RCJacH_Set Parent Send Channel Offset to Sequentially Stereos for Selected Tracks.lua",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/3ce64f2d072f75d0ab9a3681c71fff9f46dc2966/Track%20Properties/RCJacH_Set%20Parent%20Send%20Channel%20Offset%20to%20Sequentially%20Stereos%20for%20Selected%20Tracks.lua",
+        "sha256": "166cpp5bimkqw05wpif1x5wf0bnmc3wxd507ahjmxqmkm05asb1f"
       }
     ]
   },
@@ -201,51 +777,19 @@
       }
     ]
   },
-  "RCJacH_Set Airwindows Console TrackFX Pin Mapping.lua": {
+  "RCJacH_MIDI Humanizer.lua": {
     "latest": [
       {
-        "path": "Scripts/RCJacH Scripts/Templating/RCJacH_Set Airwindows Console TrackFX Pin Mapping.lua",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/3ce64f2d072f75d0ab9a3681c71fff9f46dc2966/Templating/RCJacH_Set%20Airwindows%20Console%20TrackFX%20Pin%20Mapping.lua",
-        "sha256": "1xn757y6d4rc5f997ir8b7ilapy2x1ki7sa9q6c7m6ay05mjdd4k"
+        "path": "Scripts/RCJacH Scripts/MIDI Editor/RCJacH_MIDI Humanizer.lua",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/6b39571436e61e0abb55612f15e417970fc480ed/MIDI%20Editor/RCJacH_MIDI%20Humanizer.lua",
+        "sha256": "09ndxg8dd06n98psh9scdl9y6qzqai4qb51iihg8qyi8xr9yzacm"
       }
     ],
-    "1.0a": [
+    "0.1": [
       {
-        "path": "Scripts/RCJacH Scripts/Templating/RCJacH_Set Airwindows Console TrackFX Pin Mapping.lua",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/3ce64f2d072f75d0ab9a3681c71fff9f46dc2966/Templating/RCJacH_Set%20Airwindows%20Console%20TrackFX%20Pin%20Mapping.lua",
-        "sha256": "1xn757y6d4rc5f997ir8b7ilapy2x1ki7sa9q6c7m6ay05mjdd4k"
-      }
-    ]
-  },
-  "RCJacH_Set Parent Send Channel Offset of Selected Tracks.lua": {
-    "latest": [
-      {
-        "path": "Scripts/RCJacH Scripts/Track Properties/RCJacH_Set Parent Send Channel Offset of Selected Tracks.lua",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/3ce64f2d072f75d0ab9a3681c71fff9f46dc2966/Track%20Properties/RCJacH_Set%20Parent%20Send%20Channel%20Offset%20of%20Selected%20Tracks.lua",
-        "sha256": "1vxryk7c335gvp32aq641x12zpbjnpx9ly3yahnizpxwf87863q3"
-      }
-    ],
-    "1.0a": [
-      {
-        "path": "Scripts/RCJacH Scripts/Track Properties/RCJacH_Set Parent Send Channel Offset of Selected Tracks.lua",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/3ce64f2d072f75d0ab9a3681c71fff9f46dc2966/Track%20Properties/RCJacH_Set%20Parent%20Send%20Channel%20Offset%20of%20Selected%20Tracks.lua",
-        "sha256": "1vxryk7c335gvp32aq641x12zpbjnpx9ly3yahnizpxwf87863q3"
-      }
-    ]
-  },
-  "RCJacH_Set Parent Send Channel Offset to Sequentially Stereos for Selected Tracks.lua": {
-    "latest": [
-      {
-        "path": "Scripts/RCJacH Scripts/Track Properties/RCJacH_Set Parent Send Channel Offset to Sequentially Stereos for Selected Tracks.lua",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/3ce64f2d072f75d0ab9a3681c71fff9f46dc2966/Track%20Properties/RCJacH_Set%20Parent%20Send%20Channel%20Offset%20to%20Sequentially%20Stereos%20for%20Selected%20Tracks.lua",
-        "sha256": "166cpp5bimkqw05wpif1x5wf0bnmc3wxd507ahjmxqmkm05asb1f"
-      }
-    ],
-    "1.0a": [
-      {
-        "path": "Scripts/RCJacH Scripts/Track Properties/RCJacH_Set Parent Send Channel Offset to Sequentially Stereos for Selected Tracks.lua",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/3ce64f2d072f75d0ab9a3681c71fff9f46dc2966/Track%20Properties/RCJacH_Set%20Parent%20Send%20Channel%20Offset%20to%20Sequentially%20Stereos%20for%20Selected%20Tracks.lua",
-        "sha256": "166cpp5bimkqw05wpif1x5wf0bnmc3wxd507ahjmxqmkm05asb1f"
+        "path": "Scripts/RCJacH Scripts/MIDI Editor/RCJacH_MIDI Humanizer.lua",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/6b39571436e61e0abb55612f15e417970fc480ed/MIDI%20Editor/RCJacH_MIDI%20Humanizer.lua",
+        "sha256": "09ndxg8dd06n98psh9scdl9y6qzqai4qb51iihg8qyi8xr9yzacm"
       }
     ]
   },
@@ -3581,174 +4125,6 @@
         "path": "Effects/RCJacH Scripts/JSFX/Synth/RCModalBass/modules/vibrato_state.jsfx-inc",
         "url": "https://github.com/RCJacH/ReaScripts/raw/511be198ff99f3b7149f2fa97f40afca67b250ef/JSFX/Synth/RCModalBass/modules/vibrato_state.jsfx-inc",
         "sha256": "006z1bhprxmmlvxmw1x33gi8il7v7j1mb0g2v1q06d9p46fyccsq"
-      }
-    ]
-  },
-  "RCNoiseBuzz.jsfx": {
-    "latest": [
-      {
-        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCNoiseBuzz.jsfx",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/816dd1874831b2dc6b0ded3a6e6edf670973d0ed/JSFX/Audio/RCNoiseBuzz.jsfx",
-        "sha256": "15m36z224574pszjm5mkfrm8zsk15in9b8w2nzcvcj14zrx1y1m6"
-      }
-    ],
-    "1.3": [
-      {
-        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCNoiseBuzz.jsfx",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/816dd1874831b2dc6b0ded3a6e6edf670973d0ed/JSFX/Audio/RCNoiseBuzz.jsfx",
-        "sha256": "15m36z224574pszjm5mkfrm8zsk15in9b8w2nzcvcj14zrx1y1m6"
-      }
-    ],
-    "1.1": [
-      {
-        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCNoiseBuzz.jsfx",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/dceb56a072678f61ae6a4b6f869c9e57de8d5563/JSFX/Audio/RCNoiseBuzz.jsfx",
-        "sha256": "1d94izbhy8h1gxh2ahshpwz0mnd0k4na5xn0vqzfkwjqm9maqhls"
-      }
-    ]
-  },
-  "RCInflator.jsfx": {
-    "latest": [
-      {
-        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCInflator.jsfx",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/3da5db2a1c1d27ccf19c64dfd2d3fc9fbe39285e/JSFX/Audio/RCInflator.jsfx",
-        "sha256": "09z97i4my6260dynilry40462ld0mrsdb3dw90akpdvv58hi1p1d"
-      }
-    ],
-    "0.6": [
-      {
-        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCInflator.jsfx",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/3da5db2a1c1d27ccf19c64dfd2d3fc9fbe39285e/JSFX/Audio/RCInflator.jsfx",
-        "sha256": "09z97i4my6260dynilry40462ld0mrsdb3dw90akpdvv58hi1p1d"
-      }
-    ],
-    "0.5.4": [
-      {
-        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCInflator.jsfx",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/9133c2ae55d7482e15472352b74c745651a2ad86/JSFX/Audio/RCInflator.jsfx",
-        "sha256": "0bgbgx737dqlmxwb9rs3msfdg81sawy7hrwjwf6pkh8nzzx8xp4y"
-      }
-    ],
-    "0.5.3": [
-      {
-        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCInflator.jsfx",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/ae468ad9e84da8e3720ac0903f4de4b2b09f97d4/JSFX/Audio/RCInflator.jsfx",
-        "sha256": "0rgwrvnjn6nfqhwbvyhwabkizf5hnc5pilphij2fknj819jdhfvb"
-      }
-    ],
-    "0.5.2": [
-      {
-        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCInflator.jsfx",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/544e82e87f5c70c0d3869da3df2764833f7e0dee/JSFX/Audio/RCInflator.jsfx",
-        "sha256": "1dlpbb8vcjwaa3bs78k9mb9lm5ighpmvijkqdb90nz6sb2gz2w1w"
-      }
-    ],
-    "0.4": [
-      {
-        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCInflator.jsfx",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/4568b3f76dd97aa687a5ef49d2b8a1ec459d4279/JSFX/Audio/RCInflator.jsfx",
-        "sha256": "0bfkf39c2am6zm2hwmg88nm1ai82wvw0nslb3apkddn3dadid8j0"
-      }
-    ],
-    "0.2": [
-      {
-        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCInflator.jsfx",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/d40d6a97a31250efee6b182e38ad1f74c80d3669/JSFX/Audio/RCInflator.jsfx",
-        "sha256": "12yj4fwcb8084f9fw09rqqqp4da9s1h9488ics2hdc2z622ny56q"
-      }
-    ]
-  },
-  "RCEveryGain.jsfx": {
-    "latest": [
-      {
-        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCEveryGain.jsfx",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/dc233c3cf6fd00e5e492a848c637b095a8634d5d/JSFX/Audio/RCEveryGain.jsfx",
-        "sha256": "0dpz8384mn2a9rsgl8pl9bbhdpd7c5mqc17yjlh24fx32nd4a698"
-      }
-    ],
-    "1.5": [
-      {
-        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCEveryGain.jsfx",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/dc233c3cf6fd00e5e492a848c637b095a8634d5d/JSFX/Audio/RCEveryGain.jsfx",
-        "sha256": "0dpz8384mn2a9rsgl8pl9bbhdpd7c5mqc17yjlh24fx32nd4a698"
-      }
-    ]
-  },
-  "AB Comparison.jsfx": {
-    "latest": [
-      {
-        "path": "Effects/RCJacH Scripts/JSFX/Audio/AB Comparison.jsfx",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/225dcb55a806ad1775d90a767f9edae92d7100ce/JSFX/Audio/AB%20Comparison.jsfx",
-        "sha256": "042nxawm9acpdkj5wd94kfbr8ghp3j1llbi46374w0a3hqwqv52m"
-      }
-    ],
-    "1.1": [
-      {
-        "path": "Effects/RCJacH Scripts/JSFX/Audio/AB Comparison.jsfx",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/225dcb55a806ad1775d90a767f9edae92d7100ce/JSFX/Audio/AB%20Comparison.jsfx",
-        "sha256": "042nxawm9acpdkj5wd94kfbr8ghp3j1llbi46374w0a3hqwqv52m"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Effects/RCJacH Scripts/JSFX/Audio/AB Comparison.jsfx",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/6c435acc784b9ed67a126ba2701493b11679a95c/JSFX/Audio/AB%20Comparison.jsfx",
-        "sha256": "14y3cg6355cw31kkqw9j16426lvwy91p5ranv6r2lnwxqan3mf6v"
-      }
-    ]
-  },
-  "RCBitRangeGain.jsfx": {
-    "latest": [
-      {
-        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBitRangeGain.jsfx",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/bbea8c94c1061da0c55576e83dcc45338d78cc67/JSFX/Audio/RCBitRangeGain.jsfx",
-        "sha256": "1cfarlllg540119qkapy6vmw6zkk50j4ds71lqy6bsisy3iqnag1"
-      }
-    ],
-    "1.3": [
-      {
-        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBitRangeGain.jsfx",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/bbea8c94c1061da0c55576e83dcc45338d78cc67/JSFX/Audio/RCBitRangeGain.jsfx",
-        "sha256": "1cfarlllg540119qkapy6vmw6zkk50j4ds71lqy6bsisy3iqnag1"
-      }
-    ],
-    "1.1": [
-      {
-        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCBitRangeGain.jsfx",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/3ec444f25cef1206d09bff82bbe48200da3ddb71/JSFX/Audio/RCBitRangeGain.jsfx",
-        "sha256": "1v8lzgrj7fmhrfypblihsbsakrj9fvp38mxwfqcbxzqblvy8qxjk"
-      }
-    ]
-  },
-  "NoiseBuzz.jsfx": {
-    "latest": [
-      {
-        "path": "Effects/RCJacH Scripts/JSFX/Audio/NoiseBuzz.jsfx",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/6f8b317f9082e6e7313ad3f8c5050357279c6584/JSFX/Audio/NoiseBuzz.jsfx",
-        "sha256": "19an4vhyz5s3xvhqi9jdrhnxpbkdmng5q3p89dgfl6y7h49qah3z"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Effects/RCJacH Scripts/JSFX/Audio/NoiseBuzz.jsfx",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/6f8b317f9082e6e7313ad3f8c5050357279c6584/JSFX/Audio/NoiseBuzz.jsfx",
-        "sha256": "19an4vhyz5s3xvhqi9jdrhnxpbkdmng5q3p89dgfl6y7h49qah3z"
-      }
-    ]
-  },
-  "AB Comparison - 1INnOUT Stereo.jsfx": {
-    "latest": [
-      {
-        "path": "Effects/RCJacH Scripts/JSFX/Audio/AB Comparison - 1INnOUT Stereo.jsfx",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/dceb56a072678f61ae6a4b6f869c9e57de8d5563/JSFX/Audio/AB%20Comparison%20-%201INnOUT%20Stereo.jsfx",
-        "sha256": "028wsp1gx29vk8b088c9p3m2v19k8hympjw359hj0mrlac80h0az"
-      }
-    ],
-    "1.2": [
-      {
-        "path": "Effects/RCJacH Scripts/JSFX/Audio/AB Comparison - 1INnOUT Stereo.jsfx",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/dceb56a072678f61ae6a4b6f869c9e57de8d5563/JSFX/Audio/AB%20Comparison%20-%201INnOUT%20Stereo.jsfx",
-        "sha256": "028wsp1gx29vk8b088c9p3m2v19k8hympjw359hj0mrlac80h0az"
       }
     ]
   },

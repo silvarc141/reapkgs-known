@@ -29,29 +29,6 @@
       }
     ]
   },
-  "Yannick_Add envelope points at gridlines within Razor Edit (automation items support).lua": {
-    "latest": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Tracks/Yannick_Add envelope points at gridlines within Razor Edit (automation items support).lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Tracks/Yannick_Add%20envelope%20points%20at%20gridlines%20within%20Razor%20Edit%20(automation%20items%20support).lua",
-        "sha256": "043a32fkizvmrk1lclk5fmvhavdvkaxyzv5pagyfiprhf50bidc7"
-      }
-    ],
-    "1.1": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Tracks/Yannick_Add envelope points at gridlines within Razor Edit (automation items support).lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Tracks/Yannick_Add%20envelope%20points%20at%20gridlines%20within%20Razor%20Edit%20(automation%20items%20support).lua",
-        "sha256": "043a32fkizvmrk1lclk5fmvhavdvkaxyzv5pagyfiprhf50bidc7"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Tracks/Yannick_Add envelope points at gridlines within Razor Edit (automation items support).lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/90c5c518cd6bab89fc307ab8b21eac2636f0ec34/Tracks/Yannick_Add%20envelope%20points%20at%20gridlines%20within%20Razor%20Edit%20(automation%20items%20support).lua",
-        "sha256": "0ascknl5zv2dr6prhy0ylmny9rpnpbvyd2ajkzg9gi7ggw2575bs"
-      }
-    ]
-  },
   "Yannick_Add envelope points at gridlines within Razor Edit (no automation items support - faster).lua": {
     "latest": [
       {
@@ -79,6 +56,29 @@
         "path": "Scripts/Yannick-ReaScripts/Tracks/Yannick_Add envelope points at gridlines within Razor Edit (no automation items support - faster).lua",
         "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/90c5c518cd6bab89fc307ab8b21eac2636f0ec34/Tracks/Yannick_Add%20envelope%20points%20at%20gridlines%20within%20Razor%20Edit%20(no%20automation%20items%20support%20-%20faster).lua",
         "sha256": "10a79nzqgnsq8cfk82prqns6655gxr5cbzg86kgd1dfsck39hsss"
+      }
+    ]
+  },
+  "Yannick_Add envelope points at gridlines within Razor Edit (automation items support).lua": {
+    "latest": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Tracks/Yannick_Add envelope points at gridlines within Razor Edit (automation items support).lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Tracks/Yannick_Add%20envelope%20points%20at%20gridlines%20within%20Razor%20Edit%20(automation%20items%20support).lua",
+        "sha256": "043a32fkizvmrk1lclk5fmvhavdvkaxyzv5pagyfiprhf50bidc7"
+      }
+    ],
+    "1.1": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Tracks/Yannick_Add envelope points at gridlines within Razor Edit (automation items support).lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Tracks/Yannick_Add%20envelope%20points%20at%20gridlines%20within%20Razor%20Edit%20(automation%20items%20support).lua",
+        "sha256": "043a32fkizvmrk1lclk5fmvhavdvkaxyzv5pagyfiprhf50bidc7"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Tracks/Yannick_Add envelope points at gridlines within Razor Edit (automation items support).lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/90c5c518cd6bab89fc307ab8b21eac2636f0ec34/Tracks/Yannick_Add%20envelope%20points%20at%20gridlines%20within%20Razor%20Edit%20(automation%20items%20support).lua",
+        "sha256": "0ascknl5zv2dr6prhy0ylmny9rpnpbvyd2ajkzg9gi7ggw2575bs"
       }
     ]
   },
@@ -125,6 +125,29 @@
         "path": "Scripts/Yannick-ReaScripts/Tracks/Yannick_Bypass all FX from selected tracks - Clear all saves (slot n).lua",
         "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/d70fa389dfc42ee68d6b81a1941646ce7e7c3eea/Tracks/Yannick_Bypass%20all%20FX%20from%20selected%20tracks%20-%20Clear%20all%20saves%20(slot%20n).lua",
         "sha256": "0khy0jc49jsawzkvw25h6fw05yq1lvjp07zqhq7dvqy4341dhlv4"
+      }
+    ]
+  },
+  "Yannick_Create audio track from multichannel VSTi (selected track).lua": {
+    "latest": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Tracks/Yannick_Create audio track from multichannel VSTi (selected track).lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Tracks/Yannick_Create%20audio%20track%20from%20multichannel%20VSTi%20(selected%20track).lua",
+        "sha256": "019lkdii2c918g7ylnw81hdfn9vhh3125xay1zm43cm4liisqvii"
+      }
+    ],
+    "1.1": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Tracks/Yannick_Create audio track from multichannel VSTi (selected track).lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Tracks/Yannick_Create%20audio%20track%20from%20multichannel%20VSTi%20(selected%20track).lua",
+        "sha256": "019lkdii2c918g7ylnw81hdfn9vhh3125xay1zm43cm4liisqvii"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Tracks/Yannick_Create audio track from multichannel VSTi (selected track).lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/3ff366111671ab209448d6579fe47408ebacf8ec/Tracks/Yannick_Create%20audio%20track%20from%20multichannel%20VSTi%20(selected%20track).lua",
+        "sha256": "189qfiazbggmbrz6nzzrxczdnaxxm8nvjlspbj606ag5d1vvihzw"
       }
     ]
   },
@@ -215,29 +238,6 @@
         "path": "Scripts/Yannick-ReaScripts/Tracks/Yannick_Create midi and audio track from multichannel VSTi (selected track).lua",
         "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/3ff366111671ab209448d6579fe47408ebacf8ec/Tracks/Yannick_Create%20midi%20and%20audio%20track%20from%20multichannel%20VSTi%20(selected%20track).lua",
         "sha256": "0gy47li70a2xdkma50fm6ls8dkpni24k0xvy38i40j5jjmwd63qq"
-      }
-    ]
-  },
-  "Yannick_Create audio track from multichannel VSTi (selected track).lua": {
-    "latest": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Tracks/Yannick_Create audio track from multichannel VSTi (selected track).lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Tracks/Yannick_Create%20audio%20track%20from%20multichannel%20VSTi%20(selected%20track).lua",
-        "sha256": "019lkdii2c918g7ylnw81hdfn9vhh3125xay1zm43cm4liisqvii"
-      }
-    ],
-    "1.1": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Tracks/Yannick_Create audio track from multichannel VSTi (selected track).lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Tracks/Yannick_Create%20audio%20track%20from%20multichannel%20VSTi%20(selected%20track).lua",
-        "sha256": "019lkdii2c918g7ylnw81hdfn9vhh3125xay1zm43cm4liisqvii"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Tracks/Yannick_Create audio track from multichannel VSTi (selected track).lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/3ff366111671ab209448d6579fe47408ebacf8ec/Tracks/Yannick_Create%20audio%20track%20from%20multichannel%20VSTi%20(selected%20track).lua",
-        "sha256": "189qfiazbggmbrz6nzzrxczdnaxxm8nvjlspbj606ag5d1vvihzw"
       }
     ]
   },
@@ -456,6 +456,36 @@
       }
     ]
   },
+  "Yannick_Mute or unmute all sends and receives from selected tracks.lua": {
+    "latest": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Tracks/Yannick_Mute or unmute all sends and receives from selected tracks.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Tracks/Yannick_Mute%20or%20unmute%20all%20sends%20and%20receives%20from%20selected%20tracks.lua",
+        "sha256": "1k3zrjd4jxi6962a1n7gdlir176k7xx6gqphj7lw166i7nvkv8p0"
+      }
+    ],
+    "1.2": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Tracks/Yannick_Mute or unmute all sends and receives from selected tracks.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Tracks/Yannick_Mute%20or%20unmute%20all%20sends%20and%20receives%20from%20selected%20tracks.lua",
+        "sha256": "1k3zrjd4jxi6962a1n7gdlir176k7xx6gqphj7lw166i7nvkv8p0"
+      }
+    ],
+    "1.1": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Tracks/Yannick_Mute or unmute all sends and receives from selected tracks.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/12d1722bcd02d93f155c29ddc72fec716d4c94e5/Tracks/Yannick_Mute%20or%20unmute%20all%20sends%20and%20receives%20from%20selected%20tracks.lua",
+        "sha256": "1ddgx8gydff14kx3p6c84k97mrlacsaksp0f85ckdcwlhk1g2mzh"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Tracks/Yannick_Mute or unmute all sends and receives from selected tracks.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/5e19705adee7bdb95b7560c88d396d43b6598cd1/Tracks/Yannick_Mute%20or%20unmute%20all%20sends%20and%20receives%20from%20selected%20tracks.lua",
+        "sha256": "118xh2pvx4c0l47g51y1vi7gsk4v7wjg81g977nk402zc6b6prnh"
+      }
+    ]
+  },
   "Yannick_Increase all first identical sends from selected tracks at once.lua": {
     "latest": [
       {
@@ -499,36 +529,6 @@
         "path": "Scripts/Yannick-ReaScripts/Tracks/Yannick_Move last project track to last selected track.lua",
         "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/87e715a5a73b34a1eda21d4faa8ba832f3fe5ec5/Tracks/Yannick_Move%20last%20project%20track%20to%20last%20selected%20track.lua",
         "sha256": "0v9s4a1xqm1308vc2kf5xpy3sh3mlb3x0cldh0wi4c427l938sg2"
-      }
-    ]
-  },
-  "Yannick_Mute or unmute all sends and receives from selected tracks.lua": {
-    "latest": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Tracks/Yannick_Mute or unmute all sends and receives from selected tracks.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Tracks/Yannick_Mute%20or%20unmute%20all%20sends%20and%20receives%20from%20selected%20tracks.lua",
-        "sha256": "1k3zrjd4jxi6962a1n7gdlir176k7xx6gqphj7lw166i7nvkv8p0"
-      }
-    ],
-    "1.2": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Tracks/Yannick_Mute or unmute all sends and receives from selected tracks.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Tracks/Yannick_Mute%20or%20unmute%20all%20sends%20and%20receives%20from%20selected%20tracks.lua",
-        "sha256": "1k3zrjd4jxi6962a1n7gdlir176k7xx6gqphj7lw166i7nvkv8p0"
-      }
-    ],
-    "1.1": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Tracks/Yannick_Mute or unmute all sends and receives from selected tracks.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/12d1722bcd02d93f155c29ddc72fec716d4c94e5/Tracks/Yannick_Mute%20or%20unmute%20all%20sends%20and%20receives%20from%20selected%20tracks.lua",
-        "sha256": "1ddgx8gydff14kx3p6c84k97mrlacsaksp0f85ckdcwlhk1g2mzh"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Tracks/Yannick_Mute or unmute all sends and receives from selected tracks.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/5e19705adee7bdb95b7560c88d396d43b6598cd1/Tracks/Yannick_Mute%20or%20unmute%20all%20sends%20and%20receives%20from%20selected%20tracks.lua",
-        "sha256": "118xh2pvx4c0l47g51y1vi7gsk4v7wjg81g977nk402zc6b6prnh"
       }
     ]
   },
@@ -599,6 +599,36 @@
       }
     ]
   },
+  "Yannick_Render selected tracks to multichannel track obeying time selection (ignore routing).lua": {
+    "latest": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Tracks/Yannick_Render selected tracks to multichannel track obeying time selection (ignore routing).lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Tracks/Yannick_Render%20selected%20tracks%20to%20multichannel%20track%20obeying%20time%20selection%20(ignore%20routing).lua",
+        "sha256": "1qs5c2b57a527q5h3bih6h7yjwqrw5kk6h1v4fnx8wp4hv6p5csq"
+      }
+    ],
+    "1.2": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Tracks/Yannick_Render selected tracks to multichannel track obeying time selection (ignore routing).lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Tracks/Yannick_Render%20selected%20tracks%20to%20multichannel%20track%20obeying%20time%20selection%20(ignore%20routing).lua",
+        "sha256": "1qs5c2b57a527q5h3bih6h7yjwqrw5kk6h1v4fnx8wp4hv6p5csq"
+      }
+    ],
+    "1.1": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Tracks/Yannick_Render selected tracks to multichannel track obeying time selection (ignore routing).lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/629a0798648c53cdeb107b7303b420a2919e4248/Tracks/Yannick_Render%20selected%20tracks%20to%20multichannel%20track%20obeying%20time%20selection%20(ignore%20routing).lua",
+        "sha256": "0x4r72r2mry966ax32pibd7s3hahkpsxq8zgrfl8jpxvhykdhsfz"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Tracks/Yannick_Render selected tracks to multichannel track obeying time selection (ignore routing).lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/3ff366111671ab209448d6579fe47408ebacf8ec/Tracks/Yannick_Render%20selected%20tracks%20to%20multichannel%20track%20obeying%20time%20selection%20(ignore%20routing).lua",
+        "sha256": "027d6r4188wzjrzb6llm46g47c3xxjkn54rgpcnjb3cx3wvwi62l"
+      }
+    ]
+  },
   "Yannick_Offline all FX from selected tracks - Save previous (slot n).lua": {
     "latest": [
       {
@@ -633,36 +663,6 @@
         "path": "Scripts/Yannick-ReaScripts/Tracks/Yannick_Offline all FX from selected tracks - Save previous (slot n).lua",
         "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/b945dcef4785c3ac9ae21e88c0b14c2bbfb8719a/Tracks/Yannick_Offline%20all%20FX%20from%20selected%20tracks%20-%20Save%20previous%20(slot%20n).lua",
         "sha256": "1i71r4mg10ikzmr9r6xmhlfcxp9myvv0np338s7y8p080kc1jks5"
-      }
-    ]
-  },
-  "Yannick_Render selected tracks to multichannel track obeying time selection (ignore routing).lua": {
-    "latest": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Tracks/Yannick_Render selected tracks to multichannel track obeying time selection (ignore routing).lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Tracks/Yannick_Render%20selected%20tracks%20to%20multichannel%20track%20obeying%20time%20selection%20(ignore%20routing).lua",
-        "sha256": "1qs5c2b57a527q5h3bih6h7yjwqrw5kk6h1v4fnx8wp4hv6p5csq"
-      }
-    ],
-    "1.2": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Tracks/Yannick_Render selected tracks to multichannel track obeying time selection (ignore routing).lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Tracks/Yannick_Render%20selected%20tracks%20to%20multichannel%20track%20obeying%20time%20selection%20(ignore%20routing).lua",
-        "sha256": "1qs5c2b57a527q5h3bih6h7yjwqrw5kk6h1v4fnx8wp4hv6p5csq"
-      }
-    ],
-    "1.1": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Tracks/Yannick_Render selected tracks to multichannel track obeying time selection (ignore routing).lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/629a0798648c53cdeb107b7303b420a2919e4248/Tracks/Yannick_Render%20selected%20tracks%20to%20multichannel%20track%20obeying%20time%20selection%20(ignore%20routing).lua",
-        "sha256": "0x4r72r2mry966ax32pibd7s3hahkpsxq8zgrfl8jpxvhykdhsfz"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Tracks/Yannick_Render selected tracks to multichannel track obeying time selection (ignore routing).lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/3ff366111671ab209448d6579fe47408ebacf8ec/Tracks/Yannick_Render%20selected%20tracks%20to%20multichannel%20track%20obeying%20time%20selection%20(ignore%20routing).lua",
-        "sha256": "027d6r4188wzjrzb6llm46g47c3xxjkn54rgpcnjb3cx3wvwi62l"
       }
     ]
   },
@@ -1152,52 +1152,6 @@
       }
     ]
   },
-  "Yannick_Adjust take pitch using mousewheel (fine).lua": {
-    "latest": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Adjust take pitch using mousewheel (fine).lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Items/Yannick_Adjust%20take%20pitch%20using%20mousewheel%20(fine).lua",
-        "sha256": "1ra6vk2ap618zxagz2lnm2kzyx9qx7wd88sb8blaqnal92q02c72"
-      }
-    ],
-    "1.1": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Adjust take pitch using mousewheel (fine).lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Items/Yannick_Adjust%20take%20pitch%20using%20mousewheel%20(fine).lua",
-        "sha256": "1ra6vk2ap618zxagz2lnm2kzyx9qx7wd88sb8blaqnal92q02c72"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Adjust take pitch using mousewheel (fine).lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/3ff366111671ab209448d6579fe47408ebacf8ec/Items/Yannick_Adjust%20take%20pitch%20using%20mousewheel%20(fine).lua",
-        "sha256": "0jqy051yff4i3mgp5674j5rgdj3q8k5mc0fzgsmvpcljkb3sxzyi"
-      }
-    ]
-  },
-  "Yannick_Adjust take pitch using mousewheel (semitones).lua": {
-    "latest": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Adjust take pitch using mousewheel (semitones).lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Items/Yannick_Adjust%20take%20pitch%20using%20mousewheel%20(semitones).lua",
-        "sha256": "0k018685zp90kanhwgdhqbh9zv5y8x283blq39pw5r59xmyqwpfq"
-      }
-    ],
-    "1.1": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Adjust take pitch using mousewheel (semitones).lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Items/Yannick_Adjust%20take%20pitch%20using%20mousewheel%20(semitones).lua",
-        "sha256": "0k018685zp90kanhwgdhqbh9zv5y8x283blq39pw5r59xmyqwpfq"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Adjust take pitch using mousewheel (semitones).lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/3ff366111671ab209448d6579fe47408ebacf8ec/Items/Yannick_Adjust%20take%20pitch%20using%20mousewheel%20(semitones).lua",
-        "sha256": "0r78nvbm9fv08yklimq7gv135wh119bs2y1g8p354gwkgcswq4aw"
-      }
-    ]
-  },
   "Yannick_Bounce selection (like in Studio One).lua": {
     "latest": [
       {
@@ -1256,26 +1210,49 @@
       }
     ]
   },
-  "Yannick_Delete item or selected items under mouse cursor.lua": {
+  "Yannick_Adjust take pitch using mousewheel (fine).lua": {
     "latest": [
       {
-        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Delete item or selected items under mouse cursor.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Items/Yannick_Delete%20item%20or%20selected%20items%20under%20mouse%20cursor.lua",
-        "sha256": "0djp919il04c6qn7dni2v1nkcxik96r9byw1m4b2s2aj6ldbb2qb"
+        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Adjust take pitch using mousewheel (fine).lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Items/Yannick_Adjust%20take%20pitch%20using%20mousewheel%20(fine).lua",
+        "sha256": "1ra6vk2ap618zxagz2lnm2kzyx9qx7wd88sb8blaqnal92q02c72"
       }
     ],
     "1.1": [
       {
-        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Delete item or selected items under mouse cursor.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Items/Yannick_Delete%20item%20or%20selected%20items%20under%20mouse%20cursor.lua",
-        "sha256": "0djp919il04c6qn7dni2v1nkcxik96r9byw1m4b2s2aj6ldbb2qb"
+        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Adjust take pitch using mousewheel (fine).lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Items/Yannick_Adjust%20take%20pitch%20using%20mousewheel%20(fine).lua",
+        "sha256": "1ra6vk2ap618zxagz2lnm2kzyx9qx7wd88sb8blaqnal92q02c72"
       }
     ],
     "1.0": [
       {
-        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Delete item or selected items under mouse cursor.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/4cac129436ad6a76528f90c77aa96a8a870dd5f9/Items/Yannick_Delete%20item%20or%20selected%20items%20under%20mouse%20cursor.lua",
-        "sha256": "1xh1s8mkr7m78sv09zzyraqlwf57hsra3wql8dcgriyl5bmg33rx"
+        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Adjust take pitch using mousewheel (fine).lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/3ff366111671ab209448d6579fe47408ebacf8ec/Items/Yannick_Adjust%20take%20pitch%20using%20mousewheel%20(fine).lua",
+        "sha256": "0jqy051yff4i3mgp5674j5rgdj3q8k5mc0fzgsmvpcljkb3sxzyi"
+      }
+    ]
+  },
+  "Yannick_Adjust take pitch using mousewheel (semitones).lua": {
+    "latest": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Adjust take pitch using mousewheel (semitones).lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Items/Yannick_Adjust%20take%20pitch%20using%20mousewheel%20(semitones).lua",
+        "sha256": "0k018685zp90kanhwgdhqbh9zv5y8x283blq39pw5r59xmyqwpfq"
+      }
+    ],
+    "1.1": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Adjust take pitch using mousewheel (semitones).lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Items/Yannick_Adjust%20take%20pitch%20using%20mousewheel%20(semitones).lua",
+        "sha256": "0k018685zp90kanhwgdhqbh9zv5y8x283blq39pw5r59xmyqwpfq"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Adjust take pitch using mousewheel (semitones).lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/3ff366111671ab209448d6579fe47408ebacf8ec/Items/Yannick_Adjust%20take%20pitch%20using%20mousewheel%20(semitones).lua",
+        "sha256": "0r78nvbm9fv08yklimq7gv135wh119bs2y1g8p354gwkgcswq4aw"
       }
     ]
   },
@@ -1323,52 +1300,6 @@
       }
     ]
   },
-  "Yannick_Glue selected items independently.lua": {
-    "latest": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Glue selected items independently.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Items/Yannick_Glue%20selected%20items%20independently.lua",
-        "sha256": "1jpxsih5lnpkmkd37yghd3vxhnrbk1n7zh3jyglqm9032k3vvf71"
-      }
-    ],
-    "1.1": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Glue selected items independently.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Items/Yannick_Glue%20selected%20items%20independently.lua",
-        "sha256": "1jpxsih5lnpkmkd37yghd3vxhnrbk1n7zh3jyglqm9032k3vvf71"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Glue selected items independently.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/3ff366111671ab209448d6579fe47408ebacf8ec/Items/Yannick_Glue%20selected%20items%20independently.lua",
-        "sha256": "0q8a71lfsgvmffaaddgd0h15qqshfjk4vw6xjjjnfhmysyhizqcd"
-      }
-    ]
-  },
-  "Yannick_Increase or decrease peaks on all items using mousewheel.lua": {
-    "latest": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Increase or decrease peaks on all items using mousewheel.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Items/Yannick_Increase%20or%20decrease%20peaks%20on%20all%20items%20using%20mousewheel.lua",
-        "sha256": "1hy9vjzz0acz9yf92w120nazbhibk25hbv62cq6lifsm6pjcmfkz"
-      }
-    ],
-    "1.1": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Increase or decrease peaks on all items using mousewheel.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Items/Yannick_Increase%20or%20decrease%20peaks%20on%20all%20items%20using%20mousewheel.lua",
-        "sha256": "1hy9vjzz0acz9yf92w120nazbhibk25hbv62cq6lifsm6pjcmfkz"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Increase or decrease peaks on all items using mousewheel.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/3ff366111671ab209448d6579fe47408ebacf8ec/Items/Yannick_Increase%20or%20decrease%20peaks%20on%20all%20items%20using%20mousewheel.lua",
-        "sha256": "0hbxsf4ycxizchaaqv1r9k7dbfyf9gajbvhzvr1l0wsksxnq975b"
-      }
-    ]
-  },
   "Yannick_Mixdown selection (like in Studio One).lua": {
     "latest": [
       {
@@ -1410,6 +1341,52 @@
         "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Mixdown selection (like in Studio One).lua",
         "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/3ff366111671ab209448d6579fe47408ebacf8ec/Items/Yannick_Mixdown%20selection%20(like%20in%20Studio%20One).lua",
         "sha256": "1ryvv5pb5d0wbv41lmyv7r8a28w0fh6vs5z0r968x4h6pwxhziay"
+      }
+    ]
+  },
+  "Yannick_Glue selected items independently.lua": {
+    "latest": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Glue selected items independently.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Items/Yannick_Glue%20selected%20items%20independently.lua",
+        "sha256": "1jpxsih5lnpkmkd37yghd3vxhnrbk1n7zh3jyglqm9032k3vvf71"
+      }
+    ],
+    "1.1": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Glue selected items independently.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Items/Yannick_Glue%20selected%20items%20independently.lua",
+        "sha256": "1jpxsih5lnpkmkd37yghd3vxhnrbk1n7zh3jyglqm9032k3vvf71"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Glue selected items independently.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/3ff366111671ab209448d6579fe47408ebacf8ec/Items/Yannick_Glue%20selected%20items%20independently.lua",
+        "sha256": "0q8a71lfsgvmffaaddgd0h15qqshfjk4vw6xjjjnfhmysyhizqcd"
+      }
+    ]
+  },
+  "Yannick_Delete item or selected items under mouse cursor.lua": {
+    "latest": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Delete item or selected items under mouse cursor.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Items/Yannick_Delete%20item%20or%20selected%20items%20under%20mouse%20cursor.lua",
+        "sha256": "0djp919il04c6qn7dni2v1nkcxik96r9byw1m4b2s2aj6ldbb2qb"
+      }
+    ],
+    "1.1": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Delete item or selected items under mouse cursor.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Items/Yannick_Delete%20item%20or%20selected%20items%20under%20mouse%20cursor.lua",
+        "sha256": "0djp919il04c6qn7dni2v1nkcxik96r9byw1m4b2s2aj6ldbb2qb"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Delete item or selected items under mouse cursor.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/4cac129436ad6a76528f90c77aa96a8a870dd5f9/Items/Yannick_Delete%20item%20or%20selected%20items%20under%20mouse%20cursor.lua",
+        "sha256": "1xh1s8mkr7m78sv09zzyraqlwf57hsra3wql8dcgriyl5bmg33rx"
       }
     ]
   },
@@ -1487,6 +1464,29 @@
       }
     ]
   },
+  "Yannick_Increase or decrease peaks on all items using mousewheel.lua": {
+    "latest": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Increase or decrease peaks on all items using mousewheel.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Items/Yannick_Increase%20or%20decrease%20peaks%20on%20all%20items%20using%20mousewheel.lua",
+        "sha256": "1hy9vjzz0acz9yf92w120nazbhibk25hbv62cq6lifsm6pjcmfkz"
+      }
+    ],
+    "1.1": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Increase or decrease peaks on all items using mousewheel.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Items/Yannick_Increase%20or%20decrease%20peaks%20on%20all%20items%20using%20mousewheel.lua",
+        "sha256": "1hy9vjzz0acz9yf92w120nazbhibk25hbv62cq6lifsm6pjcmfkz"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Increase or decrease peaks on all items using mousewheel.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/3ff366111671ab209448d6579fe47408ebacf8ec/Items/Yannick_Increase%20or%20decrease%20peaks%20on%20all%20items%20using%20mousewheel.lua",
+        "sha256": "0hbxsf4ycxizchaaqv1r9k7dbfyf9gajbvhzvr1l0wsksxnq975b"
+      }
+    ]
+  },
   "Yannick_Propagate first selected item to all selected items.lua": {
     "latest": [
       {
@@ -1547,36 +1547,6 @@
       }
     ]
   },
-  "Yannick_Propagate MIDI item under mouse cursor to all selected MIDI items (with pool them).lua": {
-    "latest": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Propagate MIDI item under mouse cursor to all selected MIDI items (with pool them).lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/5fba59b0e2849a0735882e60ff6f2ce1fa6599bd/Items/Yannick_Propagate%20MIDI%20item%20under%20mouse%20cursor%20to%20all%20selected%20MIDI%20items%20(with%20pool%20them).lua",
-        "sha256": "1dsvgpmq6syp58xzsh9p4dycjjk8vdhsq3xz2g0rqmqqr77y3hmj"
-      }
-    ],
-    "1.2": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Propagate MIDI item under mouse cursor to all selected MIDI items (with pool them).lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/5fba59b0e2849a0735882e60ff6f2ce1fa6599bd/Items/Yannick_Propagate%20MIDI%20item%20under%20mouse%20cursor%20to%20all%20selected%20MIDI%20items%20(with%20pool%20them).lua",
-        "sha256": "1dsvgpmq6syp58xzsh9p4dycjjk8vdhsq3xz2g0rqmqqr77y3hmj"
-      }
-    ],
-    "1.1": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Propagate MIDI item under mouse cursor to all selected MIDI items (with pool them).lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Items/Yannick_Propagate%20MIDI%20item%20under%20mouse%20cursor%20to%20all%20selected%20MIDI%20items%20(with%20pool%20them).lua",
-        "sha256": "0plmsawsgdbrwgkhy1xg9y3v8kqi0zfgr5wkmvhmvj8qk2kw2r8g"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Propagate MIDI item under mouse cursor to all selected MIDI items (with pool them).lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/6d9e37b23eb67ca4758c50861899c94cb1d4323c/Items/Yannick_Propagate%20MIDI%20item%20under%20mouse%20cursor%20to%20all%20selected%20MIDI%20items%20(with%20pool%20them).lua",
-        "sha256": "1a0l5amq5zrpx39ak2qy832bffzsm5wfngqqbsc6c3icha874lb9"
-      }
-    ]
-  },
   "Yannick_Propagate item under mouse cursor to all selected items.lua": {
     "latest": [
       {
@@ -1604,6 +1574,36 @@
         "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Propagate item under mouse cursor to all selected items.lua",
         "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/6d9e37b23eb67ca4758c50861899c94cb1d4323c/Items/Yannick_Propagate%20item%20under%20mouse%20cursor%20to%20all%20selected%20items.lua",
         "sha256": "1kdj2m8pp06f6bz94byrlc96krg76frfqqc9358iamqhgyj2kjlk"
+      }
+    ]
+  },
+  "Yannick_Propagate MIDI item under mouse cursor to all selected MIDI items (with pool them).lua": {
+    "latest": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Propagate MIDI item under mouse cursor to all selected MIDI items (with pool them).lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/5fba59b0e2849a0735882e60ff6f2ce1fa6599bd/Items/Yannick_Propagate%20MIDI%20item%20under%20mouse%20cursor%20to%20all%20selected%20MIDI%20items%20(with%20pool%20them).lua",
+        "sha256": "1dsvgpmq6syp58xzsh9p4dycjjk8vdhsq3xz2g0rqmqqr77y3hmj"
+      }
+    ],
+    "1.2": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Propagate MIDI item under mouse cursor to all selected MIDI items (with pool them).lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/5fba59b0e2849a0735882e60ff6f2ce1fa6599bd/Items/Yannick_Propagate%20MIDI%20item%20under%20mouse%20cursor%20to%20all%20selected%20MIDI%20items%20(with%20pool%20them).lua",
+        "sha256": "1dsvgpmq6syp58xzsh9p4dycjjk8vdhsq3xz2g0rqmqqr77y3hmj"
+      }
+    ],
+    "1.1": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Propagate MIDI item under mouse cursor to all selected MIDI items (with pool them).lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Items/Yannick_Propagate%20MIDI%20item%20under%20mouse%20cursor%20to%20all%20selected%20MIDI%20items%20(with%20pool%20them).lua",
+        "sha256": "0plmsawsgdbrwgkhy1xg9y3v8kqi0zfgr5wkmvhmvj8qk2kw2r8g"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Propagate MIDI item under mouse cursor to all selected MIDI items (with pool them).lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/6d9e37b23eb67ca4758c50861899c94cb1d4323c/Items/Yannick_Propagate%20MIDI%20item%20under%20mouse%20cursor%20to%20all%20selected%20MIDI%20items%20(with%20pool%20them).lua",
+        "sha256": "1a0l5amq5zrpx39ak2qy832bffzsm5wfngqqbsc6c3icha874lb9"
       }
     ]
   },
@@ -1702,29 +1702,6 @@
       }
     ]
   },
-  "Yannick_Split selected items at grid and set mute state for every odd item.lua": {
-    "latest": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Split selected items at grid and set mute state for every odd item.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Items/Yannick_Split%20selected%20items%20at%20grid%20and%20set%20mute%20state%20for%20every%20odd%20item.lua",
-        "sha256": "1hfw33hmrjkzij83qk2d52ax4lacmjz8igy6g3n448qb8i1wg62v"
-      }
-    ],
-    "1.1": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Split selected items at grid and set mute state for every odd item.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Items/Yannick_Split%20selected%20items%20at%20grid%20and%20set%20mute%20state%20for%20every%20odd%20item.lua",
-        "sha256": "1hfw33hmrjkzij83qk2d52ax4lacmjz8igy6g3n448qb8i1wg62v"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Split selected items at grid and set mute state for every odd item.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/3ff366111671ab209448d6579fe47408ebacf8ec/Items/Yannick_Split%20selected%20items%20at%20grid%20and%20set%20mute%20state%20for%20every%20odd%20item.lua",
-        "sha256": "078dcranz4y5kh0g19s8kkhx1mwvk0908lav7sn4g3z56fszyl5p"
-      }
-    ]
-  },
   "Yannick_Split selected items at grid and set mute state for every even item.lua": {
     "latest": [
       {
@@ -1748,26 +1725,26 @@
       }
     ]
   },
-  "Yannick_Trim right edge of item or selected items to mouse cursor.lua": {
+  "Yannick_Split selected items at grid and set mute state for every odd item.lua": {
     "latest": [
       {
-        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Trim right edge of item or selected items to mouse cursor.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Items/Yannick_Trim%20right%20edge%20of%20item%20or%20selected%20items%20to%20mouse%20cursor.lua",
-        "sha256": "0hh6niis1a6l3iji1v01dcl63kna0swix4ss3plxmi8b2szc9xzi"
+        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Split selected items at grid and set mute state for every odd item.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Items/Yannick_Split%20selected%20items%20at%20grid%20and%20set%20mute%20state%20for%20every%20odd%20item.lua",
+        "sha256": "1hfw33hmrjkzij83qk2d52ax4lacmjz8igy6g3n448qb8i1wg62v"
       }
     ],
     "1.1": [
       {
-        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Trim right edge of item or selected items to mouse cursor.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Items/Yannick_Trim%20right%20edge%20of%20item%20or%20selected%20items%20to%20mouse%20cursor.lua",
-        "sha256": "0hh6niis1a6l3iji1v01dcl63kna0swix4ss3plxmi8b2szc9xzi"
+        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Split selected items at grid and set mute state for every odd item.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Items/Yannick_Split%20selected%20items%20at%20grid%20and%20set%20mute%20state%20for%20every%20odd%20item.lua",
+        "sha256": "1hfw33hmrjkzij83qk2d52ax4lacmjz8igy6g3n448qb8i1wg62v"
       }
     ],
     "1.0": [
       {
-        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Trim right edge of item or selected items to mouse cursor.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/3ff366111671ab209448d6579fe47408ebacf8ec/Items/Yannick_Trim%20right%20edge%20of%20item%20or%20selected%20items%20to%20mouse%20cursor.lua",
-        "sha256": "1fz9vid3clymj1c8azcc5822gldbxk0qc34s8269a4i19q1kjvk7"
+        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Split selected items at grid and set mute state for every odd item.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/3ff366111671ab209448d6579fe47408ebacf8ec/Items/Yannick_Split%20selected%20items%20at%20grid%20and%20set%20mute%20state%20for%20every%20odd%20item.lua",
+        "sha256": "078dcranz4y5kh0g19s8kkhx1mwvk0908lav7sn4g3z56fszyl5p"
       }
     ]
   },
@@ -1791,6 +1768,29 @@
         "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Trim left edge of item or selected items to mouse cursor.lua",
         "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/3ff366111671ab209448d6579fe47408ebacf8ec/Items/Yannick_Trim%20left%20edge%20of%20item%20or%20selected%20items%20to%20mouse%20cursor.lua",
         "sha256": "02ahyx402rl7p4a0m2k4192a6widlk7hkwv76yxdvbhqkawgj810"
+      }
+    ]
+  },
+  "Yannick_Trim right edge of item or selected items to mouse cursor.lua": {
+    "latest": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Trim right edge of item or selected items to mouse cursor.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Items/Yannick_Trim%20right%20edge%20of%20item%20or%20selected%20items%20to%20mouse%20cursor.lua",
+        "sha256": "0hh6niis1a6l3iji1v01dcl63kna0swix4ss3plxmi8b2szc9xzi"
+      }
+    ],
+    "1.1": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Trim right edge of item or selected items to mouse cursor.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Items/Yannick_Trim%20right%20edge%20of%20item%20or%20selected%20items%20to%20mouse%20cursor.lua",
+        "sha256": "0hh6niis1a6l3iji1v01dcl63kna0swix4ss3plxmi8b2szc9xzi"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Items/Yannick_Trim right edge of item or selected items to mouse cursor.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/3ff366111671ab209448d6579fe47408ebacf8ec/Items/Yannick_Trim%20right%20edge%20of%20item%20or%20selected%20items%20to%20mouse%20cursor.lua",
+        "sha256": "1fz9vid3clymj1c8azcc5822gldbxk0qc34s8269a4i19q1kjvk7"
       }
     ]
   },
@@ -1988,6 +1988,36 @@
       }
     ]
   },
+  "Yannick_Insert FX by name to master track or selected tracks or selected items.lua": {
+    "latest": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Various/Yannick_Insert FX by name to master track or selected tracks or selected items.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Various/Yannick_Insert%20FX%20by%20name%20to%20master%20track%20or%20selected%20tracks%20or%20selected%20items.lua",
+        "sha256": "1rsyyh6zvpvrjxa6g42s7d7zsky769jb3889gywhhh3892mdvq2l"
+      }
+    ],
+    "1.2": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Various/Yannick_Insert FX by name to master track or selected tracks or selected items.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Various/Yannick_Insert%20FX%20by%20name%20to%20master%20track%20or%20selected%20tracks%20or%20selected%20items.lua",
+        "sha256": "1rsyyh6zvpvrjxa6g42s7d7zsky769jb3889gywhhh3892mdvq2l"
+      }
+    ],
+    "1.1": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Various/Yannick_Insert FX by name to master track or selected tracks or selected items.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/e155c75bc8038f2d10f0565bd25b251609d93e58/Various/Yannick_Insert%20FX%20by%20name%20to%20master%20track%20or%20selected%20tracks%20or%20selected%20items.lua",
+        "sha256": "0vldxnc1lhdmn4f6mi0ar1xlrsfqpmjn97gfp852h2qrryfj1mwy"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Various/Yannick_Insert FX by name to master track or selected tracks or selected items.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/3ff366111671ab209448d6579fe47408ebacf8ec/Various/Yannick_Insert%20FX%20by%20name%20to%20master%20track%20or%20selected%20tracks%20or%20selected%20items.lua",
+        "sha256": "0bvcwj7qyq60l7kmi7q8pqbkfl3c0vzypxd6qwrr4i9pfr9h42ph"
+      }
+    ]
+  },
   "Yannick_Insert VSTi by name to new track in Popup Menu.lua": {
     "latest": [
       {
@@ -2029,36 +2059,6 @@
         "path": "Scripts/Yannick-ReaScripts/Various/Yannick_Insert VSTi by name to new track in Popup Menu.lua",
         "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/3ff366111671ab209448d6579fe47408ebacf8ec/Various/Yannick_Insert%20VSTi%20by%20name%20to%20new%20track%20in%20Popup%20Menu.lua",
         "sha256": "1k1qzwzfazm3661l3p7ak23qcbgj6cacdi27hj9mi0ik28386a9f"
-      }
-    ]
-  },
-  "Yannick_Insert FX by name to master track or selected tracks or selected items.lua": {
-    "latest": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Various/Yannick_Insert FX by name to master track or selected tracks or selected items.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Various/Yannick_Insert%20FX%20by%20name%20to%20master%20track%20or%20selected%20tracks%20or%20selected%20items.lua",
-        "sha256": "1rsyyh6zvpvrjxa6g42s7d7zsky769jb3889gywhhh3892mdvq2l"
-      }
-    ],
-    "1.2": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Various/Yannick_Insert FX by name to master track or selected tracks or selected items.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Various/Yannick_Insert%20FX%20by%20name%20to%20master%20track%20or%20selected%20tracks%20or%20selected%20items.lua",
-        "sha256": "1rsyyh6zvpvrjxa6g42s7d7zsky769jb3889gywhhh3892mdvq2l"
-      }
-    ],
-    "1.1": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Various/Yannick_Insert FX by name to master track or selected tracks or selected items.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/e155c75bc8038f2d10f0565bd25b251609d93e58/Various/Yannick_Insert%20FX%20by%20name%20to%20master%20track%20or%20selected%20tracks%20or%20selected%20items.lua",
-        "sha256": "0vldxnc1lhdmn4f6mi0ar1xlrsfqpmjn97gfp852h2qrryfj1mwy"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Various/Yannick_Insert FX by name to master track or selected tracks or selected items.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/3ff366111671ab209448d6579fe47408ebacf8ec/Various/Yannick_Insert%20FX%20by%20name%20to%20master%20track%20or%20selected%20tracks%20or%20selected%20items.lua",
-        "sha256": "0bvcwj7qyq60l7kmi7q8pqbkfl3c0vzypxd6qwrr4i9pfr9h42ph"
       }
     ]
   },
@@ -2129,36 +2129,6 @@
       }
     ]
   },
-  "Yannick_Offline all FX from Master track - Save previous.lua": {
-    "latest": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Various/Yannick_Offline all FX from Master track - Save previous.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Various/Yannick_Offline%20all%20FX%20from%20Master%20track%20-%20Save%20previous.lua",
-        "sha256": "09q1s0zs2ahhx2267yph4hvnnn1siq5lal8vac3akpsk05ldn2px"
-      }
-    ],
-    "1.2": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Various/Yannick_Offline all FX from Master track - Save previous.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Various/Yannick_Offline%20all%20FX%20from%20Master%20track%20-%20Save%20previous.lua",
-        "sha256": "09q1s0zs2ahhx2267yph4hvnnn1siq5lal8vac3akpsk05ldn2px"
-      }
-    ],
-    "1.1": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Various/Yannick_Offline all FX from Master track - Save previous.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/80c3ef8010862c9bfc8b50741851bca1ea38d3db/Various/Yannick_Offline%20all%20FX%20from%20Master%20track%20-%20Save%20previous.lua",
-        "sha256": "0fpryvw87f8hdrd4wjyrvp9626mbcldvzy256d1mkg81m91xkr5c"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Various/Yannick_Offline all FX from Master track - Save previous.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/97d8cb4ee81d6ae1586b6d6da4fb37e601b0aee1/Various/Yannick_Offline%20all%20FX%20from%20Master%20track%20-%20Save%20previous.lua",
-        "sha256": "0rfxpqfl9gbkxk5rrcjsrgdp5c5s27s9afry6yvi3j3pisi0mnpk"
-      }
-    ]
-  },
   "Yannick_Offline all Monitoring FX - Restore previous.lua": {
     "latest": [
       {
@@ -2193,6 +2163,36 @@
         "path": "Scripts/Yannick-ReaScripts/Various/Yannick_Offline all Monitoring FX - Restore previous.lua",
         "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/97d8cb4ee81d6ae1586b6d6da4fb37e601b0aee1/Various/Yannick_Offline%20all%20Monitoring%20FX%20-%20Restore%20previous.lua",
         "sha256": "0rimq7kgx87vj8hl54xl3s36nss55smn6mvy6c2c7wk89h8dy8x8"
+      }
+    ]
+  },
+  "Yannick_Offline all FX from Master track - Save previous.lua": {
+    "latest": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Various/Yannick_Offline all FX from Master track - Save previous.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Various/Yannick_Offline%20all%20FX%20from%20Master%20track%20-%20Save%20previous.lua",
+        "sha256": "09q1s0zs2ahhx2267yph4hvnnn1siq5lal8vac3akpsk05ldn2px"
+      }
+    ],
+    "1.2": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Various/Yannick_Offline all FX from Master track - Save previous.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Various/Yannick_Offline%20all%20FX%20from%20Master%20track%20-%20Save%20previous.lua",
+        "sha256": "09q1s0zs2ahhx2267yph4hvnnn1siq5lal8vac3akpsk05ldn2px"
+      }
+    ],
+    "1.1": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Various/Yannick_Offline all FX from Master track - Save previous.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/80c3ef8010862c9bfc8b50741851bca1ea38d3db/Various/Yannick_Offline%20all%20FX%20from%20Master%20track%20-%20Save%20previous.lua",
+        "sha256": "0fpryvw87f8hdrd4wjyrvp9626mbcldvzy256d1mkg81m91xkr5c"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Various/Yannick_Offline all FX from Master track - Save previous.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/97d8cb4ee81d6ae1586b6d6da4fb37e601b0aee1/Various/Yannick_Offline%20all%20FX%20from%20Master%20track%20-%20Save%20previous.lua",
+        "sha256": "0rfxpqfl9gbkxk5rrcjsrgdp5c5s27s9afry6yvi3j3pisi0mnpk"
       }
     ]
   },
@@ -2342,68 +2342,6 @@
       }
     ]
   },
-  "Yannick_Duplicate in one file Lua script from my repository by name from clipboard for customisation.lua": {
-    "latest": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Managing Yannick Scripts/Yannick_Duplicate in one file Lua script from my repository by name from clipboard for customisation.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/04ec5ac4015b72a22d82f05f97b5c1e43ea62c86/Managing%20Yannick%20Scripts/Yannick_Duplicate%20in%20one%20file%20Lua%20script%20from%20my%20repository%20by%20name%20from%20clipboard%20for%20customisation.lua",
-        "sha256": "0gi5cmpywa17fwi7y9k6gm7i5gshkm12fn0w1y9qwx7cjp7i0m2h"
-      }
-    ],
-    "1.2": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Managing Yannick Scripts/Yannick_Duplicate in one file Lua script from my repository by name from clipboard for customisation.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/04ec5ac4015b72a22d82f05f97b5c1e43ea62c86/Managing%20Yannick%20Scripts/Yannick_Duplicate%20in%20one%20file%20Lua%20script%20from%20my%20repository%20by%20name%20from%20clipboard%20for%20customisation.lua",
-        "sha256": "0gi5cmpywa17fwi7y9k6gm7i5gshkm12fn0w1y9qwx7cjp7i0m2h"
-      }
-    ],
-    "1.1": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Managing Yannick Scripts/Yannick_Duplicate in one file Lua script from my repository by name from clipboard for customisation.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/6d932ff1731bb57044bb91fee9406d824ff1e9be/Managing%20Yannick%20Scripts/Yannick_Duplicate%20in%20one%20file%20Lua%20script%20from%20my%20repository%20by%20name%20from%20clipboard%20for%20customisation.lua",
-        "sha256": "0k3i8bq79yhyyds2iiqc9bdvdzyv4f1hmnysgm0bfjagqh7i73ff"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Managing Yannick Scripts/Yannick_Duplicate in one file Lua script from my repository by name from clipboard for customisation.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/c503eb85bb8f3fedf675c5d119325f0f452a0f93/Managing%20Yannick%20Scripts/Yannick_Duplicate%20in%20one%20file%20Lua%20script%20from%20my%20repository%20by%20name%20from%20clipboard%20for%20customisation.lua",
-        "sha256": "0m2682n5ynjmcjshmd8psp1vi1amdpy1chgbbvfjcvmirh78mb5x"
-      }
-    ]
-  },
-  "Yannick_Open folder with duplicates.lua": {
-    "latest": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Managing Yannick Scripts/Yannick_Open folder with duplicates.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/51567264908af84c7973e857ea496a9912a614a8/Managing%20Yannick%20Scripts/Yannick_Open%20folder%20with%20duplicates.lua",
-        "sha256": "1yhwijv2lrnxqnmp1wg3yiyzshppqnl5rl01v8505l3sazzihbcg"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Managing Yannick Scripts/Yannick_Open folder with duplicates.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/51567264908af84c7973e857ea496a9912a614a8/Managing%20Yannick%20Scripts/Yannick_Open%20folder%20with%20duplicates.lua",
-        "sha256": "1yhwijv2lrnxqnmp1wg3yiyzshppqnl5rl01v8505l3sazzihbcg"
-      }
-    ]
-  },
-  "Yannick_Open repository folder.lua": {
-    "latest": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Managing Yannick Scripts/Yannick_Open repository folder.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/51567264908af84c7973e857ea496a9912a614a8/Managing%20Yannick%20Scripts/Yannick_Open%20repository%20folder.lua",
-        "sha256": "17wiv2hg45p5fnld72kmw7pmc2x4k5qln2z65ww90gzmn0azs88q"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Managing Yannick Scripts/Yannick_Open repository folder.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/51567264908af84c7973e857ea496a9912a614a8/Managing%20Yannick%20Scripts/Yannick_Open%20repository%20folder.lua",
-        "sha256": "17wiv2hg45p5fnld72kmw7pmc2x4k5qln2z65ww90gzmn0azs88q"
-      }
-    ]
-  },
   "Yannick_Erase notes along with moving edit cursor (like Back in Studio One).lua": {
     "latest": [
       {
@@ -2424,43 +2362,6 @@
         "path": "Scripts/Yannick-ReaScripts/MIDI Editor/Yannick_Erase notes along with moving edit cursor (like Back in Studio One).lua",
         "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/3ff366111671ab209448d6579fe47408ebacf8ec/MIDI%20Editor/Yannick_Erase%20notes%20along%20with%20moving%20edit%20cursor%20(like%20Back%20in%20Studio%20One).lua",
         "sha256": "0jvids859p8sql8xcnm1h4ph5viakhm5f5vv1bqlf9z2rnb2nvxn"
-      }
-    ]
-  },
-  "Yannick_Set midi editor grid size preserve grid type (normal, triplet, quintuplet, septuplet, dotted) in Popup Menu.lua": {
-    "latest": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/MIDI Editor/Yannick_Set midi editor grid size preserve grid type (normal, triplet, quintuplet, septuplet, dotted) in Popup Menu.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/608802329b6c3cd1de709b441af254feeb73cc93/MIDI%20Editor/Yannick_Set%20midi%20editor%20grid%20size%20preserve%20grid%20type%20(normal,%20triplet,%20quintuplet,%20septuplet,%20dotted)%20in%20Popup%20Menu.lua",
-        "sha256": "0239lxdwms1gba3y2sg2hs39gh9040nysgbgcm6fhkrcpw1z2531"
-      }
-    ],
-    "1.3": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/MIDI Editor/Yannick_Set midi editor grid size preserve grid type (normal, triplet, quintuplet, septuplet, dotted) in Popup Menu.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/608802329b6c3cd1de709b441af254feeb73cc93/MIDI%20Editor/Yannick_Set%20midi%20editor%20grid%20size%20preserve%20grid%20type%20(normal,%20triplet,%20quintuplet,%20septuplet,%20dotted)%20in%20Popup%20Menu.lua",
-        "sha256": "0239lxdwms1gba3y2sg2hs39gh9040nysgbgcm6fhkrcpw1z2531"
-      }
-    ],
-    "1.2": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/MIDI Editor/Yannick_Set midi editor grid size preserve grid type (normal, triplet, quintuplet, septuplet, dotted) in Popup Menu.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/MIDI%20Editor/Yannick_Set%20midi%20editor%20grid%20size%20preserve%20grid%20type%20(normal,%20triplet,%20quintuplet,%20septuplet,%20dotted)%20in%20Popup%20Menu.lua",
-        "sha256": "07bv8saf30i4li3ksrl295brav2hhzpzvh2a0a99rck3c6qqryin"
-      }
-    ],
-    "1.1": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/MIDI Editor/Yannick_Set midi editor grid size preserve grid type (normal, triplet, quintuplet, septuplet, dotted) in Popup Menu.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/af02a9b55dcc421765288d598a365ead703fb7c9/MIDI%20Editor/Yannick_Set%20midi%20editor%20grid%20size%20preserve%20grid%20type%20(normal,%20triplet,%20quintuplet,%20septuplet,%20dotted)%20in%20Popup%20Menu.lua",
-        "sha256": "15mra4p7w9ysgys2v0jr38jpm3kvd8rdzdlgwf6j1mrgm96qmwba"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/MIDI Editor/Yannick_Set midi editor grid size preserve grid type (normal, triplet, quintuplet, septuplet, dotted) in Popup Menu.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/3ff366111671ab209448d6579fe47408ebacf8ec/MIDI%20Editor/Yannick_Set%20midi%20editor%20grid%20size%20preserve%20grid%20type%20(normal,%20triplet,%20quintuplet,%20septuplet,%20dotted)%20in%20Popup%20Menu.lua",
-        "sha256": "1mizp2xnhll4ya83nx0nh7flfyqh0yxfbs5g7mhgi179wh37hnnn"
       }
     ]
   },
@@ -2500,6 +2401,43 @@
         "path": "Scripts/Yannick-ReaScripts/MIDI Editor/Yannick_Remove (clear) time selection then loop points (then close midi editor - disabled by default).lua",
         "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/b2e4f093b3160527189e5f97dbab19a27f3af671/MIDI%20Editor/Yannick_Remove%20(clear)%20time%20selection%20then%20loop%20points%20(then%20close%20midi%20editor%20-%20disabled%20by%20default).lua",
         "sha256": "0887n9v0sbkqyzgrir84la2mqgh0bbgzcm2qif9n1p1arvy08j5p"
+      }
+    ]
+  },
+  "Yannick_Set midi editor grid size preserve grid type (normal, triplet, quintuplet, septuplet, dotted) in Popup Menu.lua": {
+    "latest": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/MIDI Editor/Yannick_Set midi editor grid size preserve grid type (normal, triplet, quintuplet, septuplet, dotted) in Popup Menu.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/608802329b6c3cd1de709b441af254feeb73cc93/MIDI%20Editor/Yannick_Set%20midi%20editor%20grid%20size%20preserve%20grid%20type%20(normal,%20triplet,%20quintuplet,%20septuplet,%20dotted)%20in%20Popup%20Menu.lua",
+        "sha256": "0239lxdwms1gba3y2sg2hs39gh9040nysgbgcm6fhkrcpw1z2531"
+      }
+    ],
+    "1.3": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/MIDI Editor/Yannick_Set midi editor grid size preserve grid type (normal, triplet, quintuplet, septuplet, dotted) in Popup Menu.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/608802329b6c3cd1de709b441af254feeb73cc93/MIDI%20Editor/Yannick_Set%20midi%20editor%20grid%20size%20preserve%20grid%20type%20(normal,%20triplet,%20quintuplet,%20septuplet,%20dotted)%20in%20Popup%20Menu.lua",
+        "sha256": "0239lxdwms1gba3y2sg2hs39gh9040nysgbgcm6fhkrcpw1z2531"
+      }
+    ],
+    "1.2": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/MIDI Editor/Yannick_Set midi editor grid size preserve grid type (normal, triplet, quintuplet, septuplet, dotted) in Popup Menu.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/MIDI%20Editor/Yannick_Set%20midi%20editor%20grid%20size%20preserve%20grid%20type%20(normal,%20triplet,%20quintuplet,%20septuplet,%20dotted)%20in%20Popup%20Menu.lua",
+        "sha256": "07bv8saf30i4li3ksrl295brav2hhzpzvh2a0a99rck3c6qqryin"
+      }
+    ],
+    "1.1": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/MIDI Editor/Yannick_Set midi editor grid size preserve grid type (normal, triplet, quintuplet, septuplet, dotted) in Popup Menu.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/af02a9b55dcc421765288d598a365ead703fb7c9/MIDI%20Editor/Yannick_Set%20midi%20editor%20grid%20size%20preserve%20grid%20type%20(normal,%20triplet,%20quintuplet,%20septuplet,%20dotted)%20in%20Popup%20Menu.lua",
+        "sha256": "15mra4p7w9ysgys2v0jr38jpm3kvd8rdzdlgwf6j1mrgm96qmwba"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/MIDI Editor/Yannick_Set midi editor grid size preserve grid type (normal, triplet, quintuplet, septuplet, dotted) in Popup Menu.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/3ff366111671ab209448d6579fe47408ebacf8ec/MIDI%20Editor/Yannick_Set%20midi%20editor%20grid%20size%20preserve%20grid%20type%20(normal,%20triplet,%20quintuplet,%20septuplet,%20dotted)%20in%20Popup%20Menu.lua",
+        "sha256": "1mizp2xnhll4ya83nx0nh7flfyqh0yxfbs5g7mhgi179wh37hnnn"
       }
     ]
   },
@@ -2563,29 +2501,6 @@
       }
     ]
   },
-  "Yannick_Insert item at mouse cursor within a measure (like in Studio One).lua": {
-    "latest": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Mouse modifiers/Yannick_Insert item at mouse cursor within a measure (like in Studio One).lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Mouse%20modifiers/Yannick_Insert%20item%20at%20mouse%20cursor%20within%20a%20measure%20(like%20in%20Studio%20One).lua",
-        "sha256": "0l3si8k16m8f6982yw4s5lmihgh838a9liwwc4iy2gxf8nk2rlqv"
-      }
-    ],
-    "1.1": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Mouse modifiers/Yannick_Insert item at mouse cursor within a measure (like in Studio One).lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Mouse%20modifiers/Yannick_Insert%20item%20at%20mouse%20cursor%20within%20a%20measure%20(like%20in%20Studio%20One).lua",
-        "sha256": "0l3si8k16m8f6982yw4s5lmihgh838a9liwwc4iy2gxf8nk2rlqv"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Mouse modifiers/Yannick_Insert item at mouse cursor within a measure (like in Studio One).lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/3ff366111671ab209448d6579fe47408ebacf8ec/Mouse%20modifiers/Yannick_Insert%20item%20at%20mouse%20cursor%20within%20a%20measure%20(like%20in%20Studio%20One).lua",
-        "sha256": "0w34a6q1ga94xmjx07640w251mv3w49grngdbqzmqmigv276f7l5"
-      }
-    ]
-  },
   "Yannick_Set exclusive record arm for track or toggle folder collapse.lua": {
     "latest": [
       {
@@ -2616,95 +2531,26 @@
       }
     ]
   },
-  "Yannick_Insert =START marker, then =END marker at edit cursor.lua": {
+  "Yannick_Insert item at mouse cursor within a measure (like in Studio One).lua": {
     "latest": [
       {
-        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Insert =START marker, then =END marker at edit cursor.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Arrange/Yannick_Insert%20=START%20marker,%20then%20=END%20marker%20at%20edit%20cursor.lua",
-        "sha256": "0779sjb3k9dmik1szb6innibz8f26215s64icifx0vn597cd0gcf"
-      }
-    ],
-    "1.2": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Insert =START marker, then =END marker at edit cursor.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Arrange/Yannick_Insert%20=START%20marker,%20then%20=END%20marker%20at%20edit%20cursor.lua",
-        "sha256": "0779sjb3k9dmik1szb6innibz8f26215s64icifx0vn597cd0gcf"
+        "path": "Scripts/Yannick-ReaScripts/Mouse modifiers/Yannick_Insert item at mouse cursor within a measure (like in Studio One).lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Mouse%20modifiers/Yannick_Insert%20item%20at%20mouse%20cursor%20within%20a%20measure%20(like%20in%20Studio%20One).lua",
+        "sha256": "0l3si8k16m8f6982yw4s5lmihgh838a9liwwc4iy2gxf8nk2rlqv"
       }
     ],
     "1.1": [
       {
-        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Insert =START marker, then =END marker at edit cursor.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/657f2e94b7e7f623173a4f3f2d4f52f614890874/Arrange/Yannick_Insert%20=START%20marker,%20then%20=END%20marker%20at%20edit%20cursor.lua",
-        "sha256": "0grfry48n787g229nqz8mnwxqak2zrwnkiqschvggfrmaimbir96"
+        "path": "Scripts/Yannick-ReaScripts/Mouse modifiers/Yannick_Insert item at mouse cursor within a measure (like in Studio One).lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Mouse%20modifiers/Yannick_Insert%20item%20at%20mouse%20cursor%20within%20a%20measure%20(like%20in%20Studio%20One).lua",
+        "sha256": "0l3si8k16m8f6982yw4s5lmihgh838a9liwwc4iy2gxf8nk2rlqv"
       }
     ],
     "1.0": [
       {
-        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Insert =START marker, then =END marker at edit cursor.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/3ff366111671ab209448d6579fe47408ebacf8ec/Arrange/Yannick_Insert%20=START%20marker,%20then%20=END%20marker%20at%20edit%20cursor.lua",
-        "sha256": "0jr2bi1nl6w9jqkid2cmkgqk38hmas90y9xwyv9xfygy6ixld76z"
-      }
-    ]
-  },
-  "Yannick_Ableton loop (ctrl+L).lua": {
-    "latest": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Ableton loop (ctrl+L).lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Arrange/Yannick_Ableton%20loop%20(ctrl+L).lua",
-        "sha256": "0lc4k0zs156karj4h3nybrgs21svqkgjlpcyh27aw9r2p5d5jkqx"
-      }
-    ],
-    "1.1": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Ableton loop (ctrl+L).lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Arrange/Yannick_Ableton%20loop%20(ctrl+L).lua",
-        "sha256": "0lc4k0zs156karj4h3nybrgs21svqkgjlpcyh27aw9r2p5d5jkqx"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Ableton loop (ctrl+L).lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/3ff366111671ab209448d6579fe47408ebacf8ec/Arrange/Yannick_Ableton%20loop%20(ctrl+L).lua",
-        "sha256": "1mwqdgj418pypf5b460xn4bpnw4cg519h41685dsf6a3ab58wgm9"
-      }
-    ]
-  },
-  "Yannick_Insert =START and =END markers within selected items area.lua": {
-    "latest": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Insert =START and =END markers within selected items area.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/b8a56a11ef02e71e8d52861cd790201d7482a0c9/Arrange/Yannick_Insert%20=START%20and%20=END%20markers%20within%20selected%20items%20area.lua",
-        "sha256": "08m86ffn880iw1jbhmwnxkm3jx09jx7hvxxaf36ghwcvv5k76vsr"
-      }
-    ],
-    "1.1": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Insert =START and =END markers within selected items area.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/b8a56a11ef02e71e8d52861cd790201d7482a0c9/Arrange/Yannick_Insert%20=START%20and%20=END%20markers%20within%20selected%20items%20area.lua",
-        "sha256": "08m86ffn880iw1jbhmwnxkm3jx09jx7hvxxaf36ghwcvv5k76vsr"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Insert =START and =END markers within selected items area.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/d6dcd20aa0247ac3f352734e42d278dc071c9164/Arrange/Yannick_Insert%20=START%20and%20=END%20markers%20within%20selected%20items%20area.lua",
-        "sha256": "050iqw523f1z8zhfvbcj82hxggchqjmk2wvdq01ppm9n8hvfsibv"
-      }
-    ]
-  },
-  "Yannick_Delete all regions that have start and end points within time selection.lua": {
-    "latest": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Delete all regions that have start and end points within time selection.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/b0d173b005262da21d90370d1ba9a3a9fa0b982f/Arrange/Yannick_Delete%20all%20regions%20that%20have%20start%20and%20end%20points%20within%20time%20selection.lua",
-        "sha256": "1zqwwim9svsxdcjmbr7n67794vkwvb00cmx3y2fqw7xaydxk94cr"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Delete all regions that have start and end points within time selection.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/b0d173b005262da21d90370d1ba9a3a9fa0b982f/Arrange/Yannick_Delete%20all%20regions%20that%20have%20start%20and%20end%20points%20within%20time%20selection.lua",
-        "sha256": "1zqwwim9svsxdcjmbr7n67794vkwvb00cmx3y2fqw7xaydxk94cr"
+        "path": "Scripts/Yannick-ReaScripts/Mouse modifiers/Yannick_Insert item at mouse cursor within a measure (like in Studio One).lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/3ff366111671ab209448d6579fe47408ebacf8ec/Mouse%20modifiers/Yannick_Insert%20item%20at%20mouse%20cursor%20within%20a%20measure%20(like%20in%20Studio%20One).lua",
+        "sha256": "0w34a6q1ga94xmjx07640w251mv3w49grngdbqzmqmigv276f7l5"
       }
     ]
   },
@@ -2738,29 +2584,6 @@
       }
     ]
   },
-  "Yannick_Adjust grid using mousewheel (alternation of straight and triplet).lua": {
-    "latest": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Adjust grid using mousewheel (alternation of straight and triplet).lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Arrange/Yannick_Adjust%20grid%20using%20mousewheel%20(alternation%20of%20straight%20and%20triplet).lua",
-        "sha256": "10mx29qnsbdf02ds3vwwlma5ahxik605g6h6a97kn1m7vwbsbq8p"
-      }
-    ],
-    "1.1": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Adjust grid using mousewheel (alternation of straight and triplet).lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Arrange/Yannick_Adjust%20grid%20using%20mousewheel%20(alternation%20of%20straight%20and%20triplet).lua",
-        "sha256": "10mx29qnsbdf02ds3vwwlma5ahxik605g6h6a97kn1m7vwbsbq8p"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Adjust grid using mousewheel (alternation of straight and triplet).lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/3ff366111671ab209448d6579fe47408ebacf8ec/Arrange/Yannick_Adjust%20grid%20using%20mousewheel%20(alternation%20of%20straight%20and%20triplet).lua",
-        "sha256": "08q5x8nyi1b35m4dcknv372knvww4kaifivrmdmymnj702vfhngi"
-      }
-    ]
-  },
   "Yannick_Insert region from loop points and edit.lua": {
     "latest": [
       {
@@ -2791,26 +2614,56 @@
       }
     ]
   },
-  "Yannick_Restore (paste) tempo markers to the project by replacing the old ones.lua": {
+  "Yannick_Adjust grid using mousewheel (alternation of straight and triplet).lua": {
     "latest": [
       {
-        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Restore (paste) tempo markers to the project by replacing the old ones.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Arrange/Yannick_Restore%20(paste)%20tempo%20markers%20to%20the%20project%20by%20replacing%20the%20old%20ones.lua",
-        "sha256": "19snq9dccy4krym2jxbj80cmvqz1hjn6lfv059d6cs4q58i7n643"
+        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Adjust grid using mousewheel (alternation of straight and triplet).lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Arrange/Yannick_Adjust%20grid%20using%20mousewheel%20(alternation%20of%20straight%20and%20triplet).lua",
+        "sha256": "10mx29qnsbdf02ds3vwwlma5ahxik605g6h6a97kn1m7vwbsbq8p"
       }
     ],
     "1.1": [
       {
-        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Restore (paste) tempo markers to the project by replacing the old ones.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Arrange/Yannick_Restore%20(paste)%20tempo%20markers%20to%20the%20project%20by%20replacing%20the%20old%20ones.lua",
-        "sha256": "19snq9dccy4krym2jxbj80cmvqz1hjn6lfv059d6cs4q58i7n643"
+        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Adjust grid using mousewheel (alternation of straight and triplet).lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Arrange/Yannick_Adjust%20grid%20using%20mousewheel%20(alternation%20of%20straight%20and%20triplet).lua",
+        "sha256": "10mx29qnsbdf02ds3vwwlma5ahxik605g6h6a97kn1m7vwbsbq8p"
       }
     ],
     "1.0": [
       {
-        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Restore (paste) tempo markers to the project by replacing the old ones.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/ffa85fc87cd9df2bdb165efda10538eabcb776c1/Arrange/Yannick_Restore%20(paste)%20tempo%20markers%20to%20the%20project%20by%20replacing%20the%20old%20ones.lua",
-        "sha256": "0va971fgs8hs1xwvkx98chlqhl0dj1jnh6xwhc651f29rnywiihp"
+        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Adjust grid using mousewheel (alternation of straight and triplet).lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/3ff366111671ab209448d6579fe47408ebacf8ec/Arrange/Yannick_Adjust%20grid%20using%20mousewheel%20(alternation%20of%20straight%20and%20triplet).lua",
+        "sha256": "08q5x8nyi1b35m4dcknv372knvww4kaifivrmdmymnj702vfhngi"
+      }
+    ]
+  },
+  "Yannick_Insert region between the start and end point (relative to edit cursor).lua": {
+    "latest": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Insert region between the start and end point (relative to edit cursor).lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Arrange/Yannick_Insert%20region%20between%20the%20start%20and%20end%20point%20(relative%20to%20edit%20cursor).lua",
+        "sha256": "05r8qcvdi93rqc7plwwq655bcdicyyj21qqa6wps1g7fqbv4j205"
+      }
+    ],
+    "1.2": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Insert region between the start and end point (relative to edit cursor).lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Arrange/Yannick_Insert%20region%20between%20the%20start%20and%20end%20point%20(relative%20to%20edit%20cursor).lua",
+        "sha256": "05r8qcvdi93rqc7plwwq655bcdicyyj21qqa6wps1g7fqbv4j205"
+      }
+    ],
+    "1.01": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Insert region between the start and end point (relative to edit cursor).lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/984de42b795a6355a6fa3f46af877093d3295704/Arrange/Yannick_Insert%20region%20between%20the%20start%20and%20end%20point%20(relative%20to%20edit%20cursor).lua",
+        "sha256": "0ic88il4jdzv3xvm7gvvwndcgx477qlqp5gvk3limfay5yh7i53j"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Insert region between the start and end point (relative to edit cursor).lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/3ff366111671ab209448d6579fe47408ebacf8ec/Arrange/Yannick_Insert%20region%20between%20the%20start%20and%20end%20point%20(relative%20to%20edit%20cursor).lua",
+        "sha256": "14ky0n3wdpxi84p8vy293cx05hqqw9zqg56hwzjp1kc1kj9k21bg"
       }
     ]
   },
@@ -2837,6 +2690,29 @@
       }
     ]
   },
+  "Yannick_Ableton loop (ctrl+L).lua": {
+    "latest": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Ableton loop (ctrl+L).lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Arrange/Yannick_Ableton%20loop%20(ctrl+L).lua",
+        "sha256": "0lc4k0zs156karj4h3nybrgs21svqkgjlpcyh27aw9r2p5d5jkqx"
+      }
+    ],
+    "1.1": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Ableton loop (ctrl+L).lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Arrange/Yannick_Ableton%20loop%20(ctrl+L).lua",
+        "sha256": "0lc4k0zs156karj4h3nybrgs21svqkgjlpcyh27aw9r2p5d5jkqx"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Ableton loop (ctrl+L).lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/3ff366111671ab209448d6579fe47408ebacf8ec/Arrange/Yannick_Ableton%20loop%20(ctrl+L).lua",
+        "sha256": "1mwqdgj418pypf5b460xn4bpnw4cg519h41685dsf6a3ab58wgm9"
+      }
+    ]
+  },
   "Yannick_Remove contents of loop points (moving later items).lua": {
     "latest": [
       {
@@ -2857,6 +2733,75 @@
         "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Remove contents of loop points (moving later items).lua",
         "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/94fb132eb9beabed4f697f0344e828f6e459bab3/Arrange/Yannick_Remove%20contents%20of%20loop%20points%20(moving%20later%20items).lua",
         "sha256": "0pdx241wwhvambm2k8z6d2bxw7qsa5vqawyfb2ib7qjbx7bp4gxg"
+      }
+    ]
+  },
+  "Yannick_Delete all regions that have start and end points within time selection.lua": {
+    "latest": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Delete all regions that have start and end points within time selection.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/b0d173b005262da21d90370d1ba9a3a9fa0b982f/Arrange/Yannick_Delete%20all%20regions%20that%20have%20start%20and%20end%20points%20within%20time%20selection.lua",
+        "sha256": "1zqwwim9svsxdcjmbr7n67794vkwvb00cmx3y2fqw7xaydxk94cr"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Delete all regions that have start and end points within time selection.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/b0d173b005262da21d90370d1ba9a3a9fa0b982f/Arrange/Yannick_Delete%20all%20regions%20that%20have%20start%20and%20end%20points%20within%20time%20selection.lua",
+        "sha256": "1zqwwim9svsxdcjmbr7n67794vkwvb00cmx3y2fqw7xaydxk94cr"
+      }
+    ]
+  },
+  "Yannick_Insert =START marker, then =END marker at edit cursor.lua": {
+    "latest": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Insert =START marker, then =END marker at edit cursor.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Arrange/Yannick_Insert%20=START%20marker,%20then%20=END%20marker%20at%20edit%20cursor.lua",
+        "sha256": "0779sjb3k9dmik1szb6innibz8f26215s64icifx0vn597cd0gcf"
+      }
+    ],
+    "1.2": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Insert =START marker, then =END marker at edit cursor.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Arrange/Yannick_Insert%20=START%20marker,%20then%20=END%20marker%20at%20edit%20cursor.lua",
+        "sha256": "0779sjb3k9dmik1szb6innibz8f26215s64icifx0vn597cd0gcf"
+      }
+    ],
+    "1.1": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Insert =START marker, then =END marker at edit cursor.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/657f2e94b7e7f623173a4f3f2d4f52f614890874/Arrange/Yannick_Insert%20=START%20marker,%20then%20=END%20marker%20at%20edit%20cursor.lua",
+        "sha256": "0grfry48n787g229nqz8mnwxqak2zrwnkiqschvggfrmaimbir96"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Insert =START marker, then =END marker at edit cursor.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/3ff366111671ab209448d6579fe47408ebacf8ec/Arrange/Yannick_Insert%20=START%20marker,%20then%20=END%20marker%20at%20edit%20cursor.lua",
+        "sha256": "0jr2bi1nl6w9jqkid2cmkgqk38hmas90y9xwyv9xfygy6ixld76z"
+      }
+    ]
+  },
+  "Yannick_Restore (paste) tempo markers to the project by replacing the old ones.lua": {
+    "latest": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Restore (paste) tempo markers to the project by replacing the old ones.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Arrange/Yannick_Restore%20(paste)%20tempo%20markers%20to%20the%20project%20by%20replacing%20the%20old%20ones.lua",
+        "sha256": "19snq9dccy4krym2jxbj80cmvqz1hjn6lfv059d6cs4q58i7n643"
+      }
+    ],
+    "1.1": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Restore (paste) tempo markers to the project by replacing the old ones.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Arrange/Yannick_Restore%20(paste)%20tempo%20markers%20to%20the%20project%20by%20replacing%20the%20old%20ones.lua",
+        "sha256": "19snq9dccy4krym2jxbj80cmvqz1hjn6lfv059d6cs4q58i7n643"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Restore (paste) tempo markers to the project by replacing the old ones.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/ffa85fc87cd9df2bdb165efda10538eabcb776c1/Arrange/Yannick_Restore%20(paste)%20tempo%20markers%20to%20the%20project%20by%20replacing%20the%20old%20ones.lua",
+        "sha256": "0va971fgs8hs1xwvkx98chlqhl0dj1jnh6xwhc651f29rnywiihp"
       }
     ]
   },
@@ -2883,26 +2828,26 @@
       }
     ]
   },
-  "Yannick_Remove (clear) time selection then loop points.lua": {
+  "Yannick_Insert =START and =END markers within selected items area.lua": {
     "latest": [
       {
-        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Remove (clear) time selection then loop points.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Arrange/Yannick_Remove%20(clear)%20time%20selection%20then%20loop%20points.lua",
-        "sha256": "144ywk8jr41hd5qbnyqa36nya3jhvxi39awyl71xg0c4qqhw6c26"
+        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Insert =START and =END markers within selected items area.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/b8a56a11ef02e71e8d52861cd790201d7482a0c9/Arrange/Yannick_Insert%20=START%20and%20=END%20markers%20within%20selected%20items%20area.lua",
+        "sha256": "08m86ffn880iw1jbhmwnxkm3jx09jx7hvxxaf36ghwcvv5k76vsr"
       }
     ],
     "1.1": [
       {
-        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Remove (clear) time selection then loop points.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Arrange/Yannick_Remove%20(clear)%20time%20selection%20then%20loop%20points.lua",
-        "sha256": "144ywk8jr41hd5qbnyqa36nya3jhvxi39awyl71xg0c4qqhw6c26"
+        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Insert =START and =END markers within selected items area.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/b8a56a11ef02e71e8d52861cd790201d7482a0c9/Arrange/Yannick_Insert%20=START%20and%20=END%20markers%20within%20selected%20items%20area.lua",
+        "sha256": "08m86ffn880iw1jbhmwnxkm3jx09jx7hvxxaf36ghwcvv5k76vsr"
       }
     ],
     "1.0": [
       {
-        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Remove (clear) time selection then loop points.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/431d8549557d219659ea8d88fedb57d45e75a0f1/Arrange/Yannick_Remove%20(clear)%20time%20selection%20then%20loop%20points.lua",
-        "sha256": "0fyyklmbmi6ypv5a1zsr0clhla71x6c0ab8hpass3bxbj7kyl3xy"
+        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Insert =START and =END markers within selected items area.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/d6dcd20aa0247ac3f352734e42d278dc071c9164/Arrange/Yannick_Insert%20=START%20and%20=END%20markers%20within%20selected%20items%20area.lua",
+        "sha256": "050iqw523f1z8zhfvbcj82hxggchqjmk2wvdq01ppm9n8hvfsibv"
       }
     ]
   },
@@ -2943,6 +2888,29 @@
       }
     ]
   },
+  "Yannick_Remove (clear) time selection then loop points.lua": {
+    "latest": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Remove (clear) time selection then loop points.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Arrange/Yannick_Remove%20(clear)%20time%20selection%20then%20loop%20points.lua",
+        "sha256": "144ywk8jr41hd5qbnyqa36nya3jhvxi39awyl71xg0c4qqhw6c26"
+      }
+    ],
+    "1.1": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Remove (clear) time selection then loop points.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Arrange/Yannick_Remove%20(clear)%20time%20selection%20then%20loop%20points.lua",
+        "sha256": "144ywk8jr41hd5qbnyqa36nya3jhvxi39awyl71xg0c4qqhw6c26"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Remove (clear) time selection then loop points.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/431d8549557d219659ea8d88fedb57d45e75a0f1/Arrange/Yannick_Remove%20(clear)%20time%20selection%20then%20loop%20points.lua",
+        "sha256": "0fyyklmbmi6ypv5a1zsr0clhla71x6c0ab8hpass3bxbj7kyl3xy"
+      }
+    ]
+  },
   "Yannick_Adjust grid using mousewheel.lua": {
     "latest": [
       {
@@ -2959,33 +2927,70 @@
       }
     ]
   },
-  "Yannick_Insert region between the start and end point (relative to edit cursor).lua": {
+  "Yannick_Set selected track color to project markers and regions at edit cursor position.lua": {
     "latest": [
       {
-        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Insert region between the start and end point (relative to edit cursor).lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Arrange/Yannick_Insert%20region%20between%20the%20start%20and%20end%20point%20(relative%20to%20edit%20cursor).lua",
-        "sha256": "05r8qcvdi93rqc7plwwq655bcdicyyj21qqa6wps1g7fqbv4j205"
+        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Set selected track color to project markers and regions at edit cursor position.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Arrange/Yannick_Set%20selected%20track%20color%20to%20project%20markers%20and%20regions%20at%20edit%20cursor%20position.lua",
+        "sha256": "1zkv4gi7hafa6zih2f5gpx83rwypa0libkgwzwmw8ig85z23h8n0"
+      }
+    ],
+    "1.3": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Set selected track color to project markers and regions at edit cursor position.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Arrange/Yannick_Set%20selected%20track%20color%20to%20project%20markers%20and%20regions%20at%20edit%20cursor%20position.lua",
+        "sha256": "1zkv4gi7hafa6zih2f5gpx83rwypa0libkgwzwmw8ig85z23h8n0"
       }
     ],
     "1.2": [
       {
-        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Insert region between the start and end point (relative to edit cursor).lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Arrange/Yannick_Insert%20region%20between%20the%20start%20and%20end%20point%20(relative%20to%20edit%20cursor).lua",
-        "sha256": "05r8qcvdi93rqc7plwwq655bcdicyyj21qqa6wps1g7fqbv4j205"
+        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Set selected track color to project markers and regions at edit cursor position.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/fadc295502c18d5d13c8a895af2cc598eeb88767/Arrange/Yannick_Set%20selected%20track%20color%20to%20project%20markers%20and%20regions%20at%20edit%20cursor%20position.lua",
+        "sha256": "1sidpij0jrr13vgvcqf0w3c4wck585vq1hv5hzj5bzi087vnd844"
       }
     ],
-    "1.01": [
+    "1.1": [
       {
-        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Insert region between the start and end point (relative to edit cursor).lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/984de42b795a6355a6fa3f46af877093d3295704/Arrange/Yannick_Insert%20region%20between%20the%20start%20and%20end%20point%20(relative%20to%20edit%20cursor).lua",
-        "sha256": "0ic88il4jdzv3xvm7gvvwndcgx477qlqp5gvk3limfay5yh7i53j"
+        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Set selected track color to project markers and regions at edit cursor position.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/2a0a30a6656449f1e6e23058d232fb110b26209e/Arrange/Yannick_Set%20selected%20track%20color%20to%20project%20markers%20and%20regions%20at%20edit%20cursor%20position.lua",
+        "sha256": "003p8hqs98hlip8c8zlkg76jc2g785h1azpadjiwfs8jqiq4hz82"
       }
     ],
     "1.0": [
       {
-        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Insert region between the start and end point (relative to edit cursor).lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/3ff366111671ab209448d6579fe47408ebacf8ec/Arrange/Yannick_Insert%20region%20between%20the%20start%20and%20end%20point%20(relative%20to%20edit%20cursor).lua",
-        "sha256": "14ky0n3wdpxi84p8vy293cx05hqqw9zqg56hwzjp1kc1kj9k21bg"
+        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Set selected track color to project markers and regions at edit cursor position.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/e2b47b283f99b7238ef13791041b1270598bb039/Arrange/Yannick_Set%20selected%20track%20color%20to%20project%20markers%20and%20regions%20at%20edit%20cursor%20position.lua",
+        "sha256": "0dx76dacvlzc8hb790jiqvy7vl1z91w922h2y4chbbpjz5cznybp"
+      }
+    ]
+  },
+  "Yannick_Snap the grid at edit cursor using mousewheel or move edit cursor by step.lua": {
+    "latest": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Snap the grid at edit cursor using mousewheel or move edit cursor by step.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Arrange/Yannick_Snap%20the%20grid%20at%20edit%20cursor%20using%20mousewheel%20or%20move%20edit%20cursor%20by%20step.lua",
+        "sha256": "1x2gv0m65f1s69lqyxiv85hz3l5c8nnpq2wdprvpl63bl1brv822"
+      }
+    ],
+    "1.2": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Snap the grid at edit cursor using mousewheel or move edit cursor by step.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Arrange/Yannick_Snap%20the%20grid%20at%20edit%20cursor%20using%20mousewheel%20or%20move%20edit%20cursor%20by%20step.lua",
+        "sha256": "1x2gv0m65f1s69lqyxiv85hz3l5c8nnpq2wdprvpl63bl1brv822"
+      }
+    ],
+    "1.1": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Snap the grid at edit cursor using mousewheel or move edit cursor by step.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/48d73532df416aa88014323bdef6d30f810b67ea/Arrange/Yannick_Snap%20the%20grid%20at%20edit%20cursor%20using%20mousewheel%20or%20move%20edit%20cursor%20by%20step.lua",
+        "sha256": "1ks7gvisk1p2lplr9bif6z4r7n7b23gbs02wclgam6ra36c3yzvd"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Snap the grid at edit cursor using mousewheel or move edit cursor by step.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/3ff366111671ab209448d6579fe47408ebacf8ec/Arrange/Yannick_Snap%20the%20grid%20at%20edit%20cursor%20using%20mousewheel%20or%20move%20edit%20cursor%20by%20step.lua",
+        "sha256": "0kv396f4h31bgagg59vhimw8h7k5ql7qp9gzqyy0cilwfh2ppqi5"
       }
     ]
   },
@@ -3049,43 +3054,6 @@
       }
     ]
   },
-  "Yannick_Set selected track color to project markers and regions at edit cursor position.lua": {
-    "latest": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Set selected track color to project markers and regions at edit cursor position.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Arrange/Yannick_Set%20selected%20track%20color%20to%20project%20markers%20and%20regions%20at%20edit%20cursor%20position.lua",
-        "sha256": "1zkv4gi7hafa6zih2f5gpx83rwypa0libkgwzwmw8ig85z23h8n0"
-      }
-    ],
-    "1.3": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Set selected track color to project markers and regions at edit cursor position.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Arrange/Yannick_Set%20selected%20track%20color%20to%20project%20markers%20and%20regions%20at%20edit%20cursor%20position.lua",
-        "sha256": "1zkv4gi7hafa6zih2f5gpx83rwypa0libkgwzwmw8ig85z23h8n0"
-      }
-    ],
-    "1.2": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Set selected track color to project markers and regions at edit cursor position.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/fadc295502c18d5d13c8a895af2cc598eeb88767/Arrange/Yannick_Set%20selected%20track%20color%20to%20project%20markers%20and%20regions%20at%20edit%20cursor%20position.lua",
-        "sha256": "1sidpij0jrr13vgvcqf0w3c4wck585vq1hv5hzj5bzi087vnd844"
-      }
-    ],
-    "1.1": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Set selected track color to project markers and regions at edit cursor position.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/2a0a30a6656449f1e6e23058d232fb110b26209e/Arrange/Yannick_Set%20selected%20track%20color%20to%20project%20markers%20and%20regions%20at%20edit%20cursor%20position.lua",
-        "sha256": "003p8hqs98hlip8c8zlkg76jc2g785h1azpadjiwfs8jqiq4hz82"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Set selected track color to project markers and regions at edit cursor position.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/e2b47b283f99b7238ef13791041b1270598bb039/Arrange/Yannick_Set%20selected%20track%20color%20to%20project%20markers%20and%20regions%20at%20edit%20cursor%20position.lua",
-        "sha256": "0dx76dacvlzc8hb790jiqvy7vl1z91w922h2y4chbbpjz5cznybp"
-      }
-    ]
-  },
   "Yannick_Switch previous grid (alternation of straight and triplet).lua": {
     "latest": [
       {
@@ -3109,49 +3077,65 @@
       }
     ]
   },
-  "Yannick_Snap the grid at edit cursor using mousewheel or move edit cursor by step.lua": {
+  "Yannick_Open repository folder.lua": {
     "latest": [
       {
-        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Snap the grid at edit cursor using mousewheel or move edit cursor by step.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Arrange/Yannick_Snap%20the%20grid%20at%20edit%20cursor%20using%20mousewheel%20or%20move%20edit%20cursor%20by%20step.lua",
-        "sha256": "1x2gv0m65f1s69lqyxiv85hz3l5c8nnpq2wdprvpl63bl1brv822"
+        "path": "Scripts/Yannick-ReaScripts/Managing Yannick Scripts/Yannick_Open repository folder.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/51567264908af84c7973e857ea496a9912a614a8/Managing%20Yannick%20Scripts/Yannick_Open%20repository%20folder.lua",
+        "sha256": "17wiv2hg45p5fnld72kmw7pmc2x4k5qln2z65ww90gzmn0azs88q"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Managing Yannick Scripts/Yannick_Open repository folder.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/51567264908af84c7973e857ea496a9912a614a8/Managing%20Yannick%20Scripts/Yannick_Open%20repository%20folder.lua",
+        "sha256": "17wiv2hg45p5fnld72kmw7pmc2x4k5qln2z65ww90gzmn0azs88q"
+      }
+    ]
+  },
+  "Yannick_Duplicate in one file Lua script from my repository by name from clipboard for customisation.lua": {
+    "latest": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Managing Yannick Scripts/Yannick_Duplicate in one file Lua script from my repository by name from clipboard for customisation.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/04ec5ac4015b72a22d82f05f97b5c1e43ea62c86/Managing%20Yannick%20Scripts/Yannick_Duplicate%20in%20one%20file%20Lua%20script%20from%20my%20repository%20by%20name%20from%20clipboard%20for%20customisation.lua",
+        "sha256": "0gi5cmpywa17fwi7y9k6gm7i5gshkm12fn0w1y9qwx7cjp7i0m2h"
       }
     ],
     "1.2": [
       {
-        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Snap the grid at edit cursor using mousewheel or move edit cursor by step.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/f481c83fc156bccbdde17d2106fb8a86b2b78638/Arrange/Yannick_Snap%20the%20grid%20at%20edit%20cursor%20using%20mousewheel%20or%20move%20edit%20cursor%20by%20step.lua",
-        "sha256": "1x2gv0m65f1s69lqyxiv85hz3l5c8nnpq2wdprvpl63bl1brv822"
+        "path": "Scripts/Yannick-ReaScripts/Managing Yannick Scripts/Yannick_Duplicate in one file Lua script from my repository by name from clipboard for customisation.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/04ec5ac4015b72a22d82f05f97b5c1e43ea62c86/Managing%20Yannick%20Scripts/Yannick_Duplicate%20in%20one%20file%20Lua%20script%20from%20my%20repository%20by%20name%20from%20clipboard%20for%20customisation.lua",
+        "sha256": "0gi5cmpywa17fwi7y9k6gm7i5gshkm12fn0w1y9qwx7cjp7i0m2h"
       }
     ],
     "1.1": [
       {
-        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Snap the grid at edit cursor using mousewheel or move edit cursor by step.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/48d73532df416aa88014323bdef6d30f810b67ea/Arrange/Yannick_Snap%20the%20grid%20at%20edit%20cursor%20using%20mousewheel%20or%20move%20edit%20cursor%20by%20step.lua",
-        "sha256": "1ks7gvisk1p2lplr9bif6z4r7n7b23gbs02wclgam6ra36c3yzvd"
+        "path": "Scripts/Yannick-ReaScripts/Managing Yannick Scripts/Yannick_Duplicate in one file Lua script from my repository by name from clipboard for customisation.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/6d932ff1731bb57044bb91fee9406d824ff1e9be/Managing%20Yannick%20Scripts/Yannick_Duplicate%20in%20one%20file%20Lua%20script%20from%20my%20repository%20by%20name%20from%20clipboard%20for%20customisation.lua",
+        "sha256": "0k3i8bq79yhyyds2iiqc9bdvdzyv4f1hmnysgm0bfjagqh7i73ff"
       }
     ],
     "1.0": [
       {
-        "path": "Scripts/Yannick-ReaScripts/Arrange/Yannick_Snap the grid at edit cursor using mousewheel or move edit cursor by step.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/3ff366111671ab209448d6579fe47408ebacf8ec/Arrange/Yannick_Snap%20the%20grid%20at%20edit%20cursor%20using%20mousewheel%20or%20move%20edit%20cursor%20by%20step.lua",
-        "sha256": "0kv396f4h31bgagg59vhimw8h7k5ql7qp9gzqyy0cilwfh2ppqi5"
+        "path": "Scripts/Yannick-ReaScripts/Managing Yannick Scripts/Yannick_Duplicate in one file Lua script from my repository by name from clipboard for customisation.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/c503eb85bb8f3fedf675c5d119325f0f452a0f93/Managing%20Yannick%20Scripts/Yannick_Duplicate%20in%20one%20file%20Lua%20script%20from%20my%20repository%20by%20name%20from%20clipboard%20for%20customisation.lua",
+        "sha256": "0m2682n5ynjmcjshmd8psp1vi1amdpy1chgbbvfjcvmirh78mb5x"
       }
     ]
   },
-  "Yannick_Transport - Toggle Play or Stop-Pause project depending on toolbar button state.lua": {
+  "Yannick_Open folder with duplicates.lua": {
     "latest": [
       {
-        "path": "Scripts/Yannick-ReaScripts/Scripts with config files/Transport/Yannick_Transport - Toggle Play or Stop-Pause project depending on toolbar button state.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/d3456cbdfb1baad0670a8f8ace954c1aee44ef5c/Scripts%20with%20config%20files/Transport/Yannick_Transport%20-%20Toggle%20Play%20or%20Stop-Pause%20project%20depending%20on%20toolbar%20button%20state.lua",
-        "sha256": "0i6wbr8w1r31fznnvg35qv2rq0rh8spvpd0q6skl7xk21iks814j"
+        "path": "Scripts/Yannick-ReaScripts/Managing Yannick Scripts/Yannick_Open folder with duplicates.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/51567264908af84c7973e857ea496a9912a614a8/Managing%20Yannick%20Scripts/Yannick_Open%20folder%20with%20duplicates.lua",
+        "sha256": "1yhwijv2lrnxqnmp1wg3yiyzshppqnl5rl01v8505l3sazzihbcg"
       }
     ],
     "1.0": [
       {
-        "path": "Scripts/Yannick-ReaScripts/Scripts with config files/Transport/Yannick_Transport - Toggle Play or Stop-Pause project depending on toolbar button state.lua",
-        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/d3456cbdfb1baad0670a8f8ace954c1aee44ef5c/Scripts%20with%20config%20files/Transport/Yannick_Transport%20-%20Toggle%20Play%20or%20Stop-Pause%20project%20depending%20on%20toolbar%20button%20state.lua",
-        "sha256": "0i6wbr8w1r31fznnvg35qv2rq0rh8spvpd0q6skl7xk21iks814j"
+        "path": "Scripts/Yannick-ReaScripts/Managing Yannick Scripts/Yannick_Open folder with duplicates.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/51567264908af84c7973e857ea496a9912a614a8/Managing%20Yannick%20Scripts/Yannick_Open%20folder%20with%20duplicates.lua",
+        "sha256": "1yhwijv2lrnxqnmp1wg3yiyzshppqnl5rl01v8505l3sazzihbcg"
       }
     ]
   },
@@ -3168,6 +3152,22 @@
         "path": "Scripts/Yannick-ReaScripts/Scripts with config files/Transport/Yannick_Transport - Off or On toolbar button - Stop or Pause (save state after REAPER reboot).lua",
         "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/d3456cbdfb1baad0670a8f8ace954c1aee44ef5c/Scripts%20with%20config%20files/Transport/Yannick_Transport%20-%20Off%20or%20On%20toolbar%20button%20-%20Stop%20or%20Pause%20(save%20state%20after%20REAPER%20reboot).lua",
         "sha256": "0hm93plfgv4hmvzcj34fhrg3y26manarb31wi1fz4fkjk0bw0vp6"
+      }
+    ]
+  },
+  "Yannick_Transport - Toggle Play or Stop-Pause project depending on toolbar button state.lua": {
+    "latest": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Scripts with config files/Transport/Yannick_Transport - Toggle Play or Stop-Pause project depending on toolbar button state.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/d3456cbdfb1baad0670a8f8ace954c1aee44ef5c/Scripts%20with%20config%20files/Transport/Yannick_Transport%20-%20Toggle%20Play%20or%20Stop-Pause%20project%20depending%20on%20toolbar%20button%20state.lua",
+        "sha256": "0i6wbr8w1r31fznnvg35qv2rq0rh8spvpd0q6skl7xk21iks814j"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/Yannick-ReaScripts/Scripts with config files/Transport/Yannick_Transport - Toggle Play or Stop-Pause project depending on toolbar button state.lua",
+        "url": "https://github.com/Yaunick/Yannick-ReaScripts/raw/d3456cbdfb1baad0670a8f8ace954c1aee44ef5c/Scripts%20with%20config%20files/Transport/Yannick_Transport%20-%20Toggle%20Play%20or%20Stop-Pause%20project%20depending%20on%20toolbar%20button%20state.lua",
+        "sha256": "0i6wbr8w1r31fznnvg35qv2rq0rh8spvpd0q6skl7xk21iks814j"
       }
     ]
   }

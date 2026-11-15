@@ -71,127 +71,264 @@
     "latest": [
       {
         "path": "Effects/ReJJ/ReEQ2/Dependencies/analog-fast.jsfx-inc",
-        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.2.0/ReEQ2/Dependencies/analog-fast.jsfx-inc",
-        "sha256": "09m09w9abpc3h13fgxvmb4m6fvjswdxnma6rjhlxv0s4r79hk9db"
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Dependencies/analog-fast.jsfx-inc",
+        "sha256": "05l23yaxanf37a4hzvgmk7sbd8g0va3k60aypqf3vwaxhvfkl3b1"
+      },
+      {
+        "path": "Effects/ReJJ/ReEQ2/Dependencies/analog-tables.jsfx-inc",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Dependencies/analog-tables.jsfx-inc",
+        "sha256": "1wp592jnx8005h72qdgr9fcirfdanxsjchk1yyl0zs7yqg52p5gx"
       },
       {
         "path": "Effects/ReJJ/ReEQ2/Dependencies/ivantsov_filter.jsfx-inc",
-        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.2.0/ReEQ2/Dependencies/ivantsov_filter.jsfx-inc",
-        "sha256": "1xxa95jsg7ld2s9lja07adxsi6iw14kfc3ih40xhb2cr297dlbil"
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Dependencies/ivantsov_filter.jsfx-inc",
+        "sha256": "1rylmzndbzdpwmjl8rg5j17imsfpl9als8pil9cm0jd8v76w8llw"
       },
       {
         "path": "Effects/ReJJ/ReEQ2/Dependencies/reeq-analog-adapter.jsfx-inc",
-        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.2.0/ReEQ2/Dependencies/reeq-analog-adapter.jsfx-inc",
-        "sha256": "1zygjlsja8bk7zipczld94hfznzvb3713v2cca67i7wi48nnzr2j"
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Dependencies/reeq-analog-adapter.jsfx-inc",
+        "sha256": "0l80ilz736kc5snncydm5lh75490xyynxw67lz7g5cn3wiz6i3fy"
       },
       {
         "path": "Effects/ReJJ/ReEQ2/Dependencies/spectrum.jsfx-inc",
-        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.2.0/ReEQ2/Dependencies/spectrum.jsfx-inc",
-        "sha256": "16n5p3885pknxfzp7g0gz60hqgwx050hpyq4nhz39jqvi36q56dk"
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Dependencies/spectrum.jsfx-inc",
+        "sha256": "0vcx5v2r4sp6paqdvr2b9krz25pqqf5mhl2m7k4gqqjp0f2svzxi"
       },
       {
         "path": "Effects/ReJJ/ReEQ2/Dependencies/wide-curves.jsfx-inc",
-        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.2.0/ReEQ2/Dependencies/wide-curves.jsfx-inc",
-        "sha256": "0ac8y6h972k5gmkjpj16i31l33vw5gjfv68cdd7ams191jxpj0p6"
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Dependencies/wide-curves.jsfx-inc",
+        "sha256": "13y9yr8iqiha3jhclg15yix0m0vpdmkfmyzgdk1hj791svy5s9xq"
       },
       {
         "path": "Effects/ReJJ/ReEQ2/Dependencies/wide-math.jsfx-inc",
-        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.2.0/ReEQ2/Dependencies/wide-math.jsfx-inc",
-        "sha256": "120pn6h3lni02bkfycwkic0698a35jk0cnsn7lgfxbzz0x8avjdd"
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Dependencies/wide-math.jsfx-inc",
+        "sha256": "1bib1pbdqfamxrr4vl5xiw9rrfsmk0sf0jwiagllfnh29yl3xpzz"
       },
       {
         "path": "Effects/ReJJ/ReEQ2/ReEQ upgrade to ReEQ2.lua",
-        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.2.0/Scripts/ReEQ%20upgrade%20to%20ReEQ2.lua",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/Scripts/ReEQ%20upgrade%20to%20ReEQ2.lua",
         "sha256": "0ykgabqbpsr7qz5iys4kwxa7yh7iv3vwdf5pwa4dg4fnlz01pqym"
       },
       {
         "path": "Effects/ReJJ/ReEQ2/ReEQ2 Theme Editor.lua",
-        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.2.0/Scripts/ReEQ2%20Theme%20Editor.lua",
-        "sha256": "1dkmncjmvzn2bg58hd5n3vrlmq6mahflg9c90x8hm07sk4qpqzkj"
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/Scripts/ReEQ2%20Theme%20Editor.lua",
+        "sha256": "17kp6kz04skh9xyczbcyj4jzdqalmm77p6ckldmrc53k8cg97g69"
       },
       {
         "path": "Effects/ReJJ/ReEQ2/ReEQ2.jsfx",
-        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.2.0/ReEQ2/ReEQ2.jsfx",
-        "sha256": "05a2kf2hcghv67xwsavvp0wp7vm1dd43zfxl5yihdgrqjiai1013"
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/ReEQ2.jsfx",
+        "sha256": "17fhdmf0kvvy8rwwycm7y83l2pmss6fq76jfjjaz6k2585v29svr"
       },
       {
         "path": "Effects/ReJJ/ReEQ2/ReEQ2/Themes/Amber.txt",
-        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.2.0/ReEQ2/Themes/Amber.txt",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Themes/Amber.txt",
         "sha256": "0yi3wcv7s8891dd63rcln9n2kiqcm7r1im7xcsbb95kwnf0vlmcd"
       },
       {
         "path": "Effects/ReJJ/ReEQ2/ReEQ2/Themes/Default.txt",
-        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.2.0/ReEQ2/Themes/Default.txt",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Themes/Default.txt",
         "sha256": "0sdjxp59kjcw3h3f055ab8mfzmasfzi11kv00x95p07mxqpb455b"
       },
       {
         "path": "Effects/ReJJ/ReEQ2/ReEQ2/Themes/Espresso.txt",
-        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.2.0/ReEQ2/Themes/Espresso.txt",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Themes/Espresso.txt",
         "sha256": "0ldrk6sk0ly3xj2b6dpkskd8jwxl47kbvhf6x7m45fhmz43v8lfv"
       },
       {
         "path": "Effects/ReJJ/ReEQ2/ReEQ2/Themes/Fjord.txt",
-        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.2.0/ReEQ2/Themes/Fjord.txt",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Themes/Fjord.txt",
         "sha256": "0yasklkw9wvhm1ndks3855c5imf9zxb44cklvlcjn2mckgifgf32"
       },
       {
         "path": "Effects/ReJJ/ReEQ2/ReEQ2/Themes/Forest.txt",
-        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.2.0/ReEQ2/Themes/Forest.txt",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Themes/Forest.txt",
         "sha256": "0mzkw6rscahazf163arphd5q647pfp2mnrpzj2kmz2ns11b5zvg3"
       },
       {
         "path": "Effects/ReJJ/ReEQ2/ReEQ2/Themes/Glacier.txt",
-        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.2.0/ReEQ2/Themes/Glacier.txt",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Themes/Glacier.txt",
         "sha256": "1768jzd0lrlkmdjnqjgv5qd3aad472wx6vsqcda9a56v9awmh79q"
       },
       {
         "path": "Effects/ReJJ/ReEQ2/ReEQ2/Themes/High Contrast.txt",
-        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.2.0/ReEQ2/Themes/High%20Contrast.txt",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Themes/High%20Contrast.txt",
         "sha256": "13x30yf2xp4c1g6pzm2zrf48syyb19r80pas7gpbvjbasvnyzdlh"
       },
       {
         "path": "Effects/ReJJ/ReEQ2/ReEQ2/Themes/Matcha.txt",
-        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.2.0/ReEQ2/Themes/Matcha.txt",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Themes/Matcha.txt",
         "sha256": "015pdjm2r7wci467dib5k2xfd0c6p51c20zym8myyrl0pcijl8k8"
       },
       {
         "path": "Effects/ReJJ/ReEQ2/ReEQ2/Themes/Midnight Neon.txt",
-        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.2.0/ReEQ2/Themes/Midnight%20Neon.txt",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Themes/Midnight%20Neon.txt",
         "sha256": "1naydnkgw6lxqxvyb5gb4lc4gvjssal7lgdnnipa4nbrvxyq3hwr"
       },
       {
         "path": "Effects/ReJJ/ReEQ2/ReEQ2/Themes/Mono.txt",
-        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.2.0/ReEQ2/Themes/Mono.txt",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Themes/Mono.txt",
         "sha256": "0imwsxa0kzkmf5ax15jvxf9p352pmc86qslhbd77s7w69jb1j8gn"
       },
       {
         "path": "Effects/ReJJ/ReEQ2/ReEQ2/Themes/Ocean.txt",
-        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.2.0/ReEQ2/Themes/Ocean.txt",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Themes/Ocean.txt",
         "sha256": "1lygf8mqg6hn0va9khs9bphcic0kjgksxsfmg1cjx50hshw3wis0"
       },
       {
         "path": "Effects/ReJJ/ReEQ2/ReEQ2/Themes/Paper.txt",
-        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.2.0/ReEQ2/Themes/Paper.txt",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Themes/Paper.txt",
         "sha256": "04yq3l0bzl9669icaml2fkxkwa4jkamnw6cfb9fjwylpl4f4nzzv"
       },
       {
         "path": "Effects/ReJJ/ReEQ2/ReEQ2/Themes/Phosphor.txt",
-        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.2.0/ReEQ2/Themes/Phosphor.txt",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Themes/Phosphor.txt",
         "sha256": "0m5mvsi233f9df7f27dy1ffk99y9apmj3gzckria1sjj34w1n3df"
       },
       {
         "path": "Effects/ReJJ/ReEQ2/ReEQ2/Themes/Rose.txt",
-        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.2.0/ReEQ2/Themes/Rose.txt",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Themes/Rose.txt",
         "sha256": "0km6p0h7blgwvia418488402r9fn58whrcxbq1cjpk6c9s2brayc"
       },
       {
         "path": "Effects/ReJJ/ReEQ2/ReEQ2/Themes/Sunset.txt",
-        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.2.0/ReEQ2/Themes/Sunset.txt",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Themes/Sunset.txt",
         "sha256": "1j99s5qrbsqgq1qknx9zcwwj5yz059z3kqmjzcf15rm6h68gby13"
       },
       {
         "path": "Effects/ReJJ/ReEQ2/ReEQ2/Themes/Synthwave.txt",
-        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.2.0/ReEQ2/Themes/Synthwave.txt",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Themes/Synthwave.txt",
+        "sha256": "1sdkdhg3rrja0q4a7vk1fgcmkhw5cwyb0409lhr5zbapapfapmym"
+      }
+    ],
+    "2.3.0": [
+      {
+        "path": "Effects/ReJJ/ReEQ2/Dependencies/analog-fast.jsfx-inc",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Dependencies/analog-fast.jsfx-inc",
+        "sha256": "05l23yaxanf37a4hzvgmk7sbd8g0va3k60aypqf3vwaxhvfkl3b1"
+      },
+      {
+        "path": "Effects/ReJJ/ReEQ2/Dependencies/analog-tables.jsfx-inc",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Dependencies/analog-tables.jsfx-inc",
+        "sha256": "1wp592jnx8005h72qdgr9fcirfdanxsjchk1yyl0zs7yqg52p5gx"
+      },
+      {
+        "path": "Effects/ReJJ/ReEQ2/Dependencies/ivantsov_filter.jsfx-inc",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Dependencies/ivantsov_filter.jsfx-inc",
+        "sha256": "1rylmzndbzdpwmjl8rg5j17imsfpl9als8pil9cm0jd8v76w8llw"
+      },
+      {
+        "path": "Effects/ReJJ/ReEQ2/Dependencies/reeq-analog-adapter.jsfx-inc",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Dependencies/reeq-analog-adapter.jsfx-inc",
+        "sha256": "0l80ilz736kc5snncydm5lh75490xyynxw67lz7g5cn3wiz6i3fy"
+      },
+      {
+        "path": "Effects/ReJJ/ReEQ2/Dependencies/spectrum.jsfx-inc",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Dependencies/spectrum.jsfx-inc",
+        "sha256": "0vcx5v2r4sp6paqdvr2b9krz25pqqf5mhl2m7k4gqqjp0f2svzxi"
+      },
+      {
+        "path": "Effects/ReJJ/ReEQ2/Dependencies/wide-curves.jsfx-inc",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Dependencies/wide-curves.jsfx-inc",
+        "sha256": "13y9yr8iqiha3jhclg15yix0m0vpdmkfmyzgdk1hj791svy5s9xq"
+      },
+      {
+        "path": "Effects/ReJJ/ReEQ2/Dependencies/wide-math.jsfx-inc",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Dependencies/wide-math.jsfx-inc",
+        "sha256": "1bib1pbdqfamxrr4vl5xiw9rrfsmk0sf0jwiagllfnh29yl3xpzz"
+      },
+      {
+        "path": "Effects/ReJJ/ReEQ2/ReEQ upgrade to ReEQ2.lua",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/Scripts/ReEQ%20upgrade%20to%20ReEQ2.lua",
+        "sha256": "0ykgabqbpsr7qz5iys4kwxa7yh7iv3vwdf5pwa4dg4fnlz01pqym"
+      },
+      {
+        "path": "Effects/ReJJ/ReEQ2/ReEQ2 Theme Editor.lua",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/Scripts/ReEQ2%20Theme%20Editor.lua",
+        "sha256": "17kp6kz04skh9xyczbcyj4jzdqalmm77p6ckldmrc53k8cg97g69"
+      },
+      {
+        "path": "Effects/ReJJ/ReEQ2/ReEQ2.jsfx",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/ReEQ2.jsfx",
+        "sha256": "17fhdmf0kvvy8rwwycm7y83l2pmss6fq76jfjjaz6k2585v29svr"
+      },
+      {
+        "path": "Effects/ReJJ/ReEQ2/ReEQ2/Themes/Amber.txt",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Themes/Amber.txt",
+        "sha256": "0yi3wcv7s8891dd63rcln9n2kiqcm7r1im7xcsbb95kwnf0vlmcd"
+      },
+      {
+        "path": "Effects/ReJJ/ReEQ2/ReEQ2/Themes/Default.txt",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Themes/Default.txt",
+        "sha256": "0sdjxp59kjcw3h3f055ab8mfzmasfzi11kv00x95p07mxqpb455b"
+      },
+      {
+        "path": "Effects/ReJJ/ReEQ2/ReEQ2/Themes/Espresso.txt",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Themes/Espresso.txt",
+        "sha256": "0ldrk6sk0ly3xj2b6dpkskd8jwxl47kbvhf6x7m45fhmz43v8lfv"
+      },
+      {
+        "path": "Effects/ReJJ/ReEQ2/ReEQ2/Themes/Fjord.txt",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Themes/Fjord.txt",
+        "sha256": "0yasklkw9wvhm1ndks3855c5imf9zxb44cklvlcjn2mckgifgf32"
+      },
+      {
+        "path": "Effects/ReJJ/ReEQ2/ReEQ2/Themes/Forest.txt",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Themes/Forest.txt",
+        "sha256": "0mzkw6rscahazf163arphd5q647pfp2mnrpzj2kmz2ns11b5zvg3"
+      },
+      {
+        "path": "Effects/ReJJ/ReEQ2/ReEQ2/Themes/Glacier.txt",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Themes/Glacier.txt",
+        "sha256": "1768jzd0lrlkmdjnqjgv5qd3aad472wx6vsqcda9a56v9awmh79q"
+      },
+      {
+        "path": "Effects/ReJJ/ReEQ2/ReEQ2/Themes/High Contrast.txt",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Themes/High%20Contrast.txt",
+        "sha256": "13x30yf2xp4c1g6pzm2zrf48syyb19r80pas7gpbvjbasvnyzdlh"
+      },
+      {
+        "path": "Effects/ReJJ/ReEQ2/ReEQ2/Themes/Matcha.txt",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Themes/Matcha.txt",
+        "sha256": "015pdjm2r7wci467dib5k2xfd0c6p51c20zym8myyrl0pcijl8k8"
+      },
+      {
+        "path": "Effects/ReJJ/ReEQ2/ReEQ2/Themes/Midnight Neon.txt",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Themes/Midnight%20Neon.txt",
+        "sha256": "1naydnkgw6lxqxvyb5gb4lc4gvjssal7lgdnnipa4nbrvxyq3hwr"
+      },
+      {
+        "path": "Effects/ReJJ/ReEQ2/ReEQ2/Themes/Mono.txt",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Themes/Mono.txt",
+        "sha256": "0imwsxa0kzkmf5ax15jvxf9p352pmc86qslhbd77s7w69jb1j8gn"
+      },
+      {
+        "path": "Effects/ReJJ/ReEQ2/ReEQ2/Themes/Ocean.txt",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Themes/Ocean.txt",
+        "sha256": "1lygf8mqg6hn0va9khs9bphcic0kjgksxsfmg1cjx50hshw3wis0"
+      },
+      {
+        "path": "Effects/ReJJ/ReEQ2/ReEQ2/Themes/Paper.txt",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Themes/Paper.txt",
+        "sha256": "04yq3l0bzl9669icaml2fkxkwa4jkamnw6cfb9fjwylpl4f4nzzv"
+      },
+      {
+        "path": "Effects/ReJJ/ReEQ2/ReEQ2/Themes/Phosphor.txt",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Themes/Phosphor.txt",
+        "sha256": "0m5mvsi233f9df7f27dy1ffk99y9apmj3gzckria1sjj34w1n3df"
+      },
+      {
+        "path": "Effects/ReJJ/ReEQ2/ReEQ2/Themes/Rose.txt",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Themes/Rose.txt",
+        "sha256": "0km6p0h7blgwvia418488402r9fn58whrcxbq1cjpk6c9s2brayc"
+      },
+      {
+        "path": "Effects/ReJJ/ReEQ2/ReEQ2/Themes/Sunset.txt",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Themes/Sunset.txt",
+        "sha256": "1j99s5qrbsqgq1qknx9zcwwj5yz059z3kqmjzcf15rm6h68gby13"
+      },
+      {
+        "path": "Effects/ReJJ/ReEQ2/ReEQ2/Themes/Synthwave.txt",
+        "url": "https://raw.githubusercontent.com/Justin-Johnson/ReJJ/v2.3.0/ReEQ2/Themes/Synthwave.txt",
         "sha256": "1sdkdhg3rrja0q4a7vk1fgcmkhw5cwyb0409lhr5zbapapfapmym"
       }
     ],

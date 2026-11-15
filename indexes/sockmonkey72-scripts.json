@@ -2015,6 +2015,228 @@
       }
     ]
   },
+  "sockmonkey72_CreateCrossfadeUnderMouseCursor.lua": {
+    "latest": [
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/feb3da03b67cf233f7fbc738147768886c88272e/Items%20Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor.lua",
+        "sha256": "16qaci08xmvhb92l5yykxbrhf8vkj9xgkwsyvfx0c64lhydk8rkh"
+      },
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor_Config.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/feb3da03b67cf233f7fbc738147768886c88272e/Items%20Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor_Config.lua",
+        "sha256": "02m891xp5r6zilx7k19i9dhid7pa8abnx8s1c9bs28nag3kg2gcz"
+      }
+    ],
+    "1.8": [
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/feb3da03b67cf233f7fbc738147768886c88272e/Items%20Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor.lua",
+        "sha256": "16qaci08xmvhb92l5yykxbrhf8vkj9xgkwsyvfx0c64lhydk8rkh"
+      },
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor_Config.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/feb3da03b67cf233f7fbc738147768886c88272e/Items%20Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor_Config.lua",
+        "sha256": "02m891xp5r6zilx7k19i9dhid7pa8abnx8s1c9bs28nag3kg2gcz"
+      }
+    ],
+    "1.7": [
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/279e8a5ace0ad17b7c0f90168a10855bc7748138/Items%20Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor.lua",
+        "sha256": "0xqqf0w9361mxy423598mpy1gssc9s4s1h953m42yxkxjw735fik"
+      },
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor_Config.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/279e8a5ace0ad17b7c0f90168a10855bc7748138/Items%20Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor_Config.lua",
+        "sha256": "1hgz4ravzxrk7a7xqqlps9xc7g9fmf9cnw1ynd7lcx5s84p84hps"
+      }
+    ],
+    "1.6": [
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/ae0993a37318d9acd638b5ad13ffe0b883604ac4/Items%20Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor.lua",
+        "sha256": "0x55hxfhmjd7alhq6fdwl0py2zny80ahdym102g8nh1h8cc5hf0x"
+      },
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor_Config.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/ae0993a37318d9acd638b5ad13ffe0b883604ac4/Items%20Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor_Config.lua",
+        "sha256": "189l7607a0cg34jnba6arck2wza7l9hq1i60l9qsz4bf1f2igbi4"
+      }
+    ],
+    "1.5": [
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/ab070cd14ab40f9737a8114bf13d60cd242395d6/Items%20Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor.lua",
+        "sha256": "0llp93ll6dpsm6m1f07qqdgrgbpb69kzdscpk3y2qr833564iah5"
+      },
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor_Config.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/ab070cd14ab40f9737a8114bf13d60cd242395d6/Items%20Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor_Config.lua",
+        "sha256": "189l7607a0cg34jnba6arck2wza7l9hq1i60l9qsz4bf1f2igbi4"
+      }
+    ],
+    "1.4": [
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/fee821ce260044a88a5fede07432aba01ea44def/Items%20Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor.lua",
+        "sha256": "1n31qng9vkqn74pf2mwnmsbaplxswj5650g5rx7cyisjx7wq0kc3"
+      },
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor_Config.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/fee821ce260044a88a5fede07432aba01ea44def/Items%20Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor_Config.lua",
+        "sha256": "189l7607a0cg34jnba6arck2wza7l9hq1i60l9qsz4bf1f2igbi4"
+      }
+    ],
+    "1.3": [
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/d3c56d50e75c2c3a0c632371309d2940f649f3b5/Items%20Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor.lua",
+        "sha256": "0s8yc6p42bas2hm033yri2jsbqmixzxqmshcyy3i0jf91jmam3mp"
+      },
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor_Config.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/d3c56d50e75c2c3a0c632371309d2940f649f3b5/Items%20Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor_Config.lua",
+        "sha256": "0pip4v4bslx92r6v4sj5iz2gi84x215rprjzq4k421p9akh2rj22"
+      }
+    ],
+    "1.2": [
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/fd12723ed280b8c2ac8c5105a95bfc943e92ae68/Items%20Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor.lua",
+        "sha256": "0chrvvw3zpp05sinq4j12dlm3llagc4z0ni7nj5ngjlghlk8ipzd"
+      },
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor_Config.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/fd12723ed280b8c2ac8c5105a95bfc943e92ae68/Items%20Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor_Config.lua",
+        "sha256": "0pip4v4bslx92r6v4sj5iz2gi84x215rprjzq4k421p9akh2rj22"
+      }
+    ],
+    "1.1": [
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/3ced5f0b1c217e928dd083fab4d3dc4cb5c76db0/Items%20Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor.lua",
+        "sha256": "16xs7hw774slq9crvx7x3f7ccjymp3jy3b9j1akp6yvc3phbq2cb"
+      },
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor_Config.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/3ced5f0b1c217e928dd083fab4d3dc4cb5c76db0/Items%20Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor_Config.lua",
+        "sha256": "0dy32qcr4piiz11a0qskn3ximlnlk321m56das09mxjhrf0gq2qs"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/8b368e46b7b3e54e4ccf72b5712de697b4bf8196/Items%20Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor.lua",
+        "sha256": "0j9i0yhs9yd0ax945fi1gyk1is5gs28l3v5snvhyvm80qnc7kp28"
+      },
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor_Config.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/8b368e46b7b3e54e4ccf72b5712de697b4bf8196/Items%20Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor_Config.lua",
+        "sha256": "0hhrrdr9pqvimrxa95d6qlazziy671l6i4gj9dgxfkdz790247yr"
+      }
+    ]
+  },
+  "sockmonkey72_SelectAllBeforeEditCursor.lua": {
+    "latest": [
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_SelectAllAfterEditCursor.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/eecca8c478ebf8e76ee16f998096ba6190082afd/Items%20Editing/sockmonkey72_SelectAllAfterEditCursor.lua",
+        "sha256": "1i23rlz1fdzhmlyzdh5kgpld3baa1rv4wgpq52dfvnng8qsjag37"
+      },
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_SelectAllBeforeEditCursor.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/eecca8c478ebf8e76ee16f998096ba6190082afd/Items%20Editing/sockmonkey72_SelectAllBeforeEditCursor.lua",
+        "sha256": "0grmrs9ammhylhs6630kgg23pawkr7ic7gq5zmp2grlm0fh24gcy"
+      },
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_SelectAllEndingBeforeEditCursor.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/eecca8c478ebf8e76ee16f998096ba6190082afd/Items%20Editing/sockmonkey72_SelectAllEndingBeforeEditCursor.lua",
+        "sha256": "0wv68qk4gvx7gcvi0jswramh64m1wbpdxma7lqi5mvh883myx2pk"
+      },
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_SelectAllOverlappingAndAfterEditCursor.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/eecca8c478ebf8e76ee16f998096ba6190082afd/Items%20Editing/sockmonkey72_SelectAllOverlappingAndAfterEditCursor.lua",
+        "sha256": "0fhlydzwvflh9ra6nzlgpchgrrc7haydyzlj5vb7lg4sigh0v516"
+      },
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_SelectAroundEditCursorLib.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/eecca8c478ebf8e76ee16f998096ba6190082afd/Items%20Editing/sockmonkey72_SelectAroundEditCursorLib.lua",
+        "sha256": "1a5mp9wy0769ab89f4g1yx1bprvg8ahjdqh6np57d2fjbdxp68mj"
+      }
+    ],
+    "1.1": [
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_SelectAllAfterEditCursor.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/eecca8c478ebf8e76ee16f998096ba6190082afd/Items%20Editing/sockmonkey72_SelectAllAfterEditCursor.lua",
+        "sha256": "1i23rlz1fdzhmlyzdh5kgpld3baa1rv4wgpq52dfvnng8qsjag37"
+      },
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_SelectAllBeforeEditCursor.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/eecca8c478ebf8e76ee16f998096ba6190082afd/Items%20Editing/sockmonkey72_SelectAllBeforeEditCursor.lua",
+        "sha256": "0grmrs9ammhylhs6630kgg23pawkr7ic7gq5zmp2grlm0fh24gcy"
+      },
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_SelectAllEndingBeforeEditCursor.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/eecca8c478ebf8e76ee16f998096ba6190082afd/Items%20Editing/sockmonkey72_SelectAllEndingBeforeEditCursor.lua",
+        "sha256": "0wv68qk4gvx7gcvi0jswramh64m1wbpdxma7lqi5mvh883myx2pk"
+      },
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_SelectAllOverlappingAndAfterEditCursor.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/eecca8c478ebf8e76ee16f998096ba6190082afd/Items%20Editing/sockmonkey72_SelectAllOverlappingAndAfterEditCursor.lua",
+        "sha256": "0fhlydzwvflh9ra6nzlgpchgrrc7haydyzlj5vb7lg4sigh0v516"
+      },
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_SelectAroundEditCursorLib.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/eecca8c478ebf8e76ee16f998096ba6190082afd/Items%20Editing/sockmonkey72_SelectAroundEditCursorLib.lua",
+        "sha256": "1a5mp9wy0769ab89f4g1yx1bprvg8ahjdqh6np57d2fjbdxp68mj"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_SelectAllAfterEditCursor.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/356525e6ddbb57e1a8839ca6a545577640d308e1/Items%20Editing/sockmonkey72_SelectAllAfterEditCursor.lua",
+        "sha256": "02khnmvjlblqq1fjqvwzw90i1lk4hhhly9mzkadaw42hxx0fdr3f"
+      },
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_SelectAllBeforeEditCursor.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/356525e6ddbb57e1a8839ca6a545577640d308e1/Items%20Editing/sockmonkey72_SelectAllBeforeEditCursor.lua",
+        "sha256": "0qv92yaws0b8sviqcvnj8ml7lzwp7g9dq4s7cx5hnrqzfcw27w4d"
+      }
+    ]
+  },
+  "sockmonkey72_Paste at play position.lua": {
+    "latest": [
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_Paste at play position.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/1f72e864647c4de01da51c368807c6e44c0cb825/Items%20Editing/sockmonkey72_Paste%20at%20play%20position.lua",
+        "sha256": "1aw3l4vmfvqfspvxm42l285gbz8xhph7fglf0cazj4z1dansm17d"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_Paste at play position.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/1f72e864647c4de01da51c368807c6e44c0cb825/Items%20Editing/sockmonkey72_Paste%20at%20play%20position.lua",
+        "sha256": "1aw3l4vmfvqfspvxm42l285gbz8xhph7fglf0cazj4z1dansm17d"
+      }
+    ]
+  },
+  "sockmonkey72_SplitItemUnderMouseCursorIgnoringSnap.lua": {
+    "latest": [
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_SplitItemUnderMouseCursorIgnoringSnap.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/786cf6f63e8139752c8ac8b298ef175807a5caf4/Items%20Editing/sockmonkey72_SplitItemUnderMouseCursorIgnoringSnap.lua",
+        "sha256": "0w4js778chjmd5fxigf79daq77cgivsvzz4sfbhwygvpf8d9jyl7"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_SplitItemUnderMouseCursorIgnoringSnap.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/786cf6f63e8139752c8ac8b298ef175807a5caf4/Items%20Editing/sockmonkey72_SplitItemUnderMouseCursorIgnoringSnap.lua",
+        "sha256": "0w4js778chjmd5fxigf79daq77cgivsvzz4sfbhwygvpf8d9jyl7"
+      }
+    ]
+  },
   "sockmonkey72_EventEditor.lua": {
     "latest": [
       {
@@ -2490,6 +2712,63 @@
         "path": "Scripts/sockmonkey72 Scripts/MIDI Editor/sockmonkey72_EventEditor.lua",
         "url": "https://github.com/jeremybernstein/ReaScripts/raw/ef19320d9c4e5e681294c46fcb5119bae930f738/MIDI%20Editor/sockmonkey72_EventEditor.lua",
         "sha256": "1c3g9mkdhg0cwz3p7pnir1i08fb7rcrl0lchjysyyjv1409z03yc"
+      }
+    ]
+  },
+  "sockmonkey72_ExtendMIDIItemToNearestBars.lua": {
+    "latest": [
+      {
+        "path": "Scripts/sockmonkey72 Scripts/MIDI Editor/sockmonkey72_ExtendMIDIItemToNearestBars.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/6de517662deedfed464c720278fb37ff29562565/MIDI%20Editor/sockmonkey72_ExtendMIDIItemToNearestBars.lua",
+        "sha256": "0br230j1318z2xacvspcxnsc56hqms48an04wln4jnq41bg54r1v"
+      },
+      {
+        "path": "Scripts/sockmonkey72 Scripts/MIDI Editor/sockmonkey72_ExtendRecordedMIDIItemsToNearestMeasureResident.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/6de517662deedfed464c720278fb37ff29562565/MIDI%20Editor/sockmonkey72_ExtendRecordedMIDIItemsToNearestMeasureResident.lua",
+        "sha256": "19zxjs8p9ip67y9n82msjyfldlv543fm8v551plqpxxkaw359jv8"
+      }
+    ],
+    "1.0.4": [
+      {
+        "path": "Scripts/sockmonkey72 Scripts/MIDI Editor/sockmonkey72_ExtendMIDIItemToNearestBars.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/6de517662deedfed464c720278fb37ff29562565/MIDI%20Editor/sockmonkey72_ExtendMIDIItemToNearestBars.lua",
+        "sha256": "0br230j1318z2xacvspcxnsc56hqms48an04wln4jnq41bg54r1v"
+      },
+      {
+        "path": "Scripts/sockmonkey72 Scripts/MIDI Editor/sockmonkey72_ExtendRecordedMIDIItemsToNearestMeasureResident.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/6de517662deedfed464c720278fb37ff29562565/MIDI%20Editor/sockmonkey72_ExtendRecordedMIDIItemsToNearestMeasureResident.lua",
+        "sha256": "19zxjs8p9ip67y9n82msjyfldlv543fm8v551plqpxxkaw359jv8"
+      }
+    ],
+    "1.0.3": [
+      {
+        "path": "Scripts/sockmonkey72 Scripts/MIDI Editor/sockmonkey72_ExtendMIDIItemToNearestBars.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/1761ed12710bbcd5efe26944798a3f3fd985f460/MIDI%20Editor/sockmonkey72_ExtendMIDIItemToNearestBars.lua",
+        "sha256": "10yszf24yzw3nq3dm0d3a7px1afd29ahzq54yvhlprbmjbzhk645"
+      },
+      {
+        "path": "Scripts/sockmonkey72 Scripts/MIDI Editor/sockmonkey72_ExtendRecordedMIDIItemsToNearestMeasureResident.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/1761ed12710bbcd5efe26944798a3f3fd985f460/MIDI%20Editor/sockmonkey72_ExtendRecordedMIDIItemsToNearestMeasureResident.lua",
+        "sha256": "0yjmi9sdmmaq1n4mh9b0fkkyklc57hdcpqna6jy1xqgaidd6r5gh"
+      }
+    ],
+    "1.0.2": [
+      {
+        "path": "Scripts/sockmonkey72 Scripts/MIDI Editor/sockmonkey72_ExtendMIDIItemToNearestBars.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/6ef539ad6eb2d4007ecc03f31f7fd9c371135606/MIDI%20Editor/sockmonkey72_ExtendMIDIItemToNearestBars.lua",
+        "sha256": "1y8j5j8y0a2h6j5y19k6m3mkmwlvjvq48gib726sr7h4l7w9a2d9"
+      },
+      {
+        "path": "Scripts/sockmonkey72 Scripts/MIDI Editor/sockmonkey72_ExtendRecordedMIDIItemsToNearestMeasureResident.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/6ef539ad6eb2d4007ecc03f31f7fd9c371135606/MIDI%20Editor/sockmonkey72_ExtendRecordedMIDIItemsToNearestMeasureResident.lua",
+        "sha256": "1sqiq4dilmksijajs2nkkyjfxwsgrj8hsk92ffxykrd9l43djp72"
+      }
+    ],
+    "1.0.1": [
+      {
+        "path": "Scripts/sockmonkey72 Scripts/MIDI Editor/sockmonkey72_ExtendMIDIItemToNearestBars.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/ef19320d9c4e5e681294c46fcb5119bae930f738/MIDI%20Editor/sockmonkey72_ExtendMIDIItemToNearestBars.lua",
+        "sha256": "0qmg75f1nr10cr4d9spl6bxp2xsvz3mmgjdl6jlr254v6g9p9ma5"
       }
     ]
   },
@@ -9541,63 +9820,6 @@
         "path": "Scripts/sockmonkey72 Scripts/MIDI Editor/sockmonkey72_MIDIRazorEdits.lua",
         "url": "https://github.com/jeremybernstein/ReaScripts/raw/53a89469c4242582bdfe00f2b5008a4bdab4adff/MIDI%20Editor/sockmonkey72_MIDIRazorEdits.lua",
         "sha256": "1dg5dsdbxxcrvalzphy6dbklg69al187zh7sx4brfiqvm71sb72b"
-      }
-    ]
-  },
-  "sockmonkey72_ExtendMIDIItemToNearestBars.lua": {
-    "latest": [
-      {
-        "path": "Scripts/sockmonkey72 Scripts/MIDI Editor/sockmonkey72_ExtendMIDIItemToNearestBars.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/6de517662deedfed464c720278fb37ff29562565/MIDI%20Editor/sockmonkey72_ExtendMIDIItemToNearestBars.lua",
-        "sha256": "0br230j1318z2xacvspcxnsc56hqms48an04wln4jnq41bg54r1v"
-      },
-      {
-        "path": "Scripts/sockmonkey72 Scripts/MIDI Editor/sockmonkey72_ExtendRecordedMIDIItemsToNearestMeasureResident.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/6de517662deedfed464c720278fb37ff29562565/MIDI%20Editor/sockmonkey72_ExtendRecordedMIDIItemsToNearestMeasureResident.lua",
-        "sha256": "19zxjs8p9ip67y9n82msjyfldlv543fm8v551plqpxxkaw359jv8"
-      }
-    ],
-    "1.0.4": [
-      {
-        "path": "Scripts/sockmonkey72 Scripts/MIDI Editor/sockmonkey72_ExtendMIDIItemToNearestBars.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/6de517662deedfed464c720278fb37ff29562565/MIDI%20Editor/sockmonkey72_ExtendMIDIItemToNearestBars.lua",
-        "sha256": "0br230j1318z2xacvspcxnsc56hqms48an04wln4jnq41bg54r1v"
-      },
-      {
-        "path": "Scripts/sockmonkey72 Scripts/MIDI Editor/sockmonkey72_ExtendRecordedMIDIItemsToNearestMeasureResident.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/6de517662deedfed464c720278fb37ff29562565/MIDI%20Editor/sockmonkey72_ExtendRecordedMIDIItemsToNearestMeasureResident.lua",
-        "sha256": "19zxjs8p9ip67y9n82msjyfldlv543fm8v551plqpxxkaw359jv8"
-      }
-    ],
-    "1.0.3": [
-      {
-        "path": "Scripts/sockmonkey72 Scripts/MIDI Editor/sockmonkey72_ExtendMIDIItemToNearestBars.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/1761ed12710bbcd5efe26944798a3f3fd985f460/MIDI%20Editor/sockmonkey72_ExtendMIDIItemToNearestBars.lua",
-        "sha256": "10yszf24yzw3nq3dm0d3a7px1afd29ahzq54yvhlprbmjbzhk645"
-      },
-      {
-        "path": "Scripts/sockmonkey72 Scripts/MIDI Editor/sockmonkey72_ExtendRecordedMIDIItemsToNearestMeasureResident.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/1761ed12710bbcd5efe26944798a3f3fd985f460/MIDI%20Editor/sockmonkey72_ExtendRecordedMIDIItemsToNearestMeasureResident.lua",
-        "sha256": "0yjmi9sdmmaq1n4mh9b0fkkyklc57hdcpqna6jy1xqgaidd6r5gh"
-      }
-    ],
-    "1.0.2": [
-      {
-        "path": "Scripts/sockmonkey72 Scripts/MIDI Editor/sockmonkey72_ExtendMIDIItemToNearestBars.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/6ef539ad6eb2d4007ecc03f31f7fd9c371135606/MIDI%20Editor/sockmonkey72_ExtendMIDIItemToNearestBars.lua",
-        "sha256": "1y8j5j8y0a2h6j5y19k6m3mkmwlvjvq48gib726sr7h4l7w9a2d9"
-      },
-      {
-        "path": "Scripts/sockmonkey72 Scripts/MIDI Editor/sockmonkey72_ExtendRecordedMIDIItemsToNearestMeasureResident.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/6ef539ad6eb2d4007ecc03f31f7fd9c371135606/MIDI%20Editor/sockmonkey72_ExtendRecordedMIDIItemsToNearestMeasureResident.lua",
-        "sha256": "1sqiq4dilmksijajs2nkkyjfxwsgrj8hsk92ffxykrd9l43djp72"
-      }
-    ],
-    "1.0.1": [
-      {
-        "path": "Scripts/sockmonkey72 Scripts/MIDI Editor/sockmonkey72_ExtendMIDIItemToNearestBars.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/ef19320d9c4e5e681294c46fcb5119bae930f738/MIDI%20Editor/sockmonkey72_ExtendMIDIItemToNearestBars.lua",
-        "sha256": "0qmg75f1nr10cr4d9spl6bxp2xsvz3mmgjdl6jlr254v6g9p9ma5"
       }
     ]
   },
@@ -138248,28 +138470,28 @@
       {
         "path": "ColorThemes/Peace_MOD.ReaperThemeZip",
         "url": "https://github.com/jeremybernstein/REAPER_Peace/releases/tag/v1.7.0-beta.4",
-        "sha256": "17nqyx9gi0bv6xkwxw1xqpn4jlfaaxdkciycdd0l23vcsip1msv4"
+        "sha256": "0x18y9xspzfi49k211cg12mfmvhchf6gkyf7zdvw2ahrdfchr23b"
       }
     ],
     "1.7.0-beta.3": [
       {
         "path": "ColorThemes/Peace_MOD.ReaperThemeZip",
         "url": "https://github.com/jeremybernstein/REAPER_Peace/releases/tag/v1.7.0-beta.3",
-        "sha256": "1jlwd8n4v6avwplk0dnp3j49zxz6qgcva7k7difg02gnppwpcjcv"
+        "sha256": "05xrgxa064fd894jpr8gx5zpr2dfazykq86wa5s7dyr078qh9yxq"
       }
     ],
     "1.7.0-beta.2": [
       {
         "path": "ColorThemes/Peace_MOD.ReaperThemeZip",
         "url": "https://github.com/jeremybernstein/REAPER_Peace/releases/tag/v1.7.0-beta.2",
-        "sha256": "0y6yc0xm7cqqq0pm35g6s0sx3ikqc9n28rd97dxzfgxhvgvm37j6"
+        "sha256": "0nagw1d31wvgmgj8g425q47hf3rwm6j4f8yhz7k83vg08h4lbcm3"
       }
     ],
     "1.7.0-beta.1": [
       {
         "path": "ColorThemes/Peace_MOD.ReaperThemeZip",
         "url": "https://github.com/jeremybernstein/REAPER_Peace/releases/tag/v1.7.0-beta.1",
-        "sha256": "1jxjszslshwhil7cxizf6xb5wysrmbkhhydvf970szkaxhcjaw6w"
+        "sha256": "0dxskadq3w53zxsg9mr7p30r6r3hzj2ffspdwy0qsqk85y2skqlb"
       }
     ],
     "1.6.0": [
@@ -138277,244 +138499,6 @@
         "path": "ColorThemes/Peace_MOD.ReaperThemeZip",
         "url": "https://github.com/jeremybernstein/REAPER_Peace/releases/download/v1.6/Peace_MOD.ReaperThemeZip",
         "sha256": "1899y1ly8yfjn7i4nzy093zr0hfk7l6k822isxzgvfhmahmnhvpj"
-      }
-    ]
-  },
-  "sockmonkey72_SelectAllBeforeEditCursor.lua": {
-    "latest": [
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_SelectAllAfterEditCursor.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/eecca8c478ebf8e76ee16f998096ba6190082afd/Items%20Editing/sockmonkey72_SelectAllAfterEditCursor.lua",
-        "sha256": "1i23rlz1fdzhmlyzdh5kgpld3baa1rv4wgpq52dfvnng8qsjag37"
-      },
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_SelectAllBeforeEditCursor.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/eecca8c478ebf8e76ee16f998096ba6190082afd/Items%20Editing/sockmonkey72_SelectAllBeforeEditCursor.lua",
-        "sha256": "0grmrs9ammhylhs6630kgg23pawkr7ic7gq5zmp2grlm0fh24gcy"
-      },
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_SelectAllEndingBeforeEditCursor.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/eecca8c478ebf8e76ee16f998096ba6190082afd/Items%20Editing/sockmonkey72_SelectAllEndingBeforeEditCursor.lua",
-        "sha256": "0wv68qk4gvx7gcvi0jswramh64m1wbpdxma7lqi5mvh883myx2pk"
-      },
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_SelectAllOverlappingAndAfterEditCursor.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/eecca8c478ebf8e76ee16f998096ba6190082afd/Items%20Editing/sockmonkey72_SelectAllOverlappingAndAfterEditCursor.lua",
-        "sha256": "0fhlydzwvflh9ra6nzlgpchgrrc7haydyzlj5vb7lg4sigh0v516"
-      },
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_SelectAroundEditCursorLib.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/eecca8c478ebf8e76ee16f998096ba6190082afd/Items%20Editing/sockmonkey72_SelectAroundEditCursorLib.lua",
-        "sha256": "1a5mp9wy0769ab89f4g1yx1bprvg8ahjdqh6np57d2fjbdxp68mj"
-      }
-    ],
-    "1.1": [
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_SelectAllAfterEditCursor.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/eecca8c478ebf8e76ee16f998096ba6190082afd/Items%20Editing/sockmonkey72_SelectAllAfterEditCursor.lua",
-        "sha256": "1i23rlz1fdzhmlyzdh5kgpld3baa1rv4wgpq52dfvnng8qsjag37"
-      },
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_SelectAllBeforeEditCursor.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/eecca8c478ebf8e76ee16f998096ba6190082afd/Items%20Editing/sockmonkey72_SelectAllBeforeEditCursor.lua",
-        "sha256": "0grmrs9ammhylhs6630kgg23pawkr7ic7gq5zmp2grlm0fh24gcy"
-      },
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_SelectAllEndingBeforeEditCursor.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/eecca8c478ebf8e76ee16f998096ba6190082afd/Items%20Editing/sockmonkey72_SelectAllEndingBeforeEditCursor.lua",
-        "sha256": "0wv68qk4gvx7gcvi0jswramh64m1wbpdxma7lqi5mvh883myx2pk"
-      },
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_SelectAllOverlappingAndAfterEditCursor.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/eecca8c478ebf8e76ee16f998096ba6190082afd/Items%20Editing/sockmonkey72_SelectAllOverlappingAndAfterEditCursor.lua",
-        "sha256": "0fhlydzwvflh9ra6nzlgpchgrrc7haydyzlj5vb7lg4sigh0v516"
-      },
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_SelectAroundEditCursorLib.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/eecca8c478ebf8e76ee16f998096ba6190082afd/Items%20Editing/sockmonkey72_SelectAroundEditCursorLib.lua",
-        "sha256": "1a5mp9wy0769ab89f4g1yx1bprvg8ahjdqh6np57d2fjbdxp68mj"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_SelectAllAfterEditCursor.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/356525e6ddbb57e1a8839ca6a545577640d308e1/Items%20Editing/sockmonkey72_SelectAllAfterEditCursor.lua",
-        "sha256": "02khnmvjlblqq1fjqvwzw90i1lk4hhhly9mzkadaw42hxx0fdr3f"
-      },
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_SelectAllBeforeEditCursor.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/356525e6ddbb57e1a8839ca6a545577640d308e1/Items%20Editing/sockmonkey72_SelectAllBeforeEditCursor.lua",
-        "sha256": "0qv92yaws0b8sviqcvnj8ml7lzwp7g9dq4s7cx5hnrqzfcw27w4d"
-      }
-    ]
-  },
-  "sockmonkey72_CreateCrossfadeUnderMouseCursor.lua": {
-    "latest": [
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/feb3da03b67cf233f7fbc738147768886c88272e/Items%20Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor.lua",
-        "sha256": "16qaci08xmvhb92l5yykxbrhf8vkj9xgkwsyvfx0c64lhydk8rkh"
-      },
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor_Config.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/feb3da03b67cf233f7fbc738147768886c88272e/Items%20Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor_Config.lua",
-        "sha256": "02m891xp5r6zilx7k19i9dhid7pa8abnx8s1c9bs28nag3kg2gcz"
-      }
-    ],
-    "1.8": [
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/feb3da03b67cf233f7fbc738147768886c88272e/Items%20Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor.lua",
-        "sha256": "16qaci08xmvhb92l5yykxbrhf8vkj9xgkwsyvfx0c64lhydk8rkh"
-      },
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor_Config.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/feb3da03b67cf233f7fbc738147768886c88272e/Items%20Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor_Config.lua",
-        "sha256": "02m891xp5r6zilx7k19i9dhid7pa8abnx8s1c9bs28nag3kg2gcz"
-      }
-    ],
-    "1.7": [
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/279e8a5ace0ad17b7c0f90168a10855bc7748138/Items%20Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor.lua",
-        "sha256": "0xqqf0w9361mxy423598mpy1gssc9s4s1h953m42yxkxjw735fik"
-      },
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor_Config.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/279e8a5ace0ad17b7c0f90168a10855bc7748138/Items%20Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor_Config.lua",
-        "sha256": "1hgz4ravzxrk7a7xqqlps9xc7g9fmf9cnw1ynd7lcx5s84p84hps"
-      }
-    ],
-    "1.6": [
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/ae0993a37318d9acd638b5ad13ffe0b883604ac4/Items%20Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor.lua",
-        "sha256": "0x55hxfhmjd7alhq6fdwl0py2zny80ahdym102g8nh1h8cc5hf0x"
-      },
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor_Config.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/ae0993a37318d9acd638b5ad13ffe0b883604ac4/Items%20Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor_Config.lua",
-        "sha256": "189l7607a0cg34jnba6arck2wza7l9hq1i60l9qsz4bf1f2igbi4"
-      }
-    ],
-    "1.5": [
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/ab070cd14ab40f9737a8114bf13d60cd242395d6/Items%20Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor.lua",
-        "sha256": "0llp93ll6dpsm6m1f07qqdgrgbpb69kzdscpk3y2qr833564iah5"
-      },
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor_Config.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/ab070cd14ab40f9737a8114bf13d60cd242395d6/Items%20Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor_Config.lua",
-        "sha256": "189l7607a0cg34jnba6arck2wza7l9hq1i60l9qsz4bf1f2igbi4"
-      }
-    ],
-    "1.4": [
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/fee821ce260044a88a5fede07432aba01ea44def/Items%20Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor.lua",
-        "sha256": "1n31qng9vkqn74pf2mwnmsbaplxswj5650g5rx7cyisjx7wq0kc3"
-      },
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor_Config.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/fee821ce260044a88a5fede07432aba01ea44def/Items%20Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor_Config.lua",
-        "sha256": "189l7607a0cg34jnba6arck2wza7l9hq1i60l9qsz4bf1f2igbi4"
-      }
-    ],
-    "1.3": [
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/d3c56d50e75c2c3a0c632371309d2940f649f3b5/Items%20Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor.lua",
-        "sha256": "0s8yc6p42bas2hm033yri2jsbqmixzxqmshcyy3i0jf91jmam3mp"
-      },
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor_Config.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/d3c56d50e75c2c3a0c632371309d2940f649f3b5/Items%20Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor_Config.lua",
-        "sha256": "0pip4v4bslx92r6v4sj5iz2gi84x215rprjzq4k421p9akh2rj22"
-      }
-    ],
-    "1.2": [
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/fd12723ed280b8c2ac8c5105a95bfc943e92ae68/Items%20Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor.lua",
-        "sha256": "0chrvvw3zpp05sinq4j12dlm3llagc4z0ni7nj5ngjlghlk8ipzd"
-      },
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor_Config.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/fd12723ed280b8c2ac8c5105a95bfc943e92ae68/Items%20Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor_Config.lua",
-        "sha256": "0pip4v4bslx92r6v4sj5iz2gi84x215rprjzq4k421p9akh2rj22"
-      }
-    ],
-    "1.1": [
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/3ced5f0b1c217e928dd083fab4d3dc4cb5c76db0/Items%20Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor.lua",
-        "sha256": "16xs7hw774slq9crvx7x3f7ccjymp3jy3b9j1akp6yvc3phbq2cb"
-      },
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor_Config.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/3ced5f0b1c217e928dd083fab4d3dc4cb5c76db0/Items%20Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor_Config.lua",
-        "sha256": "0dy32qcr4piiz11a0qskn3ximlnlk321m56das09mxjhrf0gq2qs"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/8b368e46b7b3e54e4ccf72b5712de697b4bf8196/Items%20Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor.lua",
-        "sha256": "0j9i0yhs9yd0ax945fi1gyk1is5gs28l3v5snvhyvm80qnc7kp28"
-      },
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor_Config.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/8b368e46b7b3e54e4ccf72b5712de697b4bf8196/Items%20Editing/sockmonkey72_CreateCrossfadeUnderMouseCursor_Config.lua",
-        "sha256": "0hhrrdr9pqvimrxa95d6qlazziy671l6i4gj9dgxfkdz790247yr"
-      }
-    ]
-  },
-  "sockmonkey72_Paste at play position.lua": {
-    "latest": [
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_Paste at play position.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/1f72e864647c4de01da51c368807c6e44c0cb825/Items%20Editing/sockmonkey72_Paste%20at%20play%20position.lua",
-        "sha256": "1aw3l4vmfvqfspvxm42l285gbz8xhph7fglf0cazj4z1dansm17d"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_Paste at play position.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/1f72e864647c4de01da51c368807c6e44c0cb825/Items%20Editing/sockmonkey72_Paste%20at%20play%20position.lua",
-        "sha256": "1aw3l4vmfvqfspvxm42l285gbz8xhph7fglf0cazj4z1dansm17d"
-      }
-    ]
-  },
-  "sockmonkey72_SplitItemUnderMouseCursorIgnoringSnap.lua": {
-    "latest": [
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_SplitItemUnderMouseCursorIgnoringSnap.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/786cf6f63e8139752c8ac8b298ef175807a5caf4/Items%20Editing/sockmonkey72_SplitItemUnderMouseCursorIgnoringSnap.lua",
-        "sha256": "0w4js778chjmd5fxigf79daq77cgivsvzz4sfbhwygvpf8d9jyl7"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_SplitItemUnderMouseCursorIgnoringSnap.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/786cf6f63e8139752c8ac8b298ef175807a5caf4/Items%20Editing/sockmonkey72_SplitItemUnderMouseCursorIgnoringSnap.lua",
-        "sha256": "0w4js778chjmd5fxigf79daq77cgivsvzz4sfbhwygvpf8d9jyl7"
-      }
-    ]
-  },
-  "sockmonkey72_Selected Envelope Points to Razor Edit.lua": {
-    "latest": [
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Razor Edit/sockmonkey72_Selected Envelope Points to Razor Edit.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/1f72e864647c4de01da51c368807c6e44c0cb825/Razor%20Edit/sockmonkey72_Selected%20Envelope%20Points%20to%20Razor%20Edit.lua",
-        "sha256": "1kpki9vv8w39jzl41869hj5bdf2vzzg38sw4rnipwxmnbhw539bj"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Razor Edit/sockmonkey72_Selected Envelope Points to Razor Edit.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/1f72e864647c4de01da51c368807c6e44c0cb825/Razor%20Edit/sockmonkey72_Selected%20Envelope%20Points%20to%20Razor%20Edit.lua",
-        "sha256": "1kpki9vv8w39jzl41869hj5bdf2vzzg38sw4rnipwxmnbhw539bj"
       }
     ]
   },
@@ -138531,6 +138515,22 @@
         "path": "Scripts/sockmonkey72 Scripts/Razor Edit/sockmonkey72_Razor Edit - Fast Mode.eel",
         "url": "https://github.com/jeremybernstein/ReaScripts/raw/1f72e864647c4de01da51c368807c6e44c0cb825/Razor%20Edit/sockmonkey72_Razor%20Edit%20-%20Fast%20Mode.eel",
         "sha256": "0im5v6qd98hzdfh4xmi2s3srmf5ybrngsmz2ydgsj9s78qyqgacl"
+      }
+    ]
+  },
+  "sockmonkey72_Selected Envelope Points to Razor Edit.lua": {
+    "latest": [
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Razor Edit/sockmonkey72_Selected Envelope Points to Razor Edit.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/1f72e864647c4de01da51c368807c6e44c0cb825/Razor%20Edit/sockmonkey72_Selected%20Envelope%20Points%20to%20Razor%20Edit.lua",
+        "sha256": "1kpki9vv8w39jzl41869hj5bdf2vzzg38sw4rnipwxmnbhw539bj"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Razor Edit/sockmonkey72_Selected Envelope Points to Razor Edit.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/1f72e864647c4de01da51c368807c6e44c0cb825/Razor%20Edit/sockmonkey72_Selected%20Envelope%20Points%20to%20Razor%20Edit.lua",
+        "sha256": "1kpki9vv8w39jzl41869hj5bdf2vzzg38sw4rnipwxmnbhw539bj"
       }
     ]
   },
@@ -138564,22 +138564,6 @@
       }
     ]
   },
-  "sockmonkey72_ToggleWidthEnvelopes.lua": {
-    "latest": [
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Envelopes/sockmonkey72_ToggleWidthEnvelopes.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/1f72e864647c4de01da51c368807c6e44c0cb825/Envelopes/sockmonkey72_ToggleWidthEnvelopes.lua",
-        "sha256": "1mbacnc9rp1qk64z8y76mnmpzi2wkgy1rj6cdnrw5q2nyhgq8phn"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Envelopes/sockmonkey72_ToggleWidthEnvelopes.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/1f72e864647c4de01da51c368807c6e44c0cb825/Envelopes/sockmonkey72_ToggleWidthEnvelopes.lua",
-        "sha256": "1mbacnc9rp1qk64z8y76mnmpzi2wkgy1rj6cdnrw5q2nyhgq8phn"
-      }
-    ]
-  },
   "sockmonkey72_ToggleSendVolumeEnvelopes.lua": {
     "latest": [
       {
@@ -138609,6 +138593,22 @@
         "path": "Scripts/sockmonkey72 Scripts/Envelopes/sockmonkey72_Add point for current value on visible armed envelopes of selected tracks at edit cursor.lua",
         "url": "https://github.com/jeremybernstein/ReaScripts/raw/1f72e864647c4de01da51c368807c6e44c0cb825/Envelopes/sockmonkey72_Add%20point%20for%20current%20value%20on%20visible%20armed%20envelopes%20of%20selected%20tracks%20at%20edit%20cursor.lua",
         "sha256": "1pg90nw4blmhdww0jk3hld9lkc1k2c5xnp8iann9gzqzhw3c88c2"
+      }
+    ]
+  },
+  "sockmonkey72_ToggleWidthEnvelopes.lua": {
+    "latest": [
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Envelopes/sockmonkey72_ToggleWidthEnvelopes.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/1f72e864647c4de01da51c368807c6e44c0cb825/Envelopes/sockmonkey72_ToggleWidthEnvelopes.lua",
+        "sha256": "1mbacnc9rp1qk64z8y76mnmpzi2wkgy1rj6cdnrw5q2nyhgq8phn"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Envelopes/sockmonkey72_ToggleWidthEnvelopes.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/1f72e864647c4de01da51c368807c6e44c0cb825/Envelopes/sockmonkey72_ToggleWidthEnvelopes.lua",
+        "sha256": "1mbacnc9rp1qk64z8y76mnmpzi2wkgy1rj6cdnrw5q2nyhgq8phn"
       }
     ]
   }

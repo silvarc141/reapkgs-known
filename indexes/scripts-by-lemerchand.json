@@ -766,36 +766,6 @@
       }
     ]
   },
-  "SERA - Create Pattern Clip.lua": {
-    "latest": [
-      {
-        "path": "Scripts/Scripts by Lemerchand/SERA/SERA - Create Pattern Clip.lua",
-        "url": "https://github.com/lemerchand/lemerchand/raw/79e97f1eebf97f2d1ff58571cc16ea6290a0b154/SERA/SERA%20-%20Create%20Pattern%20Clip.lua",
-        "sha256": "0la8ckacd15ipq1bvy33a7mn5g6mw33mq3yipkhq536fv2yfssj8"
-      }
-    ],
-    "0.5.2": [
-      {
-        "path": "Scripts/Scripts by Lemerchand/SERA/SERA - Create Pattern Clip.lua",
-        "url": "https://github.com/lemerchand/lemerchand/raw/79e97f1eebf97f2d1ff58571cc16ea6290a0b154/SERA/SERA%20-%20Create%20Pattern%20Clip.lua",
-        "sha256": "0la8ckacd15ipq1bvy33a7mn5g6mw33mq3yipkhq536fv2yfssj8"
-      }
-    ],
-    "0.5.1": [
-      {
-        "path": "Scripts/Scripts by Lemerchand/SERA/SERA - Create Pattern Clip.lua",
-        "url": "https://github.com/lemerchand/lemerchand/raw/4511208a33c26faeda094cb90f50d1e27bdeaf6a/SERA/SERA%20-%20Create%20Pattern%20Clip.lua",
-        "sha256": "1qzqbmyyxpfg6dp2rzfdkdlm3xynrlgxi4a69l9c3nq0x5nxp68a"
-      }
-    ],
-    "0.5": [
-      {
-        "path": "Scripts/Scripts by Lemerchand/SERA/SERA - Create Pattern Clip.lua",
-        "url": "https://github.com/lemerchand/lemerchand/raw/9c1c7ea905a8dbd7b608efe6fe33a427e042a3d2/SERA/SERA%20-%20Create%20Pattern%20Clip.lua",
-        "sha256": "07n40yb528zs3wvbhq8lrnmvh3dax3i8z56zgmrgdb6r87wakk2i"
-      }
-    ]
-  },
   "SERA - Draw Tool.lua": {
     "latest": [
       {
@@ -853,6 +823,36 @@
         "path": "Scripts/Scripts by Lemerchand/SERA/SERA - Make Pattern Clip Unique.lua",
         "url": "https://github.com/lemerchand/lemerchand/raw/4511208a33c26faeda094cb90f50d1e27bdeaf6a/SERA/SERA%20-%20Make%20Pattern%20Clip%20Unique.lua",
         "sha256": "04x8if6x8hhrkrmqfplb5frpwkpasrnw0pb360h7q1x98vzi53sg"
+      }
+    ]
+  },
+  "SERA - Create Pattern Clip.lua": {
+    "latest": [
+      {
+        "path": "Scripts/Scripts by Lemerchand/SERA/SERA - Create Pattern Clip.lua",
+        "url": "https://github.com/lemerchand/lemerchand/raw/79e97f1eebf97f2d1ff58571cc16ea6290a0b154/SERA/SERA%20-%20Create%20Pattern%20Clip.lua",
+        "sha256": "0la8ckacd15ipq1bvy33a7mn5g6mw33mq3yipkhq536fv2yfssj8"
+      }
+    ],
+    "0.5.2": [
+      {
+        "path": "Scripts/Scripts by Lemerchand/SERA/SERA - Create Pattern Clip.lua",
+        "url": "https://github.com/lemerchand/lemerchand/raw/79e97f1eebf97f2d1ff58571cc16ea6290a0b154/SERA/SERA%20-%20Create%20Pattern%20Clip.lua",
+        "sha256": "0la8ckacd15ipq1bvy33a7mn5g6mw33mq3yipkhq536fv2yfssj8"
+      }
+    ],
+    "0.5.1": [
+      {
+        "path": "Scripts/Scripts by Lemerchand/SERA/SERA - Create Pattern Clip.lua",
+        "url": "https://github.com/lemerchand/lemerchand/raw/4511208a33c26faeda094cb90f50d1e27bdeaf6a/SERA/SERA%20-%20Create%20Pattern%20Clip.lua",
+        "sha256": "1qzqbmyyxpfg6dp2rzfdkdlm3xynrlgxi4a69l9c3nq0x5nxp68a"
+      }
+    ],
+    "0.5": [
+      {
+        "path": "Scripts/Scripts by Lemerchand/SERA/SERA - Create Pattern Clip.lua",
+        "url": "https://github.com/lemerchand/lemerchand/raw/9c1c7ea905a8dbd7b608efe6fe33a427e042a3d2/SERA/SERA%20-%20Create%20Pattern%20Clip.lua",
+        "sha256": "07n40yb528zs3wvbhq8lrnmvh3dax3i8z56zgmrgdb6r87wakk2i"
       }
     ]
   },
@@ -1768,7 +1768,7 @@
       {
         "path": "Scripts/Scripts by Lemerchand/multikey/bindings/dummy.dum",
         "url": "https://github.com/lemerchand/lemerchand/raw/b2eaf3852006cad86b9ec9aacf40bc5b3544050d/multikey/bindings/dummy.dum",
-        "sha256": ""
+        "sha256": "0mdqa9w1p6cmli6976v4wi0sw9r4p5prkj7lzfd1877wk11c9c73"
       },
       {
         "path": "Scripts/Scripts by Lemerchand/multikey/keyscripts/a-Multikey-Script.lua",
@@ -1890,7 +1890,7 @@
       {
         "path": "Scripts/Scripts by Lemerchand/multikey/bindings/dummy.dum",
         "url": "https://github.com/lemerchand/lemerchand/raw/b2eaf3852006cad86b9ec9aacf40bc5b3544050d/multikey/bindings/dummy.dum",
-        "sha256": ""
+        "sha256": "0mdqa9w1p6cmli6976v4wi0sw9r4p5prkj7lzfd1877wk11c9c73"
       },
       {
         "path": "Scripts/Scripts by Lemerchand/multikey/keyscripts/a-Multikey-Script.lua",
