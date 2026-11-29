@@ -1,20 +1,4 @@
 {
-  "GlobalSliders.jsfx": {
-    "latest": [
-      {
-        "path": "Effects/IX/Effects/Utility/../../GlobalSliders.jsfx",
-        "url": "https://github.com/IXix/JSFX/raw/06d4f9ed8d6cb5ef11d81bc0e660d2d9910e5c53/Effects/Utility/GlobalSliders.jsfx",
-        "sha256": "0c6dqm8mp8qgknfdrxmpvk1gpkh993px9p466386qkh68h2pn4m6"
-      }
-    ],
-    "1.4a": [
-      {
-        "path": "Effects/IX/Effects/Utility/../../GlobalSliders.jsfx",
-        "url": "https://github.com/IXix/JSFX/raw/06d4f9ed8d6cb5ef11d81bc0e660d2d9910e5c53/Effects/Utility/GlobalSliders.jsfx",
-        "sha256": "0c6dqm8mp8qgknfdrxmpvk1gpkh993px9p466386qkh68h2pn4m6"
-      }
-    ]
-  },
   "DC Generator.jsfx": {
     "latest": [
       {
@@ -31,19 +15,35 @@
       }
     ]
   },
-  "MIDI_ChokingHazard.jsfx": {
+  "GlobalSliders.jsfx": {
     "latest": [
       {
-        "path": "Effects/IX/Effects/MIDI/../../MIDI_ChokingHazard",
-        "url": "https://github.com/IXix/JSFX/raw/daaafae27e0ec09435dac20fc8b785055ddeead6/Effects/MIDI/MIDI_ChokingHazard.jsfx",
-        "sha256": "1w67xfpnzxhjymgs22fzv3bv65wnlwnq6ivsbb7mfds26a0zlp6d"
+        "path": "Effects/IX/Effects/Utility/../../GlobalSliders.jsfx",
+        "url": "https://github.com/IXix/JSFX/raw/06d4f9ed8d6cb5ef11d81bc0e660d2d9910e5c53/Effects/Utility/GlobalSliders.jsfx",
+        "sha256": "0c6dqm8mp8qgknfdrxmpvk1gpkh993px9p466386qkh68h2pn4m6"
       }
     ],
-    "1.1": [
+    "1.4a": [
       {
-        "path": "Effects/IX/Effects/MIDI/../../MIDI_ChokingHazard",
-        "url": "https://github.com/IXix/JSFX/raw/daaafae27e0ec09435dac20fc8b785055ddeead6/Effects/MIDI/MIDI_ChokingHazard.jsfx",
-        "sha256": "1w67xfpnzxhjymgs22fzv3bv65wnlwnq6ivsbb7mfds26a0zlp6d"
+        "path": "Effects/IX/Effects/Utility/../../GlobalSliders.jsfx",
+        "url": "https://github.com/IXix/JSFX/raw/06d4f9ed8d6cb5ef11d81bc0e660d2d9910e5c53/Effects/Utility/GlobalSliders.jsfx",
+        "sha256": "0c6dqm8mp8qgknfdrxmpvk1gpkh993px9p466386qkh68h2pn4m6"
+      }
+    ]
+  },
+  "MIDI_CCRider.jsfx": {
+    "latest": [
+      {
+        "path": "Effects/IX/Effects/MIDI/../../MIDI_CCRider",
+        "url": "https://github.com/IXix/JSFX/raw/9293715ac22e8010f2e97f43c0bde98df2757cc6/Effects/MIDI/MIDI_CCRider.jsfx",
+        "sha256": "00hpq032gsiwp1s749v27y2ymjby8gb342dd17al16chfzbgiyfb"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Effects/IX/Effects/MIDI/../../MIDI_CCRider",
+        "url": "https://github.com/IXix/JSFX/raw/9293715ac22e8010f2e97f43c0bde98df2757cc6/Effects/MIDI/MIDI_CCRider.jsfx",
+        "sha256": "00hpq032gsiwp1s749v27y2ymjby8gb342dd17al16chfzbgiyfb"
       }
     ]
   },
@@ -79,6 +79,38 @@
       }
     ]
   },
+  "MIDI_HighPriority.jsfx": {
+    "latest": [
+      {
+        "path": "Effects/IX/Effects/MIDI/../../MIDI_HighPriority.jsfx",
+        "url": "https://github.com/IXix/JSFX/raw/06d4f9ed8d6cb5ef11d81bc0e660d2d9910e5c53/Effects/MIDI/MIDI_HighPriority.jsfx",
+        "sha256": "0c06igd0drvqfmf4655b0rvinzb6lbak9mpvdnwbngyzc2vhx9ms"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Effects/IX/Effects/MIDI/../../MIDI_HighPriority.jsfx",
+        "url": "https://github.com/IXix/JSFX/raw/06d4f9ed8d6cb5ef11d81bc0e660d2d9910e5c53/Effects/MIDI/MIDI_HighPriority.jsfx",
+        "sha256": "0c06igd0drvqfmf4655b0rvinzb6lbak9mpvdnwbngyzc2vhx9ms"
+      }
+    ]
+  },
+  "MIDI_PatchUtil.jsfx": {
+    "latest": [
+      {
+        "path": "Effects/IX/Effects/MIDI/../../MIDI_PatchUtil",
+        "url": "https://github.com/IXix/JSFX/raw/f34c80a30fa9805561788347ed58c220e47c4ed6/Effects/MIDI/MIDI_PatchUtil.jsfx",
+        "sha256": "0lg4bllcbgln3qmy9hl734agpl6gv4jxhc6ybh70s3jdxz1svnpb"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Effects/IX/Effects/MIDI/../../MIDI_PatchUtil",
+        "url": "https://github.com/IXix/JSFX/raw/f34c80a30fa9805561788347ed58c220e47c4ed6/Effects/MIDI/MIDI_PatchUtil.jsfx",
+        "sha256": "0lg4bllcbgln3qmy9hl734agpl6gv4jxhc6ybh70s3jdxz1svnpb"
+      }
+    ]
+  },
   "MIDI_KeyMap.jsfx": {
     "latest": [
       {
@@ -109,51 +141,35 @@
       }
     ]
   },
-  "MIDI_Tool II.jsfx": {
+  "MIDI_Latch.jsfx": {
     "latest": [
       {
-        "path": "Effects/IX/Effects/MIDI/../../MIDI_Tool II",
-        "url": "https://github.com/IXix/JSFX/raw/9293715ac22e8010f2e97f43c0bde98df2757cc6/Effects/MIDI/MIDI_Tool%20II.jsfx",
-        "sha256": "1zhivkcbml4qdwivg2dmz1mmsz30pdxhzqrrfwimhlfk24rsz612"
+        "path": "Effects/IX/Effects/MIDI/../../MIDI_Latch",
+        "url": "https://github.com/IXix/JSFX/raw/f34c80a30fa9805561788347ed58c220e47c4ed6/Effects/MIDI/MIDI_Latch.jsfx",
+        "sha256": "1p92vf243dsjhdd34a5rc3nssc1wyhbrgmx3zwywdgd9ryl7rpd5"
       }
     ],
     "1.0": [
       {
-        "path": "Effects/IX/Effects/MIDI/../../MIDI_Tool II",
-        "url": "https://github.com/IXix/JSFX/raw/9293715ac22e8010f2e97f43c0bde98df2757cc6/Effects/MIDI/MIDI_Tool%20II.jsfx",
-        "sha256": "1zhivkcbml4qdwivg2dmz1mmsz30pdxhzqrrfwimhlfk24rsz612"
+        "path": "Effects/IX/Effects/MIDI/../../MIDI_Latch",
+        "url": "https://github.com/IXix/JSFX/raw/f34c80a30fa9805561788347ed58c220e47c4ed6/Effects/MIDI/MIDI_Latch.jsfx",
+        "sha256": "1p92vf243dsjhdd34a5rc3nssc1wyhbrgmx3zwywdgd9ryl7rpd5"
       }
     ]
   },
-  "MIDI_Wobulator.jsfx": {
+  "MIDI_ChokingHazard.jsfx": {
     "latest": [
       {
-        "path": "Effects/IX/Effects/MIDI/../../MIDI_Wobulator",
-        "url": "https://github.com/IXix/JSFX/raw/9293715ac22e8010f2e97f43c0bde98df2757cc6/Effects/MIDI/MIDI_Wobulator.jsfx",
-        "sha256": "0cssqnx7vnjvqpprpj0dqsj7wnfakbbqfpdxw6hkn1xppifxbhpx"
+        "path": "Effects/IX/Effects/MIDI/../../MIDI_ChokingHazard",
+        "url": "https://github.com/IXix/JSFX/raw/daaafae27e0ec09435dac20fc8b785055ddeead6/Effects/MIDI/MIDI_ChokingHazard.jsfx",
+        "sha256": "1w67xfpnzxhjymgs22fzv3bv65wnlwnq6ivsbb7mfds26a0zlp6d"
       }
     ],
-    "1.0": [
+    "1.1": [
       {
-        "path": "Effects/IX/Effects/MIDI/../../MIDI_Wobulator",
-        "url": "https://github.com/IXix/JSFX/raw/9293715ac22e8010f2e97f43c0bde98df2757cc6/Effects/MIDI/MIDI_Wobulator.jsfx",
-        "sha256": "0cssqnx7vnjvqpprpj0dqsj7wnfakbbqfpdxw6hkn1xppifxbhpx"
-      }
-    ]
-  },
-  "MIDI_Router.jsfx": {
-    "latest": [
-      {
-        "path": "Effects/IX/Effects/MIDI/../../MIDI_Router",
-        "url": "https://github.com/IXix/JSFX/raw/9293715ac22e8010f2e97f43c0bde98df2757cc6/Effects/MIDI/MIDI_Router.jsfx",
-        "sha256": "1q85pzr9ch7yhq3iwvaw98sp70w4bmyl18x593cbb291dpljg47g"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Effects/IX/Effects/MIDI/../../MIDI_Router",
-        "url": "https://github.com/IXix/JSFX/raw/9293715ac22e8010f2e97f43c0bde98df2757cc6/Effects/MIDI/MIDI_Router.jsfx",
-        "sha256": "1q85pzr9ch7yhq3iwvaw98sp70w4bmyl18x593cbb291dpljg47g"
+        "path": "Effects/IX/Effects/MIDI/../../MIDI_ChokingHazard",
+        "url": "https://github.com/IXix/JSFX/raw/daaafae27e0ec09435dac20fc8b785055ddeead6/Effects/MIDI/MIDI_ChokingHazard.jsfx",
+        "sha256": "1w67xfpnzxhjymgs22fzv3bv65wnlwnq6ivsbb7mfds26a0zlp6d"
       }
     ]
   },
@@ -177,70 +193,6 @@
         "path": "Effects/IX/Effects/MIDI/../../MIDI_KeySnap",
         "url": "https://github.com/IXix/JSFX/raw/96c37b3eef3041f63808dfc06db23853922eb57d/Effects/MIDI/MIDI_KeySnap.jsfx",
         "sha256": "1q4qx6s8gprxdj25z4hady97g3pr5cgk8ljgppd107bxmvkrk9rg"
-      }
-    ]
-  },
-  "MIDI_CCRider.jsfx": {
-    "latest": [
-      {
-        "path": "Effects/IX/Effects/MIDI/../../MIDI_CCRider",
-        "url": "https://github.com/IXix/JSFX/raw/9293715ac22e8010f2e97f43c0bde98df2757cc6/Effects/MIDI/MIDI_CCRider.jsfx",
-        "sha256": "00hpq032gsiwp1s749v27y2ymjby8gb342dd17al16chfzbgiyfb"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Effects/IX/Effects/MIDI/../../MIDI_CCRider",
-        "url": "https://github.com/IXix/JSFX/raw/9293715ac22e8010f2e97f43c0bde98df2757cc6/Effects/MIDI/MIDI_CCRider.jsfx",
-        "sha256": "00hpq032gsiwp1s749v27y2ymjby8gb342dd17al16chfzbgiyfb"
-      }
-    ]
-  },
-  "MIDI_Probalocity.jsfx": {
-    "latest": [
-      {
-        "path": "Effects/IX/Effects/MIDI/../../MIDI_Probalocity",
-        "url": "https://github.com/IXix/JSFX/raw/f34c80a30fa9805561788347ed58c220e47c4ed6/Effects/MIDI/MIDI_Probalocity.jsfx",
-        "sha256": "165vsxs54nmmcygwk3ff50a6p95pa4i0djdn954g5ap4b8qh6krk"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Effects/IX/Effects/MIDI/../../MIDI_Probalocity",
-        "url": "https://github.com/IXix/JSFX/raw/f34c80a30fa9805561788347ed58c220e47c4ed6/Effects/MIDI/MIDI_Probalocity.jsfx",
-        "sha256": "165vsxs54nmmcygwk3ff50a6p95pa4i0djdn954g5ap4b8qh6krk"
-      }
-    ]
-  },
-  "MIDI_SerialKiller.jsfx": {
-    "latest": [
-      {
-        "path": "Effects/IX/Effects/MIDI/../../MIDI_SerialKiller.jsfx",
-        "url": "https://github.com/IXix/JSFX/raw/06d4f9ed8d6cb5ef11d81bc0e660d2d9910e5c53/Effects/MIDI/MIDI_SerialKiller.jsfx",
-        "sha256": "0ivhj3q13ls834vbr6zcrzd5xq7igpqwmcdzic4fm28k3bqvmxlw"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Effects/IX/Effects/MIDI/../../MIDI_SerialKiller.jsfx",
-        "url": "https://github.com/IXix/JSFX/raw/06d4f9ed8d6cb5ef11d81bc0e660d2d9910e5c53/Effects/MIDI/MIDI_SerialKiller.jsfx",
-        "sha256": "0ivhj3q13ls834vbr6zcrzd5xq7igpqwmcdzic4fm28k3bqvmxlw"
-      }
-    ]
-  },
-  "MIDI_Looper.jsfx": {
-    "latest": [
-      {
-        "path": "Effects/IX/Effects/MIDI/../../MIDI_Looper",
-        "url": "https://github.com/IXix/JSFX/raw/f34c80a30fa9805561788347ed58c220e47c4ed6/Effects/MIDI/MIDI_Looper.jsfx",
-        "sha256": "0i6djn8jm62fjq9vmd0iv1n43zlqm4ixl3cy70jwahfis776307q"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Effects/IX/Effects/MIDI/../../MIDI_Looper",
-        "url": "https://github.com/IXix/JSFX/raw/f34c80a30fa9805561788347ed58c220e47c4ed6/Effects/MIDI/MIDI_Looper.jsfx",
-        "sha256": "0i6djn8jm62fjq9vmd0iv1n43zlqm4ixl3cy70jwahfis776307q"
       }
     ]
   },
@@ -281,6 +233,38 @@
       }
     ]
   },
+  "MIDI_KeyMap II.jsfx": {
+    "latest": [
+      {
+        "path": "Effects/IX/Effects/MIDI/../../MIDI_KeyMap II",
+        "url": "https://github.com/IXix/JSFX/raw/f34c80a30fa9805561788347ed58c220e47c4ed6/Effects/MIDI/MIDI_KeyMap%20II.jsfx",
+        "sha256": "15kd2nfmnn6xmg63fy0zn61pfzrwf77w05dx0bcykgg19fsawspx"
+      }
+    ],
+    "1.1": [
+      {
+        "path": "Effects/IX/Effects/MIDI/../../MIDI_KeyMap II",
+        "url": "https://github.com/IXix/JSFX/raw/f34c80a30fa9805561788347ed58c220e47c4ed6/Effects/MIDI/MIDI_KeyMap%20II.jsfx",
+        "sha256": "15kd2nfmnn6xmg63fy0zn61pfzrwf77w05dx0bcykgg19fsawspx"
+      }
+    ]
+  },
+  "MIDI_Probalocity.jsfx": {
+    "latest": [
+      {
+        "path": "Effects/IX/Effects/MIDI/../../MIDI_Probalocity",
+        "url": "https://github.com/IXix/JSFX/raw/f34c80a30fa9805561788347ed58c220e47c4ed6/Effects/MIDI/MIDI_Probalocity.jsfx",
+        "sha256": "165vsxs54nmmcygwk3ff50a6p95pa4i0djdn954g5ap4b8qh6krk"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Effects/IX/Effects/MIDI/../../MIDI_Probalocity",
+        "url": "https://github.com/IXix/JSFX/raw/f34c80a30fa9805561788347ed58c220e47c4ed6/Effects/MIDI/MIDI_Probalocity.jsfx",
+        "sha256": "165vsxs54nmmcygwk3ff50a6p95pa4i0djdn954g5ap4b8qh6krk"
+      }
+    ]
+  },
   "MIDI_Tool.jsfx": {
     "latest": [
       {
@@ -297,35 +281,51 @@
       }
     ]
   },
-  "MIDI_HighPriority.jsfx": {
+  "MIDI_Looper.jsfx": {
     "latest": [
       {
-        "path": "Effects/IX/Effects/MIDI/../../MIDI_HighPriority.jsfx",
-        "url": "https://github.com/IXix/JSFX/raw/06d4f9ed8d6cb5ef11d81bc0e660d2d9910e5c53/Effects/MIDI/MIDI_HighPriority.jsfx",
-        "sha256": "0c06igd0drvqfmf4655b0rvinzb6lbak9mpvdnwbngyzc2vhx9ms"
+        "path": "Effects/IX/Effects/MIDI/../../MIDI_Looper",
+        "url": "https://github.com/IXix/JSFX/raw/f34c80a30fa9805561788347ed58c220e47c4ed6/Effects/MIDI/MIDI_Looper.jsfx",
+        "sha256": "0i6djn8jm62fjq9vmd0iv1n43zlqm4ixl3cy70jwahfis776307q"
       }
     ],
     "1.0": [
       {
-        "path": "Effects/IX/Effects/MIDI/../../MIDI_HighPriority.jsfx",
-        "url": "https://github.com/IXix/JSFX/raw/06d4f9ed8d6cb5ef11d81bc0e660d2d9910e5c53/Effects/MIDI/MIDI_HighPriority.jsfx",
-        "sha256": "0c06igd0drvqfmf4655b0rvinzb6lbak9mpvdnwbngyzc2vhx9ms"
+        "path": "Effects/IX/Effects/MIDI/../../MIDI_Looper",
+        "url": "https://github.com/IXix/JSFX/raw/f34c80a30fa9805561788347ed58c220e47c4ed6/Effects/MIDI/MIDI_Looper.jsfx",
+        "sha256": "0i6djn8jm62fjq9vmd0iv1n43zlqm4ixl3cy70jwahfis776307q"
       }
     ]
   },
-  "MIDI_Latch.jsfx": {
+  "MIDI_Wobulator.jsfx": {
     "latest": [
       {
-        "path": "Effects/IX/Effects/MIDI/../../MIDI_Latch",
-        "url": "https://github.com/IXix/JSFX/raw/f34c80a30fa9805561788347ed58c220e47c4ed6/Effects/MIDI/MIDI_Latch.jsfx",
-        "sha256": "1p92vf243dsjhdd34a5rc3nssc1wyhbrgmx3zwywdgd9ryl7rpd5"
+        "path": "Effects/IX/Effects/MIDI/../../MIDI_Wobulator",
+        "url": "https://github.com/IXix/JSFX/raw/9293715ac22e8010f2e97f43c0bde98df2757cc6/Effects/MIDI/MIDI_Wobulator.jsfx",
+        "sha256": "0cssqnx7vnjvqpprpj0dqsj7wnfakbbqfpdxw6hkn1xppifxbhpx"
       }
     ],
     "1.0": [
       {
-        "path": "Effects/IX/Effects/MIDI/../../MIDI_Latch",
-        "url": "https://github.com/IXix/JSFX/raw/f34c80a30fa9805561788347ed58c220e47c4ed6/Effects/MIDI/MIDI_Latch.jsfx",
-        "sha256": "1p92vf243dsjhdd34a5rc3nssc1wyhbrgmx3zwywdgd9ryl7rpd5"
+        "path": "Effects/IX/Effects/MIDI/../../MIDI_Wobulator",
+        "url": "https://github.com/IXix/JSFX/raw/9293715ac22e8010f2e97f43c0bde98df2757cc6/Effects/MIDI/MIDI_Wobulator.jsfx",
+        "sha256": "0cssqnx7vnjvqpprpj0dqsj7wnfakbbqfpdxw6hkn1xppifxbhpx"
+      }
+    ]
+  },
+  "MIDI_Router.jsfx": {
+    "latest": [
+      {
+        "path": "Effects/IX/Effects/MIDI/../../MIDI_Router",
+        "url": "https://github.com/IXix/JSFX/raw/9293715ac22e8010f2e97f43c0bde98df2757cc6/Effects/MIDI/MIDI_Router.jsfx",
+        "sha256": "1q85pzr9ch7yhq3iwvaw98sp70w4bmyl18x593cbb291dpljg47g"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Effects/IX/Effects/MIDI/../../MIDI_Router",
+        "url": "https://github.com/IXix/JSFX/raw/9293715ac22e8010f2e97f43c0bde98df2757cc6/Effects/MIDI/MIDI_Router.jsfx",
+        "sha256": "1q85pzr9ch7yhq3iwvaw98sp70w4bmyl18x593cbb291dpljg47g"
       }
     ]
   },
@@ -352,35 +352,99 @@
       }
     ]
   },
-  "MIDI_PatchUtil.jsfx": {
+  "MIDI_Tool II.jsfx": {
     "latest": [
       {
-        "path": "Effects/IX/Effects/MIDI/../../MIDI_PatchUtil",
-        "url": "https://github.com/IXix/JSFX/raw/f34c80a30fa9805561788347ed58c220e47c4ed6/Effects/MIDI/MIDI_PatchUtil.jsfx",
-        "sha256": "0lg4bllcbgln3qmy9hl734agpl6gv4jxhc6ybh70s3jdxz1svnpb"
+        "path": "Effects/IX/Effects/MIDI/../../MIDI_Tool II",
+        "url": "https://github.com/IXix/JSFX/raw/9293715ac22e8010f2e97f43c0bde98df2757cc6/Effects/MIDI/MIDI_Tool%20II.jsfx",
+        "sha256": "1zhivkcbml4qdwivg2dmz1mmsz30pdxhzqrrfwimhlfk24rsz612"
       }
     ],
     "1.0": [
       {
-        "path": "Effects/IX/Effects/MIDI/../../MIDI_PatchUtil",
-        "url": "https://github.com/IXix/JSFX/raw/f34c80a30fa9805561788347ed58c220e47c4ed6/Effects/MIDI/MIDI_PatchUtil.jsfx",
-        "sha256": "0lg4bllcbgln3qmy9hl734agpl6gv4jxhc6ybh70s3jdxz1svnpb"
+        "path": "Effects/IX/Effects/MIDI/../../MIDI_Tool II",
+        "url": "https://github.com/IXix/JSFX/raw/9293715ac22e8010f2e97f43c0bde98df2757cc6/Effects/MIDI/MIDI_Tool%20II.jsfx",
+        "sha256": "1zhivkcbml4qdwivg2dmz1mmsz30pdxhzqrrfwimhlfk24rsz612"
       }
     ]
   },
-  "MIDI_KeyMap II.jsfx": {
+  "MIDI_SerialKiller.jsfx": {
     "latest": [
       {
-        "path": "Effects/IX/Effects/MIDI/../../MIDI_KeyMap II",
-        "url": "https://github.com/IXix/JSFX/raw/f34c80a30fa9805561788347ed58c220e47c4ed6/Effects/MIDI/MIDI_KeyMap%20II.jsfx",
-        "sha256": "15kd2nfmnn6xmg63fy0zn61pfzrwf77w05dx0bcykgg19fsawspx"
+        "path": "Effects/IX/Effects/MIDI/../../MIDI_SerialKiller.jsfx",
+        "url": "https://github.com/IXix/JSFX/raw/06d4f9ed8d6cb5ef11d81bc0e660d2d9910e5c53/Effects/MIDI/MIDI_SerialKiller.jsfx",
+        "sha256": "0ivhj3q13ls834vbr6zcrzd5xq7igpqwmcdzic4fm28k3bqvmxlw"
       }
     ],
-    "1.1": [
+    "1.0": [
       {
-        "path": "Effects/IX/Effects/MIDI/../../MIDI_KeyMap II",
-        "url": "https://github.com/IXix/JSFX/raw/f34c80a30fa9805561788347ed58c220e47c4ed6/Effects/MIDI/MIDI_KeyMap%20II.jsfx",
-        "sha256": "15kd2nfmnn6xmg63fy0zn61pfzrwf77w05dx0bcykgg19fsawspx"
+        "path": "Effects/IX/Effects/MIDI/../../MIDI_SerialKiller.jsfx",
+        "url": "https://github.com/IXix/JSFX/raw/06d4f9ed8d6cb5ef11d81bc0e660d2d9910e5c53/Effects/MIDI/MIDI_SerialKiller.jsfx",
+        "sha256": "0ivhj3q13ls834vbr6zcrzd5xq7igpqwmcdzic4fm28k3bqvmxlw"
+      }
+    ]
+  },
+  "Mixer_8xM-1xS.jsfx": {
+    "latest": [
+      {
+        "path": "Effects/IX/Effects/Audio/../../Mixer_8xM-1xS",
+        "url": "https://github.com/IXix/JSFX/raw/9293715ac22e8010f2e97f43c0bde98df2757cc6/Effects/Audio/Mixer_8xM-1xS.jsfx",
+        "sha256": "1qg2366ixxqspp4m3p8n3irxwar24r6hx7ff85y6qmnf42ngs7k9"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Effects/IX/Effects/Audio/../../Mixer_8xM-1xS",
+        "url": "https://github.com/IXix/JSFX/raw/9293715ac22e8010f2e97f43c0bde98df2757cc6/Effects/Audio/Mixer_8xM-1xS.jsfx",
+        "sha256": "1qg2366ixxqspp4m3p8n3irxwar24r6hx7ff85y6qmnf42ngs7k9"
+      }
+    ]
+  },
+  "Switcher2.jsfx": {
+    "latest": [
+      {
+        "path": "Effects/IX/Effects/Audio/../../Switcher2",
+        "url": "https://github.com/IXix/JSFX/raw/9293715ac22e8010f2e97f43c0bde98df2757cc6/Effects/Audio/Switcher2.jsfx",
+        "sha256": "165l96gmag88dsw6riik725nskspps777baai6hzmmsjrask5f21"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Effects/IX/Effects/Audio/../../Switcher2",
+        "url": "https://github.com/IXix/JSFX/raw/9293715ac22e8010f2e97f43c0bde98df2757cc6/Effects/Audio/Switcher2.jsfx",
+        "sha256": "165l96gmag88dsw6riik725nskspps777baai6hzmmsjrask5f21"
+      }
+    ]
+  },
+  "PhaseAdjustingRouter.jsfx": {
+    "latest": [
+      {
+        "path": "Effects/IX/Effects/Audio/../../PhaseAdjustingRouter",
+        "url": "https://github.com/IXix/JSFX/raw/9293715ac22e8010f2e97f43c0bde98df2757cc6/Effects/Audio/PhaseAdjustingRouter.jsfx",
+        "sha256": "05gydjjk59wn06fvz89y2vpig396wvhja4ybsglpqmq0n4bwy6c5"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Effects/IX/Effects/Audio/../../PhaseAdjustingRouter",
+        "url": "https://github.com/IXix/JSFX/raw/9293715ac22e8010f2e97f43c0bde98df2757cc6/Effects/Audio/PhaseAdjustingRouter.jsfx",
+        "sha256": "05gydjjk59wn06fvz89y2vpig396wvhja4ybsglpqmq0n4bwy6c5"
+      }
+    ]
+  },
+  "StereoPhaseInvert.jsfx": {
+    "latest": [
+      {
+        "path": "Effects/IX/Effects/Audio/../../StereoPhaseInvert",
+        "url": "https://github.com/IXix/JSFX/raw/9293715ac22e8010f2e97f43c0bde98df2757cc6/Effects/Audio/StereoPhaseInvert.jsfx",
+        "sha256": "10k68pj2wbsp6vf6j69cjprzfpxm92v790vnqqzbmqf395lcand2"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Effects/IX/Effects/Audio/../../StereoPhaseInvert",
+        "url": "https://github.com/IXix/JSFX/raw/9293715ac22e8010f2e97f43c0bde98df2757cc6/Effects/Audio/StereoPhaseInvert.jsfx",
+        "sha256": "10k68pj2wbsp6vf6j69cjprzfpxm92v790vnqqzbmqf395lcand2"
       }
     ]
   },
@@ -400,19 +464,51 @@
       }
     ]
   },
-  "StereoPhaseInvert.jsfx": {
+  "MuteOnStop.jsfx": {
     "latest": [
       {
-        "path": "Effects/IX/Effects/Audio/../../StereoPhaseInvert",
-        "url": "https://github.com/IXix/JSFX/raw/9293715ac22e8010f2e97f43c0bde98df2757cc6/Effects/Audio/StereoPhaseInvert.jsfx",
-        "sha256": "10k68pj2wbsp6vf6j69cjprzfpxm92v790vnqqzbmqf395lcand2"
+        "path": "Effects/IX/Effects/Audio/../../MuteOnStop.jsfx",
+        "url": "https://github.com/IXix/JSFX/raw/06d4f9ed8d6cb5ef11d81bc0e660d2d9910e5c53/Effects/Audio/MuteOnStop.jsfx",
+        "sha256": "1p6vswq28cx3cwg5cb4m71zysmqjn8kiw7nbxjbriynbk97d0k55"
       }
     ],
     "1.0": [
       {
-        "path": "Effects/IX/Effects/Audio/../../StereoPhaseInvert",
-        "url": "https://github.com/IXix/JSFX/raw/9293715ac22e8010f2e97f43c0bde98df2757cc6/Effects/Audio/StereoPhaseInvert.jsfx",
-        "sha256": "10k68pj2wbsp6vf6j69cjprzfpxm92v790vnqqzbmqf395lcand2"
+        "path": "Effects/IX/Effects/Audio/../../MuteOnStop.jsfx",
+        "url": "https://github.com/IXix/JSFX/raw/06d4f9ed8d6cb5ef11d81bc0e660d2d9910e5c53/Effects/Audio/MuteOnStop.jsfx",
+        "sha256": "1p6vswq28cx3cwg5cb4m71zysmqjn8kiw7nbxjbriynbk97d0k55"
+      }
+    ]
+  },
+  "MuteRangeOnStop.jsfx": {
+    "latest": [
+      {
+        "path": "Effects/IX/Effects/Audio/../../MuteRangeOnStop.jsfx",
+        "url": "https://github.com/IXix/JSFX/raw/06d4f9ed8d6cb5ef11d81bc0e660d2d9910e5c53/Effects/Audio/MuteRangeOnStop.jsfx",
+        "sha256": "1916202ln69jdxzkh3klpvdbsxa9dsscn4lrq9yfwb5hx3si4q36"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Effects/IX/Effects/Audio/../../MuteRangeOnStop.jsfx",
+        "url": "https://github.com/IXix/JSFX/raw/06d4f9ed8d6cb5ef11d81bc0e660d2d9910e5c53/Effects/Audio/MuteRangeOnStop.jsfx",
+        "sha256": "1916202ln69jdxzkh3klpvdbsxa9dsscn4lrq9yfwb5hx3si4q36"
+      }
+    ]
+  },
+  "Switcher3.jsfx": {
+    "latest": [
+      {
+        "path": "Effects/IX/Effects/Audio/../../Switcher3",
+        "url": "https://github.com/IXix/JSFX/raw/d43a6d6e641f66c340d465c9ff1447566649ae9b/Effects/Audio/Switcher3.jsfx",
+        "sha256": "04qyrmfx755bd18xx8jsmni722q5nlpxhgpd3jq54jr9yxyqr4a1"
+      }
+    ],
+    "1.1": [
+      {
+        "path": "Effects/IX/Effects/Audio/../../Switcher3",
+        "url": "https://github.com/IXix/JSFX/raw/d43a6d6e641f66c340d465c9ff1447566649ae9b/Effects/Audio/Switcher3.jsfx",
+        "sha256": "04qyrmfx755bd18xx8jsmni722q5nlpxhgpd3jq54jr9yxyqr4a1"
       }
     ]
   },
@@ -452,102 +548,6 @@
         "path": "Effects/IX/Effects/Audio/../../SwixMitch",
         "url": "https://github.com/IXix/JSFX/raw/9293715ac22e8010f2e97f43c0bde98df2757cc6/Effects/Audio/SwixMitch.jsfx",
         "sha256": "0wzp7gr62n151h0cic0992xn0rrcxsvlw0j8grzgvxpccpi09kk5"
-      }
-    ]
-  },
-  "Switcher3.jsfx": {
-    "latest": [
-      {
-        "path": "Effects/IX/Effects/Audio/../../Switcher3",
-        "url": "https://github.com/IXix/JSFX/raw/d43a6d6e641f66c340d465c9ff1447566649ae9b/Effects/Audio/Switcher3.jsfx",
-        "sha256": "04qyrmfx755bd18xx8jsmni722q5nlpxhgpd3jq54jr9yxyqr4a1"
-      }
-    ],
-    "1.1": [
-      {
-        "path": "Effects/IX/Effects/Audio/../../Switcher3",
-        "url": "https://github.com/IXix/JSFX/raw/d43a6d6e641f66c340d465c9ff1447566649ae9b/Effects/Audio/Switcher3.jsfx",
-        "sha256": "04qyrmfx755bd18xx8jsmni722q5nlpxhgpd3jq54jr9yxyqr4a1"
-      }
-    ]
-  },
-  "Switcher2.jsfx": {
-    "latest": [
-      {
-        "path": "Effects/IX/Effects/Audio/../../Switcher2",
-        "url": "https://github.com/IXix/JSFX/raw/9293715ac22e8010f2e97f43c0bde98df2757cc6/Effects/Audio/Switcher2.jsfx",
-        "sha256": "165l96gmag88dsw6riik725nskspps777baai6hzmmsjrask5f21"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Effects/IX/Effects/Audio/../../Switcher2",
-        "url": "https://github.com/IXix/JSFX/raw/9293715ac22e8010f2e97f43c0bde98df2757cc6/Effects/Audio/Switcher2.jsfx",
-        "sha256": "165l96gmag88dsw6riik725nskspps777baai6hzmmsjrask5f21"
-      }
-    ]
-  },
-  "MuteOnStop.jsfx": {
-    "latest": [
-      {
-        "path": "Effects/IX/Effects/Audio/../../MuteOnStop.jsfx",
-        "url": "https://github.com/IXix/JSFX/raw/06d4f9ed8d6cb5ef11d81bc0e660d2d9910e5c53/Effects/Audio/MuteOnStop.jsfx",
-        "sha256": "1p6vswq28cx3cwg5cb4m71zysmqjn8kiw7nbxjbriynbk97d0k55"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Effects/IX/Effects/Audio/../../MuteOnStop.jsfx",
-        "url": "https://github.com/IXix/JSFX/raw/06d4f9ed8d6cb5ef11d81bc0e660d2d9910e5c53/Effects/Audio/MuteOnStop.jsfx",
-        "sha256": "1p6vswq28cx3cwg5cb4m71zysmqjn8kiw7nbxjbriynbk97d0k55"
-      }
-    ]
-  },
-  "PhaseAdjustingRouter.jsfx": {
-    "latest": [
-      {
-        "path": "Effects/IX/Effects/Audio/../../PhaseAdjustingRouter",
-        "url": "https://github.com/IXix/JSFX/raw/9293715ac22e8010f2e97f43c0bde98df2757cc6/Effects/Audio/PhaseAdjustingRouter.jsfx",
-        "sha256": "05gydjjk59wn06fvz89y2vpig396wvhja4ybsglpqmq0n4bwy6c5"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Effects/IX/Effects/Audio/../../PhaseAdjustingRouter",
-        "url": "https://github.com/IXix/JSFX/raw/9293715ac22e8010f2e97f43c0bde98df2757cc6/Effects/Audio/PhaseAdjustingRouter.jsfx",
-        "sha256": "05gydjjk59wn06fvz89y2vpig396wvhja4ybsglpqmq0n4bwy6c5"
-      }
-    ]
-  },
-  "MuteRangeOnStop.jsfx": {
-    "latest": [
-      {
-        "path": "Effects/IX/Effects/Audio/../../MuteRangeOnStop.jsfx",
-        "url": "https://github.com/IXix/JSFX/raw/06d4f9ed8d6cb5ef11d81bc0e660d2d9910e5c53/Effects/Audio/MuteRangeOnStop.jsfx",
-        "sha256": "1916202ln69jdxzkh3klpvdbsxa9dsscn4lrq9yfwb5hx3si4q36"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Effects/IX/Effects/Audio/../../MuteRangeOnStop.jsfx",
-        "url": "https://github.com/IXix/JSFX/raw/06d4f9ed8d6cb5ef11d81bc0e660d2d9910e5c53/Effects/Audio/MuteRangeOnStop.jsfx",
-        "sha256": "1916202ln69jdxzkh3klpvdbsxa9dsscn4lrq9yfwb5hx3si4q36"
-      }
-    ]
-  },
-  "Mixer_8xM-1xS.jsfx": {
-    "latest": [
-      {
-        "path": "Effects/IX/Effects/Audio/../../Mixer_8xM-1xS",
-        "url": "https://github.com/IXix/JSFX/raw/9293715ac22e8010f2e97f43c0bde98df2757cc6/Effects/Audio/Mixer_8xM-1xS.jsfx",
-        "sha256": "1qg2366ixxqspp4m3p8n3irxwar24r6hx7ff85y6qmnf42ngs7k9"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Effects/IX/Effects/Audio/../../Mixer_8xM-1xS",
-        "url": "https://github.com/IXix/JSFX/raw/9293715ac22e8010f2e97f43c0bde98df2757cc6/Effects/Audio/Mixer_8xM-1xS.jsfx",
-        "sha256": "1qg2366ixxqspp4m3p8n3irxwar24r6hx7ff85y6qmnf42ngs7k9"
       }
     ]
   },
