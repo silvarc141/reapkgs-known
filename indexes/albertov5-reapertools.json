@@ -167,17 +167,17 @@
       {
         "path": "Data/stoicOSC/stoic.reaperOSC",
         "url": "https://github.com/AlbertoV5/stoicOSC/blob/main/Reapack/stoic.ReaperOSC",
-        "sha256": "13q0m8s99b75wqnfhj2fdzzzppfgj50w64355xq8447k3k6cxwiq"
+        "sha256": "0w8ga4ab7w0izpmagz5qvfk02pf2cmm74p02dq6b6kj00kmb3nlr"
       },
       {
         "path": "Data/stoicOSC/stoic.tosc",
         "url": "https://github.com/AlbertoV5/stoicOSC/blob/main/Reapack/stoic.tosc",
-        "sha256": "0xhv7n0703s0lzghgclk7pib6x03mv0sshq1ffka3rnjrb5w2mr4"
+        "sha256": "0lgnwycnjmzixnlk3dd3saaiiwv4nn54hvmrrdpywbp3hv2bhzyg"
       },
       {
         "path": "Data/stoicOSC/stoic.xml",
         "url": "https://github.com/AlbertoV5/stoicOSC/blob/main/Reapack/stoic.xml",
-        "sha256": "0lvxmidkixam2slj2fislwghcg93q0pi68vc845vsjzfx94rp167"
+        "sha256": "0fg4jrkax77krq98ysavh1fcj4mai6s82x93nh9d82q4ahbcjbdf"
       }
     ]
   }
