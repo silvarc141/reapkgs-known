@@ -1062,6 +1062,22 @@
       }
     ]
   },
+  "sr_Delete all CCs not attached to notes.lua": {
+    "latest": [
+      {
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Delete all CCs not attached to notes.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/c277e3c1c847aec86a322305196a32d77b4833bf/MIDI%20Editor/sr_Delete%20all%20CCs%20not%20attached%20to%20notes.lua",
+        "sha256": "0z1yzg2szx8viabvpk6im7750648shd9a8zaf32nmy3gq7cm9h1x"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Delete all CCs not attached to notes.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/c277e3c1c847aec86a322305196a32d77b4833bf/MIDI%20Editor/sr_Delete%20all%20CCs%20not%20attached%20to%20notes.lua",
+        "sha256": "0z1yzg2szx8viabvpk6im7750648shd9a8zaf32nmy3gq7cm9h1x"
+      }
+    ]
+  },
   "sr_Copy selected CC events to lane under mouse cursor.lua": {
     "latest": [
       {
@@ -1078,22 +1094,6 @@
       }
     ]
   },
-  "sr_Decrease events in CC lane under mouse cursor.lua": {
-    "latest": [
-      {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Decrease events in CC lane under mouse cursor.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/1ea0fb5a889cd35c26ce5685722f5d87807c0d60/MIDI%20Editor/sr_Decrease%20events%20in%20CC%20lane%20under%20mouse%20cursor.lua",
-        "sha256": "1chpw0c2mhms0313w9w6njy3prxynryh7mjj7a1d4ji72pnp25kv"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Decrease events in CC lane under mouse cursor.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/1ea0fb5a889cd35c26ce5685722f5d87807c0d60/MIDI%20Editor/sr_Decrease%20events%20in%20CC%20lane%20under%20mouse%20cursor.lua",
-        "sha256": "1chpw0c2mhms0313w9w6njy3prxynryh7mjj7a1d4ji72pnp25kv"
-      }
-    ]
-  },
   "sr_Copy selected CC events to lane under mouse cursor at mouse position.lua": {
     "latest": [
       {
@@ -1107,6 +1107,22 @@
         "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Copy selected CC events to lane under mouse cursor at mouse position.lua",
         "url": "https://github.com/StephanRoemer/ReaScripts/raw/b86836fba9d4e635a2c0ba0830c186bcff16f465/MIDI%20Editor/sr_Copy%20selected%20CC%20events%20to%20lane%20under%20mouse%20cursor%20at%20mouse%20position.lua",
         "sha256": "1988vbp9a2yvjm9mhvq5hz0bwh0zva8sr1ql2i7rncr2rdsar039"
+      }
+    ]
+  },
+  "sr_Decrease events in CC lane under mouse cursor.lua": {
+    "latest": [
+      {
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Decrease events in CC lane under mouse cursor.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/1ea0fb5a889cd35c26ce5685722f5d87807c0d60/MIDI%20Editor/sr_Decrease%20events%20in%20CC%20lane%20under%20mouse%20cursor.lua",
+        "sha256": "1chpw0c2mhms0313w9w6njy3prxynryh7mjj7a1d4ji72pnp25kv"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Decrease events in CC lane under mouse cursor.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/1ea0fb5a889cd35c26ce5685722f5d87807c0d60/MIDI%20Editor/sr_Decrease%20events%20in%20CC%20lane%20under%20mouse%20cursor.lua",
+        "sha256": "1chpw0c2mhms0313w9w6njy3prxynryh7mjj7a1d4ji72pnp25kv"
       }
     ]
   },
@@ -1133,19 +1149,35 @@
       }
     ]
   },
-  "sr_Delete all CCs not attached to notes.lua": {
+  "sr_Delete all events in CC lane under mouse cursor.lua": {
     "latest": [
       {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Delete all CCs not attached to notes.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/c277e3c1c847aec86a322305196a32d77b4833bf/MIDI%20Editor/sr_Delete%20all%20CCs%20not%20attached%20to%20notes.lua",
-        "sha256": "0z1yzg2szx8viabvpk6im7750648shd9a8zaf32nmy3gq7cm9h1x"
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Delete all events in CC lane under mouse cursor.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/1ea0fb5a889cd35c26ce5685722f5d87807c0d60/MIDI%20Editor/sr_Delete%20all%20events%20in%20CC%20lane%20under%20mouse%20cursor.lua",
+        "sha256": "0f2ifb0zs6k1ikad98p61aj6m0vwkfq1iz89dpjdsbpcgd3290xg"
       }
     ],
     "1.0": [
       {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Delete all CCs not attached to notes.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/c277e3c1c847aec86a322305196a32d77b4833bf/MIDI%20Editor/sr_Delete%20all%20CCs%20not%20attached%20to%20notes.lua",
-        "sha256": "0z1yzg2szx8viabvpk6im7750648shd9a8zaf32nmy3gq7cm9h1x"
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Delete all events in CC lane under mouse cursor.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/1ea0fb5a889cd35c26ce5685722f5d87807c0d60/MIDI%20Editor/sr_Delete%20all%20events%20in%20CC%20lane%20under%20mouse%20cursor.lua",
+        "sha256": "0f2ifb0zs6k1ikad98p61aj6m0vwkfq1iz89dpjdsbpcgd3290xg"
+      }
+    ]
+  },
+  "sr_Delete notes after mouse cursor (in take under mouse or in MIDI editor).lua": {
+    "latest": [
+      {
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Delete notes after mouse cursor (in take under mouse or in MIDI editor).lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/fd07a7ad1f28280e67c84bfd3fc8e3b88f2f49c4/MIDI%20Editor/sr_Delete%20notes%20after%20mouse%20cursor%20(in%20take%20under%20mouse%20or%20in%20MIDI%20editor).lua",
+        "sha256": "1in4xcl4hph7ylwzk7f5s9y02q41xf5h2462dcps233md6wpz9li"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Delete notes after mouse cursor (in take under mouse or in MIDI editor).lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/fd07a7ad1f28280e67c84bfd3fc8e3b88f2f49c4/MIDI%20Editor/sr_Delete%20notes%20after%20mouse%20cursor%20(in%20take%20under%20mouse%20or%20in%20MIDI%20editor).lua",
+        "sha256": "1in4xcl4hph7ylwzk7f5s9y02q41xf5h2462dcps233md6wpz9li"
       }
     ]
   },
@@ -1162,6 +1194,22 @@
         "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Delete notes before edit cursor (in selected item(s) or MIDI editor).lua",
         "url": "https://github.com/StephanRoemer/ReaScripts/raw/23eeb06050b45f8af8e279caf327933d1e1ded5b/MIDI%20Editor/sr_Delete%20notes%20before%20edit%20cursor%20(in%20selected%20item(s)%20or%20MIDI%20editor).lua",
         "sha256": "0bqp2cq2x1mwn3fwlhaa0d7qxdcxrzajf6yaiigjh7fc45mc9f7x"
+      }
+    ]
+  },
+  "sr_Delete notes before mouse cursor (in take under mouse or in MIDI editor).lua": {
+    "latest": [
+      {
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Delete notes before mouse cursor (in take under mouse or in MIDI editor).lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/fd07a7ad1f28280e67c84bfd3fc8e3b88f2f49c4/MIDI%20Editor/sr_Delete%20notes%20before%20mouse%20cursor%20(in%20take%20under%20mouse%20or%20in%20MIDI%20editor).lua",
+        "sha256": "044ggp4vlaqpqkcw3p1wpvn93fx0gjp7dpyfi6rfkzs4vlbcf9pp"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Delete notes before mouse cursor (in take under mouse or in MIDI editor).lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/fd07a7ad1f28280e67c84bfd3fc8e3b88f2f49c4/MIDI%20Editor/sr_Delete%20notes%20before%20mouse%20cursor%20(in%20take%20under%20mouse%20or%20in%20MIDI%20editor).lua",
+        "sha256": "044ggp4vlaqpqkcw3p1wpvn93fx0gjp7dpyfi6rfkzs4vlbcf9pp"
       }
     ]
   },
@@ -1209,51 +1257,67 @@
       }
     ]
   },
-  "sr_Delete all events in CC lane under mouse cursor.lua": {
+  "sr_Move legato point of 2 selected notes (mousewheel).lua": {
     "latest": [
       {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Delete all events in CC lane under mouse cursor.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/1ea0fb5a889cd35c26ce5685722f5d87807c0d60/MIDI%20Editor/sr_Delete%20all%20events%20in%20CC%20lane%20under%20mouse%20cursor.lua",
-        "sha256": "0f2ifb0zs6k1ikad98p61aj6m0vwkfq1iz89dpjdsbpcgd3290xg"
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Move legato point of 2 selected notes (mousewheel).lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/e40fbda15e896b01bde8e33f56d07334c5aefeb7/MIDI%20Editor/sr_Move%20legato%20point%20of%202%20selected%20notes%20(mousewheel).lua",
+        "sha256": "02g0n12fzxdiqx4s3xqi34cimxaannav70mkqcx1ydccnkkssdf0"
       }
     ],
     "1.0": [
       {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Delete all events in CC lane under mouse cursor.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/1ea0fb5a889cd35c26ce5685722f5d87807c0d60/MIDI%20Editor/sr_Delete%20all%20events%20in%20CC%20lane%20under%20mouse%20cursor.lua",
-        "sha256": "0f2ifb0zs6k1ikad98p61aj6m0vwkfq1iz89dpjdsbpcgd3290xg"
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Move legato point of 2 selected notes (mousewheel).lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/e40fbda15e896b01bde8e33f56d07334c5aefeb7/MIDI%20Editor/sr_Move%20legato%20point%20of%202%20selected%20notes%20(mousewheel).lua",
+        "sha256": "02g0n12fzxdiqx4s3xqi34cimxaannav70mkqcx1ydccnkkssdf0"
       }
     ]
   },
-  "sr_Delete notes after mouse cursor (in take under mouse or in MIDI editor).lua": {
+  "sr_Increase events in CC lane under mouse cursor.lua": {
     "latest": [
       {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Delete notes after mouse cursor (in take under mouse or in MIDI editor).lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/fd07a7ad1f28280e67c84bfd3fc8e3b88f2f49c4/MIDI%20Editor/sr_Delete%20notes%20after%20mouse%20cursor%20(in%20take%20under%20mouse%20or%20in%20MIDI%20editor).lua",
-        "sha256": "1in4xcl4hph7ylwzk7f5s9y02q41xf5h2462dcps233md6wpz9li"
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Increase events in CC lane under mouse cursor.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/1ea0fb5a889cd35c26ce5685722f5d87807c0d60/MIDI%20Editor/sr_Increase%20events%20in%20CC%20lane%20under%20mouse%20cursor.lua",
+        "sha256": "0c9fhx8w57jvnmahyqcwymfm6bvw7bqi9dzcfqrl7kyk8l44z6zh"
       }
     ],
     "1.0": [
       {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Delete notes after mouse cursor (in take under mouse or in MIDI editor).lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/fd07a7ad1f28280e67c84bfd3fc8e3b88f2f49c4/MIDI%20Editor/sr_Delete%20notes%20after%20mouse%20cursor%20(in%20take%20under%20mouse%20or%20in%20MIDI%20editor).lua",
-        "sha256": "1in4xcl4hph7ylwzk7f5s9y02q41xf5h2462dcps233md6wpz9li"
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Increase events in CC lane under mouse cursor.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/1ea0fb5a889cd35c26ce5685722f5d87807c0d60/MIDI%20Editor/sr_Increase%20events%20in%20CC%20lane%20under%20mouse%20cursor.lua",
+        "sha256": "0c9fhx8w57jvnmahyqcwymfm6bvw7bqi9dzcfqrl7kyk8l44z6zh"
       }
     ]
   },
-  "sr_Delete notes before mouse cursor (in take under mouse or in MIDI editor).lua": {
+  "sr_Move selected CC events to lane under mouse cursor.lua": {
     "latest": [
       {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Delete notes before mouse cursor (in take under mouse or in MIDI editor).lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/fd07a7ad1f28280e67c84bfd3fc8e3b88f2f49c4/MIDI%20Editor/sr_Delete%20notes%20before%20mouse%20cursor%20(in%20take%20under%20mouse%20or%20in%20MIDI%20editor).lua",
-        "sha256": "044ggp4vlaqpqkcw3p1wpvn93fx0gjp7dpyfi6rfkzs4vlbcf9pp"
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Move selected CC events to lane under mouse cursor.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/b86836fba9d4e635a2c0ba0830c186bcff16f465/MIDI%20Editor/sr_Move%20selected%20CC%20events%20to%20lane%20under%20mouse%20cursor.lua",
+        "sha256": "0v329dw14alf409dirk4yhlx1kg6fcnh99c5zsm150jj8pfmyz7j"
       }
     ],
     "1.0": [
       {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Delete notes before mouse cursor (in take under mouse or in MIDI editor).lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/fd07a7ad1f28280e67c84bfd3fc8e3b88f2f49c4/MIDI%20Editor/sr_Delete%20notes%20before%20mouse%20cursor%20(in%20take%20under%20mouse%20or%20in%20MIDI%20editor).lua",
-        "sha256": "044ggp4vlaqpqkcw3p1wpvn93fx0gjp7dpyfi6rfkzs4vlbcf9pp"
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Move selected CC events to lane under mouse cursor.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/b86836fba9d4e635a2c0ba0830c186bcff16f465/MIDI%20Editor/sr_Move%20selected%20CC%20events%20to%20lane%20under%20mouse%20cursor.lua",
+        "sha256": "0v329dw14alf409dirk4yhlx1kg6fcnh99c5zsm150jj8pfmyz7j"
+      }
+    ]
+  },
+  "sr_Move selected CC events to lane under mouse cursor at mouse position.lua": {
+    "latest": [
+      {
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Move selected CC events to lane under mouse cursor at mouse position.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/b86836fba9d4e635a2c0ba0830c186bcff16f465/MIDI%20Editor/sr_Move%20selected%20CC%20events%20to%20lane%20under%20mouse%20cursor%20at%20mouse%20position.lua",
+        "sha256": "0xb15kjzcmyqyfnzy9jcn4w5cyx9jd28m7v68ycwzzkd0ax68nzv"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Move selected CC events to lane under mouse cursor at mouse position.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/b86836fba9d4e635a2c0ba0830c186bcff16f465/MIDI%20Editor/sr_Move%20selected%20CC%20events%20to%20lane%20under%20mouse%20cursor%20at%20mouse%20position.lua",
+        "sha256": "0xb15kjzcmyqyfnzy9jcn4w5cyx9jd28m7v68ycwzzkd0ax68nzv"
       }
     ]
   },
@@ -1294,38 +1358,6 @@
       }
     ]
   },
-  "sr_Move legato point of 2 selected notes (mousewheel).lua": {
-    "latest": [
-      {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Move legato point of 2 selected notes (mousewheel).lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/e40fbda15e896b01bde8e33f56d07334c5aefeb7/MIDI%20Editor/sr_Move%20legato%20point%20of%202%20selected%20notes%20(mousewheel).lua",
-        "sha256": "02g0n12fzxdiqx4s3xqi34cimxaannav70mkqcx1ydccnkkssdf0"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Move legato point of 2 selected notes (mousewheel).lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/e40fbda15e896b01bde8e33f56d07334c5aefeb7/MIDI%20Editor/sr_Move%20legato%20point%20of%202%20selected%20notes%20(mousewheel).lua",
-        "sha256": "02g0n12fzxdiqx4s3xqi34cimxaannav70mkqcx1ydccnkkssdf0"
-      }
-    ]
-  },
-  "sr_Move selected CC events to lane under mouse cursor at mouse position.lua": {
-    "latest": [
-      {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Move selected CC events to lane under mouse cursor at mouse position.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/b86836fba9d4e635a2c0ba0830c186bcff16f465/MIDI%20Editor/sr_Move%20selected%20CC%20events%20to%20lane%20under%20mouse%20cursor%20at%20mouse%20position.lua",
-        "sha256": "0xb15kjzcmyqyfnzy9jcn4w5cyx9jd28m7v68ycwzzkd0ax68nzv"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Move selected CC events to lane under mouse cursor at mouse position.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/b86836fba9d4e635a2c0ba0830c186bcff16f465/MIDI%20Editor/sr_Move%20selected%20CC%20events%20to%20lane%20under%20mouse%20cursor%20at%20mouse%20position.lua",
-        "sha256": "0xb15kjzcmyqyfnzy9jcn4w5cyx9jd28m7v68ycwzzkd0ax68nzv"
-      }
-    ]
-  },
   "sr_Mute notes after mouse cursor (in take under mouse or in MIDI editor).lua": {
     "latest": [
       {
@@ -1342,35 +1374,19 @@
       }
     ]
   },
-  "sr_Increase events in CC lane under mouse cursor.lua": {
+  "sr_Select all events in CC lane under mouse cursor.lua": {
     "latest": [
       {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Increase events in CC lane under mouse cursor.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/1ea0fb5a889cd35c26ce5685722f5d87807c0d60/MIDI%20Editor/sr_Increase%20events%20in%20CC%20lane%20under%20mouse%20cursor.lua",
-        "sha256": "0c9fhx8w57jvnmahyqcwymfm6bvw7bqi9dzcfqrl7kyk8l44z6zh"
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Select all events in CC lane under mouse cursor.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/1ea0fb5a889cd35c26ce5685722f5d87807c0d60/MIDI%20Editor/sr_Select%20all%20events%20in%20CC%20lane%20under%20mouse%20cursor.lua",
+        "sha256": "0cay2x74w5i33b88sn1bskbvjiyknxizpf039z0iqcnbm7ya8an0"
       }
     ],
     "1.0": [
       {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Increase events in CC lane under mouse cursor.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/1ea0fb5a889cd35c26ce5685722f5d87807c0d60/MIDI%20Editor/sr_Increase%20events%20in%20CC%20lane%20under%20mouse%20cursor.lua",
-        "sha256": "0c9fhx8w57jvnmahyqcwymfm6bvw7bqi9dzcfqrl7kyk8l44z6zh"
-      }
-    ]
-  },
-  "sr_Mute notes before mouse cursor (in take under mouse or in MIDI editor).lua": {
-    "latest": [
-      {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Mute notes before mouse cursor (in take under mouse or in MIDI editor).lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/fd07a7ad1f28280e67c84bfd3fc8e3b88f2f49c4/MIDI%20Editor/sr_Mute%20notes%20before%20mouse%20cursor%20(in%20take%20under%20mouse%20or%20in%20MIDI%20editor).lua",
-        "sha256": "0pcps1hdqfs9sxxnz0i0jzfpw7ai25xq44qn8jdb8cmfnj8h9xss"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Mute notes before mouse cursor (in take under mouse or in MIDI editor).lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/fd07a7ad1f28280e67c84bfd3fc8e3b88f2f49c4/MIDI%20Editor/sr_Mute%20notes%20before%20mouse%20cursor%20(in%20take%20under%20mouse%20or%20in%20MIDI%20editor).lua",
-        "sha256": "0pcps1hdqfs9sxxnz0i0jzfpw7ai25xq44qn8jdb8cmfnj8h9xss"
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Select all events in CC lane under mouse cursor.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/1ea0fb5a889cd35c26ce5685722f5d87807c0d60/MIDI%20Editor/sr_Select%20all%20events%20in%20CC%20lane%20under%20mouse%20cursor.lua",
+        "sha256": "0cay2x74w5i33b88sn1bskbvjiyknxizpf039z0iqcnbm7ya8an0"
       }
     ]
   },
@@ -1397,6 +1413,38 @@
       }
     ]
   },
+  "sr_Select all CCs before mouse cursor (in take under mouse or in MIDI editor).lua": {
+    "latest": [
+      {
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Select all CCs before mouse cursor (in take under mouse or in MIDI editor).lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/58eb6b066315ca1509a8bd36948c290df34282e3/MIDI%20Editor/sr_Select%20all%20CCs%20before%20mouse%20cursor%20(in%20take%20under%20mouse%20or%20in%20MIDI%20editor).lua",
+        "sha256": "0rd8bh5r9wz625gcnc0i37dmzia9p8729l85wdl3pn64dqyvp02h"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Select all CCs before mouse cursor (in take under mouse or in MIDI editor).lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/58eb6b066315ca1509a8bd36948c290df34282e3/MIDI%20Editor/sr_Select%20all%20CCs%20before%20mouse%20cursor%20(in%20take%20under%20mouse%20or%20in%20MIDI%20editor).lua",
+        "sha256": "0rd8bh5r9wz625gcnc0i37dmzia9p8729l85wdl3pn64dqyvp02h"
+      }
+    ]
+  },
+  "sr_Select all CCs after mouse cursor (in take under mouse or in MIDI editor).lua": {
+    "latest": [
+      {
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Select all CCs after mouse cursor (in take under mouse or in MIDI editor).lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/58eb6b066315ca1509a8bd36948c290df34282e3/MIDI%20Editor/sr_Select%20all%20CCs%20after%20mouse%20cursor%20(in%20take%20under%20mouse%20or%20in%20MIDI%20editor).lua",
+        "sha256": "0nkpbmp73i7zn77ac6yljpv1qjvhc9qvlkrfniqmf787gq6c3s5y"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Select all CCs after mouse cursor (in take under mouse or in MIDI editor).lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/58eb6b066315ca1509a8bd36948c290df34282e3/MIDI%20Editor/sr_Select%20all%20CCs%20after%20mouse%20cursor%20(in%20take%20under%20mouse%20or%20in%20MIDI%20editor).lua",
+        "sha256": "0nkpbmp73i7zn77ac6yljpv1qjvhc9qvlkrfniqmf787gq6c3s5y"
+      }
+    ]
+  },
   "sr_Save MIDI editor grid setting in project file.lua": {
     "latest": [
       {
@@ -1420,35 +1468,19 @@
       }
     ]
   },
-  "sr_Move selected CC events to lane under mouse cursor.lua": {
+  "sr_Select all events in CC lane after and under mouse cursor.lua": {
     "latest": [
       {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Move selected CC events to lane under mouse cursor.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/b86836fba9d4e635a2c0ba0830c186bcff16f465/MIDI%20Editor/sr_Move%20selected%20CC%20events%20to%20lane%20under%20mouse%20cursor.lua",
-        "sha256": "0v329dw14alf409dirk4yhlx1kg6fcnh99c5zsm150jj8pfmyz7j"
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Select all events in CC lane after and under mouse cursor.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/1ea0fb5a889cd35c26ce5685722f5d87807c0d60/MIDI%20Editor/sr_Select%20all%20events%20in%20CC%20lane%20after%20and%20under%20mouse%20cursor.lua",
+        "sha256": "1pls5xpklajw44zb6jxgn4iicz0ibpqd56wdipqzmg41xjnq3qgk"
       }
     ],
     "1.0": [
       {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Move selected CC events to lane under mouse cursor.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/b86836fba9d4e635a2c0ba0830c186bcff16f465/MIDI%20Editor/sr_Move%20selected%20CC%20events%20to%20lane%20under%20mouse%20cursor.lua",
-        "sha256": "0v329dw14alf409dirk4yhlx1kg6fcnh99c5zsm150jj8pfmyz7j"
-      }
-    ]
-  },
-  "sr_Select all CCs before mouse cursor (in take under mouse or in MIDI editor).lua": {
-    "latest": [
-      {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Select all CCs before mouse cursor (in take under mouse or in MIDI editor).lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/58eb6b066315ca1509a8bd36948c290df34282e3/MIDI%20Editor/sr_Select%20all%20CCs%20before%20mouse%20cursor%20(in%20take%20under%20mouse%20or%20in%20MIDI%20editor).lua",
-        "sha256": "0rd8bh5r9wz625gcnc0i37dmzia9p8729l85wdl3pn64dqyvp02h"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Select all CCs before mouse cursor (in take under mouse or in MIDI editor).lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/58eb6b066315ca1509a8bd36948c290df34282e3/MIDI%20Editor/sr_Select%20all%20CCs%20before%20mouse%20cursor%20(in%20take%20under%20mouse%20or%20in%20MIDI%20editor).lua",
-        "sha256": "0rd8bh5r9wz625gcnc0i37dmzia9p8729l85wdl3pn64dqyvp02h"
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Select all events in CC lane after and under mouse cursor.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/1ea0fb5a889cd35c26ce5685722f5d87807c0d60/MIDI%20Editor/sr_Select%20all%20events%20in%20CC%20lane%20after%20and%20under%20mouse%20cursor.lua",
+        "sha256": "1pls5xpklajw44zb6jxgn4iicz0ibpqd56wdipqzmg41xjnq3qgk"
       }
     ]
   },
@@ -1468,35 +1500,19 @@
       }
     ]
   },
-  "sr_Select all CCs after mouse cursor (in take under mouse or in MIDI editor).lua": {
+  "sr_Mute notes before mouse cursor (in take under mouse or in MIDI editor).lua": {
     "latest": [
       {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Select all CCs after mouse cursor (in take under mouse or in MIDI editor).lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/58eb6b066315ca1509a8bd36948c290df34282e3/MIDI%20Editor/sr_Select%20all%20CCs%20after%20mouse%20cursor%20(in%20take%20under%20mouse%20or%20in%20MIDI%20editor).lua",
-        "sha256": "0nkpbmp73i7zn77ac6yljpv1qjvhc9qvlkrfniqmf787gq6c3s5y"
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Mute notes before mouse cursor (in take under mouse or in MIDI editor).lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/fd07a7ad1f28280e67c84bfd3fc8e3b88f2f49c4/MIDI%20Editor/sr_Mute%20notes%20before%20mouse%20cursor%20(in%20take%20under%20mouse%20or%20in%20MIDI%20editor).lua",
+        "sha256": "0pcps1hdqfs9sxxnz0i0jzfpw7ai25xq44qn8jdb8cmfnj8h9xss"
       }
     ],
     "1.0": [
       {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Select all CCs after mouse cursor (in take under mouse or in MIDI editor).lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/58eb6b066315ca1509a8bd36948c290df34282e3/MIDI%20Editor/sr_Select%20all%20CCs%20after%20mouse%20cursor%20(in%20take%20under%20mouse%20or%20in%20MIDI%20editor).lua",
-        "sha256": "0nkpbmp73i7zn77ac6yljpv1qjvhc9qvlkrfniqmf787gq6c3s5y"
-      }
-    ]
-  },
-  "sr_Select all events in CC lane under mouse cursor.lua": {
-    "latest": [
-      {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Select all events in CC lane under mouse cursor.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/1ea0fb5a889cd35c26ce5685722f5d87807c0d60/MIDI%20Editor/sr_Select%20all%20events%20in%20CC%20lane%20under%20mouse%20cursor.lua",
-        "sha256": "0cay2x74w5i33b88sn1bskbvjiyknxizpf039z0iqcnbm7ya8an0"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Select all events in CC lane under mouse cursor.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/1ea0fb5a889cd35c26ce5685722f5d87807c0d60/MIDI%20Editor/sr_Select%20all%20events%20in%20CC%20lane%20under%20mouse%20cursor.lua",
-        "sha256": "0cay2x74w5i33b88sn1bskbvjiyknxizpf039z0iqcnbm7ya8an0"
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Mute notes before mouse cursor (in take under mouse or in MIDI editor).lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/fd07a7ad1f28280e67c84bfd3fc8e3b88f2f49c4/MIDI%20Editor/sr_Mute%20notes%20before%20mouse%20cursor%20(in%20take%20under%20mouse%20or%20in%20MIDI%20editor).lua",
+        "sha256": "0pcps1hdqfs9sxxnz0i0jzfpw7ai25xq44qn8jdb8cmfnj8h9xss"
       }
     ]
   },
@@ -1548,54 +1564,6 @@
       }
     ]
   },
-  "sr_Select all events in CC lane before and under mouse cursor (exclusive).lua": {
-    "latest": [
-      {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Select all events in CC lane before and under mouse cursor (exclusive).lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/5c0d2f7fa53572c956404b780fb1649846c56bff/MIDI%20Editor/sr_Select%20all%20events%20in%20CC%20lane%20before%20and%20under%20mouse%20cursor%20(exclusive).lua",
-        "sha256": "12ln0gv3sb8d0n96p54k6r99z2d28xmn9g9ghq8iz05b4fm8qgcs"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Select all events in CC lane before and under mouse cursor (exclusive).lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/5c0d2f7fa53572c956404b780fb1649846c56bff/MIDI%20Editor/sr_Select%20all%20events%20in%20CC%20lane%20before%20and%20under%20mouse%20cursor%20(exclusive).lua",
-        "sha256": "12ln0gv3sb8d0n96p54k6r99z2d28xmn9g9ghq8iz05b4fm8qgcs"
-      }
-    ]
-  },
-  "sr_Select notes and all CCs after edit cursor (in selected item(s) or MIDI editor).lua": {
-    "latest": [
-      {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Select notes and all CCs after edit cursor (in selected item(s) or MIDI editor).lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/87197e88370d50dc70414175ee26a60189c71605/MIDI%20Editor/sr_Select%20notes%20and%20all%20CCs%20after%20edit%20cursor%20(in%20selected%20item(s)%20or%20MIDI%20editor).lua",
-        "sha256": "1y9df30dnhc9cy5c6ic93pgpsapnp674mim7mwzd3b4vnpiq1309"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Select notes and all CCs after edit cursor (in selected item(s) or MIDI editor).lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/87197e88370d50dc70414175ee26a60189c71605/MIDI%20Editor/sr_Select%20notes%20and%20all%20CCs%20after%20edit%20cursor%20(in%20selected%20item(s)%20or%20MIDI%20editor).lua",
-        "sha256": "1y9df30dnhc9cy5c6ic93pgpsapnp674mim7mwzd3b4vnpiq1309"
-      }
-    ]
-  },
-  "sr_Select all events in CC lane after and under mouse cursor.lua": {
-    "latest": [
-      {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Select all events in CC lane after and under mouse cursor.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/1ea0fb5a889cd35c26ce5685722f5d87807c0d60/MIDI%20Editor/sr_Select%20all%20events%20in%20CC%20lane%20after%20and%20under%20mouse%20cursor.lua",
-        "sha256": "1pls5xpklajw44zb6jxgn4iicz0ibpqd56wdipqzmg41xjnq3qgk"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Select all events in CC lane after and under mouse cursor.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/1ea0fb5a889cd35c26ce5685722f5d87807c0d60/MIDI%20Editor/sr_Select%20all%20events%20in%20CC%20lane%20after%20and%20under%20mouse%20cursor.lua",
-        "sha256": "1pls5xpklajw44zb6jxgn4iicz0ibpqd56wdipqzmg41xjnq3qgk"
-      }
-    ]
-  },
   "sr_Select notes after mouse cursor (in take under mouse or in MIDI editor).lua": {
     "latest": [
       {
@@ -1619,42 +1587,19 @@
       }
     ]
   },
-  "sr_Select notes before edit cursor (in selected item(s) or MIDI editor).lua": {
+  "sr_Select all events in CC lane before and under mouse cursor (exclusive).lua": {
     "latest": [
       {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Select notes before edit cursor (in selected item(s) or MIDI editor).lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/d1324ae9c93e8ddfe049a3f88ed89aa8a10abe47/MIDI%20Editor/sr_Select%20notes%20before%20edit%20cursor%20(in%20selected%20item(s)%20or%20MIDI%20editor).lua",
-        "sha256": "0mln586919rzvc9qrsa0r3q3490s9bqfhfl5j89ks8zaa41kp65d"
-      }
-    ],
-    "1.3": [
-      {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Select notes before edit cursor (in selected item(s) or MIDI editor).lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/d1324ae9c93e8ddfe049a3f88ed89aa8a10abe47/MIDI%20Editor/sr_Select%20notes%20before%20edit%20cursor%20(in%20selected%20item(s)%20or%20MIDI%20editor).lua",
-        "sha256": "0mln586919rzvc9qrsa0r3q3490s9bqfhfl5j89ks8zaa41kp65d"
-      }
-    ]
-  },
-  "sr_Select notes before mouse cursor (in take under mouse or in MIDI editor).lua": {
-    "latest": [
-      {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Select notes before mouse cursor (in take under mouse or in MIDI editor).lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/79ec3afe353e24304615293d76220dc9e32a319b/MIDI%20Editor/sr_Select%20notes%20before%20mouse%20cursor%20(in%20take%20under%20mouse%20or%20in%20MIDI%20editor).lua",
-        "sha256": "1lnphkh5sqi5xn56b8h3jn0npsz6kv9zqfisxsjldqc1nyr5z5hj"
-      }
-    ],
-    "1.01": [
-      {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Select notes before mouse cursor (in take under mouse or in MIDI editor).lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/79ec3afe353e24304615293d76220dc9e32a319b/MIDI%20Editor/sr_Select%20notes%20before%20mouse%20cursor%20(in%20take%20under%20mouse%20or%20in%20MIDI%20editor).lua",
-        "sha256": "1lnphkh5sqi5xn56b8h3jn0npsz6kv9zqfisxsjldqc1nyr5z5hj"
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Select all events in CC lane before and under mouse cursor (exclusive).lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/5c0d2f7fa53572c956404b780fb1649846c56bff/MIDI%20Editor/sr_Select%20all%20events%20in%20CC%20lane%20before%20and%20under%20mouse%20cursor%20(exclusive).lua",
+        "sha256": "12ln0gv3sb8d0n96p54k6r99z2d28xmn9g9ghq8iz05b4fm8qgcs"
       }
     ],
     "1.0": [
       {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Select notes before mouse cursor (in take under mouse or in MIDI editor).lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/1df244eb4d3954c33e16f0b36837427f1eddbfad/MIDI%20Editor/sr_Select%20notes%20before%20mouse%20cursor%20(in%20take%20under%20mouse%20or%20in%20MIDI%20editor).lua",
-        "sha256": "18ab1f6wvsznklxw5lbxqyhjfx2cal87xz78h9ljdhkrwgzhy39q"
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Select all events in CC lane before and under mouse cursor (exclusive).lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/5c0d2f7fa53572c956404b780fb1649846c56bff/MIDI%20Editor/sr_Select%20all%20events%20in%20CC%20lane%20before%20and%20under%20mouse%20cursor%20(exclusive).lua",
+        "sha256": "12ln0gv3sb8d0n96p54k6r99z2d28xmn9g9ghq8iz05b4fm8qgcs"
       }
     ]
   },
@@ -1674,35 +1619,35 @@
       }
     ]
   },
-  "sr_Set edit cursor to first note in selected items.lua": {
+  "sr_Select notes and all CCs after edit cursor (in selected item(s) or MIDI editor).lua": {
     "latest": [
       {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Set edit cursor to first note in selected items.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/5a805eb19c20690b031b05d0fdabfce2ab6f35b8/MIDI%20Editor/sr_Set%20edit%20cursor%20to%20first%20note%20in%20selected%20items.lua",
-        "sha256": "0incl5dyd8gx0gqlb14zz28hws4pykpnxcfmc6flnq0iivk50hd2"
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Select notes and all CCs after edit cursor (in selected item(s) or MIDI editor).lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/87197e88370d50dc70414175ee26a60189c71605/MIDI%20Editor/sr_Select%20notes%20and%20all%20CCs%20after%20edit%20cursor%20(in%20selected%20item(s)%20or%20MIDI%20editor).lua",
+        "sha256": "1y9df30dnhc9cy5c6ic93pgpsapnp674mim7mwzd3b4vnpiq1309"
       }
     ],
     "1.0": [
       {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Set edit cursor to first note in selected items.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/5a805eb19c20690b031b05d0fdabfce2ab6f35b8/MIDI%20Editor/sr_Set%20edit%20cursor%20to%20first%20note%20in%20selected%20items.lua",
-        "sha256": "0incl5dyd8gx0gqlb14zz28hws4pykpnxcfmc6flnq0iivk50hd2"
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Select notes and all CCs after edit cursor (in selected item(s) or MIDI editor).lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/87197e88370d50dc70414175ee26a60189c71605/MIDI%20Editor/sr_Select%20notes%20and%20all%20CCs%20after%20edit%20cursor%20(in%20selected%20item(s)%20or%20MIDI%20editor).lua",
+        "sha256": "1y9df30dnhc9cy5c6ic93pgpsapnp674mim7mwzd3b4vnpiq1309"
       }
     ]
   },
-  "sr_Toggle select all events in CC lane under mouse cursor.lua": {
+  "sr_Select notes before edit cursor (in selected item(s) or MIDI editor).lua": {
     "latest": [
       {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Toggle select all events in CC lane under mouse cursor.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/1ea0fb5a889cd35c26ce5685722f5d87807c0d60/MIDI%20Editor/sr_Toggle%20select%20all%20events%20in%20CC%20lane%20under%20mouse%20cursor.lua",
-        "sha256": "0w6rfp7945f0zc9zxhaw8si1mgc57542c8117975y14pm9rbrkh6"
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Select notes before edit cursor (in selected item(s) or MIDI editor).lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/d1324ae9c93e8ddfe049a3f88ed89aa8a10abe47/MIDI%20Editor/sr_Select%20notes%20before%20edit%20cursor%20(in%20selected%20item(s)%20or%20MIDI%20editor).lua",
+        "sha256": "0mln586919rzvc9qrsa0r3q3490s9bqfhfl5j89ks8zaa41kp65d"
       }
     ],
-    "1.0": [
+    "1.3": [
       {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Toggle select all events in CC lane under mouse cursor.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/1ea0fb5a889cd35c26ce5685722f5d87807c0d60/MIDI%20Editor/sr_Toggle%20select%20all%20events%20in%20CC%20lane%20under%20mouse%20cursor.lua",
-        "sha256": "0w6rfp7945f0zc9zxhaw8si1mgc57542c8117975y14pm9rbrkh6"
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Select notes before edit cursor (in selected item(s) or MIDI editor).lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/d1324ae9c93e8ddfe049a3f88ed89aa8a10abe47/MIDI%20Editor/sr_Select%20notes%20before%20edit%20cursor%20(in%20selected%20item(s)%20or%20MIDI%20editor).lua",
+        "sha256": "0mln586919rzvc9qrsa0r3q3490s9bqfhfl5j89ks8zaa41kp65d"
       }
     ]
   },
@@ -1729,6 +1674,22 @@
       }
     ]
   },
+  "sr_Set edit cursor to first note in selected items.lua": {
+    "latest": [
+      {
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Set edit cursor to first note in selected items.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/5a805eb19c20690b031b05d0fdabfce2ab6f35b8/MIDI%20Editor/sr_Set%20edit%20cursor%20to%20first%20note%20in%20selected%20items.lua",
+        "sha256": "0incl5dyd8gx0gqlb14zz28hws4pykpnxcfmc6flnq0iivk50hd2"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Set edit cursor to first note in selected items.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/5a805eb19c20690b031b05d0fdabfce2ab6f35b8/MIDI%20Editor/sr_Set%20edit%20cursor%20to%20first%20note%20in%20selected%20items.lua",
+        "sha256": "0incl5dyd8gx0gqlb14zz28hws4pykpnxcfmc6flnq0iivk50hd2"
+      }
+    ]
+  },
   "sr_Set edit cursor to last note in selected items.lua": {
     "latest": [
       {
@@ -1752,49 +1713,26 @@
       }
     ]
   },
-  "sr_Trim tail of note(s) at mouse cursor (in take under mouse or in MIDI editor).lua": {
+  "sr_Select notes before mouse cursor (in take under mouse or in MIDI editor).lua": {
     "latest": [
       {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Trim tail of note(s) at mouse cursor (in take under mouse or in MIDI editor).lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/79ec3afe353e24304615293d76220dc9e32a319b/MIDI%20Editor/sr_Trim%20tail%20of%20note(s)%20at%20mouse%20cursor%20(in%20take%20under%20mouse%20or%20in%20MIDI%20editor).lua",
-        "sha256": "1q86pw0554xwm1j33jsz9w18w1shq0m63yapvqgn80z17yp5ilyc"
-      }
-    ],
-    "1.1": [
-      {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Trim tail of note(s) at mouse cursor (in take under mouse or in MIDI editor).lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/79ec3afe353e24304615293d76220dc9e32a319b/MIDI%20Editor/sr_Trim%20tail%20of%20note(s)%20at%20mouse%20cursor%20(in%20take%20under%20mouse%20or%20in%20MIDI%20editor).lua",
-        "sha256": "1q86pw0554xwm1j33jsz9w18w1shq0m63yapvqgn80z17yp5ilyc"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Trim tail of note(s) at mouse cursor (in take under mouse or in MIDI editor).lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/5242dee501857f9289638862d07daa067ab3f673/MIDI%20Editor/sr_Trim%20tail%20of%20note(s)%20at%20mouse%20cursor%20(in%20take%20under%20mouse%20or%20in%20MIDI%20editor).lua",
-        "sha256": "0w3jlxx6a5i3d7vhas2033r11yandv6g2zc00ibf9jbr83kwb7hz"
-      }
-    ]
-  },
-  "sr_Velocity decrescendo.lua": {
-    "latest": [
-      {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Velocity decrescendo.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/9b535626a07974453ae5d1d121d564cd87232d5d/MIDI%20Editor/sr_Velocity%20decrescendo.lua",
-        "sha256": "1xsskcahk5r446zj5f0nh3xfv2kzwadvz2hqgh6g4q81266w30n2"
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Select notes before mouse cursor (in take under mouse or in MIDI editor).lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/79ec3afe353e24304615293d76220dc9e32a319b/MIDI%20Editor/sr_Select%20notes%20before%20mouse%20cursor%20(in%20take%20under%20mouse%20or%20in%20MIDI%20editor).lua",
+        "sha256": "1lnphkh5sqi5xn56b8h3jn0npsz6kv9zqfisxsjldqc1nyr5z5hj"
       }
     ],
     "1.01": [
       {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Velocity decrescendo.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/9b535626a07974453ae5d1d121d564cd87232d5d/MIDI%20Editor/sr_Velocity%20decrescendo.lua",
-        "sha256": "1xsskcahk5r446zj5f0nh3xfv2kzwadvz2hqgh6g4q81266w30n2"
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Select notes before mouse cursor (in take under mouse or in MIDI editor).lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/79ec3afe353e24304615293d76220dc9e32a319b/MIDI%20Editor/sr_Select%20notes%20before%20mouse%20cursor%20(in%20take%20under%20mouse%20or%20in%20MIDI%20editor).lua",
+        "sha256": "1lnphkh5sqi5xn56b8h3jn0npsz6kv9zqfisxsjldqc1nyr5z5hj"
       }
     ],
     "1.0": [
       {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Velocity decrescendo.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/55b0a02a6e6aee6da464a44a3b9f20b13bd43e44/MIDI%20Editor/sr_Velocity%20decrescendo.lua",
-        "sha256": "1akc91zbvv2pfilwsqwiympfi0da1121dx5kjmk85bv98kr52sp6"
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Select notes before mouse cursor (in take under mouse or in MIDI editor).lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/1df244eb4d3954c33e16f0b36837427f1eddbfad/MIDI%20Editor/sr_Select%20notes%20before%20mouse%20cursor%20(in%20take%20under%20mouse%20or%20in%20MIDI%20editor).lua",
+        "sha256": "18ab1f6wvsznklxw5lbxqyhjfx2cal87xz78h9ljdhkrwgzhy39q"
       }
     ]
   },
@@ -1821,26 +1759,42 @@
       }
     ]
   },
-  "sr_Velocity crescendo.lua": {
+  "sr_Toggle select all events in CC lane under mouse cursor.lua": {
     "latest": [
       {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Velocity crescendo.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/9b535626a07974453ae5d1d121d564cd87232d5d/MIDI%20Editor/sr_Velocity%20crescendo.lua",
-        "sha256": "03mpi5j3i5czhwp7acyz00zpmx6zx12x9ls1n9m4svzyh8ngih4f"
-      }
-    ],
-    "1.01": [
-      {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Velocity crescendo.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/9b535626a07974453ae5d1d121d564cd87232d5d/MIDI%20Editor/sr_Velocity%20crescendo.lua",
-        "sha256": "03mpi5j3i5czhwp7acyz00zpmx6zx12x9ls1n9m4svzyh8ngih4f"
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Toggle select all events in CC lane under mouse cursor.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/1ea0fb5a889cd35c26ce5685722f5d87807c0d60/MIDI%20Editor/sr_Toggle%20select%20all%20events%20in%20CC%20lane%20under%20mouse%20cursor.lua",
+        "sha256": "0w6rfp7945f0zc9zxhaw8si1mgc57542c8117975y14pm9rbrkh6"
       }
     ],
     "1.0": [
       {
-        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Velocity crescendo.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/55b0a02a6e6aee6da464a44a3b9f20b13bd43e44/MIDI%20Editor/sr_Velocity%20crescendo.lua",
-        "sha256": "0vif7rwrm4d6jcx3zil50lpiih0hxrx1yxqdkwv9hx5fk0jivk2z"
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Toggle select all events in CC lane under mouse cursor.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/1ea0fb5a889cd35c26ce5685722f5d87807c0d60/MIDI%20Editor/sr_Toggle%20select%20all%20events%20in%20CC%20lane%20under%20mouse%20cursor.lua",
+        "sha256": "0w6rfp7945f0zc9zxhaw8si1mgc57542c8117975y14pm9rbrkh6"
+      }
+    ]
+  },
+  "sr_Trim tail of note(s) at mouse cursor (in take under mouse or in MIDI editor).lua": {
+    "latest": [
+      {
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Trim tail of note(s) at mouse cursor (in take under mouse or in MIDI editor).lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/79ec3afe353e24304615293d76220dc9e32a319b/MIDI%20Editor/sr_Trim%20tail%20of%20note(s)%20at%20mouse%20cursor%20(in%20take%20under%20mouse%20or%20in%20MIDI%20editor).lua",
+        "sha256": "1q86pw0554xwm1j33jsz9w18w1shq0m63yapvqgn80z17yp5ilyc"
+      }
+    ],
+    "1.1": [
+      {
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Trim tail of note(s) at mouse cursor (in take under mouse or in MIDI editor).lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/79ec3afe353e24304615293d76220dc9e32a319b/MIDI%20Editor/sr_Trim%20tail%20of%20note(s)%20at%20mouse%20cursor%20(in%20take%20under%20mouse%20or%20in%20MIDI%20editor).lua",
+        "sha256": "1q86pw0554xwm1j33jsz9w18w1shq0m63yapvqgn80z17yp5ilyc"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Trim tail of note(s) at mouse cursor (in take under mouse or in MIDI editor).lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/5242dee501857f9289638862d07daa067ab3f673/MIDI%20Editor/sr_Trim%20tail%20of%20note(s)%20at%20mouse%20cursor%20(in%20take%20under%20mouse%20or%20in%20MIDI%20editor).lua",
+        "sha256": "0w3jlxx6a5i3d7vhas2033r11yandv6g2zc00ibf9jbr83kwb7hz"
       }
     ]
   },
@@ -1864,6 +1818,52 @@
         "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Zoom MIDI editor to content.lua",
         "url": "https://github.com/StephanRoemer/ReaScripts/raw/aa31917308fa5b79bea6abca3b2d75fd3428dd1c/MIDI%20Editor/sr_Zoom%20MIDI%20editor%20to%20content.lua",
         "sha256": "19ga6cmfx4x9v8lkp1cplbxzpdn9dh8qymnk8jy57r6bzjmrjlbg"
+      }
+    ]
+  },
+  "sr_Velocity crescendo.lua": {
+    "latest": [
+      {
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Velocity crescendo.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/9b535626a07974453ae5d1d121d564cd87232d5d/MIDI%20Editor/sr_Velocity%20crescendo.lua",
+        "sha256": "03mpi5j3i5czhwp7acyz00zpmx6zx12x9ls1n9m4svzyh8ngih4f"
+      }
+    ],
+    "1.01": [
+      {
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Velocity crescendo.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/9b535626a07974453ae5d1d121d564cd87232d5d/MIDI%20Editor/sr_Velocity%20crescendo.lua",
+        "sha256": "03mpi5j3i5czhwp7acyz00zpmx6zx12x9ls1n9m4svzyh8ngih4f"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Velocity crescendo.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/55b0a02a6e6aee6da464a44a3b9f20b13bd43e44/MIDI%20Editor/sr_Velocity%20crescendo.lua",
+        "sha256": "0vif7rwrm4d6jcx3zil50lpiih0hxrx1yxqdkwv9hx5fk0jivk2z"
+      }
+    ]
+  },
+  "sr_Velocity decrescendo.lua": {
+    "latest": [
+      {
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Velocity decrescendo.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/9b535626a07974453ae5d1d121d564cd87232d5d/MIDI%20Editor/sr_Velocity%20decrescendo.lua",
+        "sha256": "1xsskcahk5r446zj5f0nh3xfv2kzwadvz2hqgh6g4q81266w30n2"
+      }
+    ],
+    "1.01": [
+      {
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Velocity decrescendo.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/9b535626a07974453ae5d1d121d564cd87232d5d/MIDI%20Editor/sr_Velocity%20decrescendo.lua",
+        "sha256": "1xsskcahk5r446zj5f0nh3xfv2kzwadvz2hqgh6g4q81266w30n2"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/Stevie Scripts/MIDI Editor/sr_Velocity decrescendo.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/55b0a02a6e6aee6da464a44a3b9f20b13bd43e44/MIDI%20Editor/sr_Velocity%20decrescendo.lua",
+        "sha256": "1akc91zbvv2pfilwsqwiympfi0da1121dx5kjmk85bv98kr52sp6"
       }
     ]
   },
@@ -2881,45 +2881,6 @@
       }
     ]
   },
-  "sr_Go to start marker.lua": {
-    "latest": [
-      {
-        "path": "Scripts/Stevie Scripts/Transport/sr_Go to start marker.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/d8166dd76837c8b950e8dd54f080bd2c571bba89/Transport/sr_Go%20to%20start%20marker.lua",
-        "sha256": "1gv034a60mlzxpk3qxdlpy7j6kbqz82zp8ngw7wwdihy6qvxw647"
-      }
-    ],
-    "1.1": [
-      {
-        "path": "Scripts/Stevie Scripts/Transport/sr_Go to start marker.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/d8166dd76837c8b950e8dd54f080bd2c571bba89/Transport/sr_Go%20to%20start%20marker.lua",
-        "sha256": "1gv034a60mlzxpk3qxdlpy7j6kbqz82zp8ngw7wwdihy6qvxw647"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/Stevie Scripts/Transport/sr_Go to start marker.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/4c36f0db5d006af9cee21e7643e45ad1fd4623ad/Transport/sr_Go%20to%20start%20marker.lua",
-        "sha256": "1203hmnp3nckcm6rp0vjss7gmvlzdqd6n0xa4ykgfv9pqwyxxc3g"
-      }
-    ]
-  },
-  "sr_Edit cursor follows start of item.lua": {
-    "latest": [
-      {
-        "path": "Scripts/Stevie Scripts/Transport/sr_Edit cursor follows start of item.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/07d1e071225738af86804d7508e089e7f9f63d41/Transport/sr_Edit%20cursor%20follows%20start%20of%20item.lua",
-        "sha256": "1izz44xr03wln8s7666wxjwr0rljwn0lz5ql0ddx9h1zj5fh5hm4"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/Stevie Scripts/Transport/sr_Edit cursor follows start of item.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/07d1e071225738af86804d7508e089e7f9f63d41/Transport/sr_Edit%20cursor%20follows%20start%20of%20item.lua",
-        "sha256": "1izz44xr03wln8s7666wxjwr0rljwn0lz5ql0ddx9h1zj5fh5hm4"
-      }
-    ]
-  },
   "sr_Go to end marker.lua": {
     "latest": [
       {
@@ -2943,35 +2904,58 @@
       }
     ]
   },
-  "sr_Move edit cursor by frames (mousewheel).lua": {
+  "sr_Edit cursor follows start of item.lua": {
     "latest": [
       {
-        "path": "Scripts/Stevie Scripts/Transport/sr_Move edit cursor by frames (mousewheel).lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/0e477ec05d5903cddd4c94938209559d6aeeaef2/Transport/sr_Move%20edit%20cursor%20by%20frames%20(mousewheel).lua",
-        "sha256": "14z37cdylwx25lbqzgv2n0pj05r5lrg8r25sf5cwk08wjkyvl9i8"
+        "path": "Scripts/Stevie Scripts/Transport/sr_Edit cursor follows start of item.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/07d1e071225738af86804d7508e089e7f9f63d41/Transport/sr_Edit%20cursor%20follows%20start%20of%20item.lua",
+        "sha256": "1izz44xr03wln8s7666wxjwr0rljwn0lz5ql0ddx9h1zj5fh5hm4"
       }
     ],
     "1.0": [
       {
-        "path": "Scripts/Stevie Scripts/Transport/sr_Move edit cursor by frames (mousewheel).lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/0e477ec05d5903cddd4c94938209559d6aeeaef2/Transport/sr_Move%20edit%20cursor%20by%20frames%20(mousewheel).lua",
-        "sha256": "14z37cdylwx25lbqzgv2n0pj05r5lrg8r25sf5cwk08wjkyvl9i8"
+        "path": "Scripts/Stevie Scripts/Transport/sr_Edit cursor follows start of item.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/07d1e071225738af86804d7508e089e7f9f63d41/Transport/sr_Edit%20cursor%20follows%20start%20of%20item.lua",
+        "sha256": "1izz44xr03wln8s7666wxjwr0rljwn0lz5ql0ddx9h1zj5fh5hm4"
       }
     ]
   },
-  "sr_Move cursor to start of selected item and preserve play state.lua": {
+  "sr_Select and move to previous item and preserve play state.lua": {
     "latest": [
       {
-        "path": "Scripts/Stevie Scripts/Transport/sr_Move cursor to start of selected item and preserve play state.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/f6e39ec172f3cb6e8440031b7ca62349f6a6d09c/Transport/sr_Move%20cursor%20to%20start%20of%20selected%20item%20and%20preserve%20play%20state.lua",
-        "sha256": "0m81yyv8zmba2gz4g5yxqcamgiiv4f7z2h05ay0dzncv0kdf6ni4"
+        "path": "Scripts/Stevie Scripts/Transport/sr_Select and move to previous item and preserve play state.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/f6e39ec172f3cb6e8440031b7ca62349f6a6d09c/Transport/sr_Select%20and%20move%20to%20previous%20item%20and%20preserve%20play%20state.lua",
+        "sha256": "1798b056cn1k0qsa46b27am00w5wasijr4a3bxxbqcwwhgpzw5l4"
       }
     ],
     "1.0": [
       {
-        "path": "Scripts/Stevie Scripts/Transport/sr_Move cursor to start of selected item and preserve play state.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/f6e39ec172f3cb6e8440031b7ca62349f6a6d09c/Transport/sr_Move%20cursor%20to%20start%20of%20selected%20item%20and%20preserve%20play%20state.lua",
-        "sha256": "0m81yyv8zmba2gz4g5yxqcamgiiv4f7z2h05ay0dzncv0kdf6ni4"
+        "path": "Scripts/Stevie Scripts/Transport/sr_Select and move to previous item and preserve play state.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/f6e39ec172f3cb6e8440031b7ca62349f6a6d09c/Transport/sr_Select%20and%20move%20to%20previous%20item%20and%20preserve%20play%20state.lua",
+        "sha256": "1798b056cn1k0qsa46b27am00w5wasijr4a3bxxbqcwwhgpzw5l4"
+      }
+    ]
+  },
+  "sr_Go to start marker.lua": {
+    "latest": [
+      {
+        "path": "Scripts/Stevie Scripts/Transport/sr_Go to start marker.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/d8166dd76837c8b950e8dd54f080bd2c571bba89/Transport/sr_Go%20to%20start%20marker.lua",
+        "sha256": "1gv034a60mlzxpk3qxdlpy7j6kbqz82zp8ngw7wwdihy6qvxw647"
+      }
+    ],
+    "1.1": [
+      {
+        "path": "Scripts/Stevie Scripts/Transport/sr_Go to start marker.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/d8166dd76837c8b950e8dd54f080bd2c571bba89/Transport/sr_Go%20to%20start%20marker.lua",
+        "sha256": "1gv034a60mlzxpk3qxdlpy7j6kbqz82zp8ngw7wwdihy6qvxw647"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/Stevie Scripts/Transport/sr_Go to start marker.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/4c36f0db5d006af9cee21e7643e45ad1fd4623ad/Transport/sr_Go%20to%20start%20marker.lua",
+        "sha256": "1203hmnp3nckcm6rp0vjss7gmvlzdqd6n0xa4ykgfv9pqwyxxc3g"
       }
     ]
   },
@@ -2991,19 +2975,35 @@
       }
     ]
   },
-  "sr_Select and move to previous item and preserve play state.lua": {
+  "sr_Move cursor to start of selected item and preserve play state.lua": {
     "latest": [
       {
-        "path": "Scripts/Stevie Scripts/Transport/sr_Select and move to previous item and preserve play state.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/f6e39ec172f3cb6e8440031b7ca62349f6a6d09c/Transport/sr_Select%20and%20move%20to%20previous%20item%20and%20preserve%20play%20state.lua",
-        "sha256": "1798b056cn1k0qsa46b27am00w5wasijr4a3bxxbqcwwhgpzw5l4"
+        "path": "Scripts/Stevie Scripts/Transport/sr_Move cursor to start of selected item and preserve play state.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/f6e39ec172f3cb6e8440031b7ca62349f6a6d09c/Transport/sr_Move%20cursor%20to%20start%20of%20selected%20item%20and%20preserve%20play%20state.lua",
+        "sha256": "0m81yyv8zmba2gz4g5yxqcamgiiv4f7z2h05ay0dzncv0kdf6ni4"
       }
     ],
     "1.0": [
       {
-        "path": "Scripts/Stevie Scripts/Transport/sr_Select and move to previous item and preserve play state.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/f6e39ec172f3cb6e8440031b7ca62349f6a6d09c/Transport/sr_Select%20and%20move%20to%20previous%20item%20and%20preserve%20play%20state.lua",
-        "sha256": "1798b056cn1k0qsa46b27am00w5wasijr4a3bxxbqcwwhgpzw5l4"
+        "path": "Scripts/Stevie Scripts/Transport/sr_Move cursor to start of selected item and preserve play state.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/f6e39ec172f3cb6e8440031b7ca62349f6a6d09c/Transport/sr_Move%20cursor%20to%20start%20of%20selected%20item%20and%20preserve%20play%20state.lua",
+        "sha256": "0m81yyv8zmba2gz4g5yxqcamgiiv4f7z2h05ay0dzncv0kdf6ni4"
+      }
+    ]
+  },
+  "sr_Move edit cursor by frames (mousewheel).lua": {
+    "latest": [
+      {
+        "path": "Scripts/Stevie Scripts/Transport/sr_Move edit cursor by frames (mousewheel).lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/0e477ec05d5903cddd4c94938209559d6aeeaef2/Transport/sr_Move%20edit%20cursor%20by%20frames%20(mousewheel).lua",
+        "sha256": "14z37cdylwx25lbqzgv2n0pj05r5lrg8r25sf5cwk08wjkyvl9i8"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/Stevie Scripts/Transport/sr_Move edit cursor by frames (mousewheel).lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/0e477ec05d5903cddd4c94938209559d6aeeaef2/Transport/sr_Move%20edit%20cursor%20by%20frames%20(mousewheel).lua",
+        "sha256": "14z37cdylwx25lbqzgv2n0pj05r5lrg8r25sf5cwk08wjkyvl9i8"
       }
     ]
   },
@@ -3586,26 +3586,51 @@
       }
     ]
   },
-  "sr_Render VSTi item(s) without track FX and delete MIDI take(s).lua": {
+  "sr_Trim head of item(s) and delete item(s) before mouse cursor.lua": {
     "latest": [
       {
-        "path": "Scripts/Stevie Scripts/Items Editing/sr_Render VSTi item(s) without track FX and delete MIDI take(s).lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/5f547a2f9803a2843d60bf71e8c9d6466737d0ad/Items%20Editing/sr_Render%20VSTi%20item(s)%20without%20track%20FX%20and%20delete%20MIDI%20take(s).lua",
-        "sha256": "1k27qarngj6b5crwzwpgg0kwprn0yqq0ij16n3kn5ggzxqjxvypi"
+        "path": "Scripts/Stevie Scripts/Items Editing/sr_Trim head of item(s) and delete item(s) before mouse cursor.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/7160992343362ceb7e26d54d192a4853a6bf90cc/Items%20Editing/sr_Trim%20head%20of%20item(s)%20and%20delete%20item(s)%20before%20mouse%20cursor.lua",
+        "sha256": "08r57ynjzw7f0jkdqylyqs5l1sdayb5c5rcvjgmyl1rvg2sjafxz"
       }
     ],
-    "1.11": [
+    "1.0": [
       {
-        "path": "Scripts/Stevie Scripts/Items Editing/sr_Render VSTi item(s) without track FX and delete MIDI take(s).lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/5f547a2f9803a2843d60bf71e8c9d6466737d0ad/Items%20Editing/sr_Render%20VSTi%20item(s)%20without%20track%20FX%20and%20delete%20MIDI%20take(s).lua",
-        "sha256": "1k27qarngj6b5crwzwpgg0kwprn0yqq0ij16n3kn5ggzxqjxvypi"
+        "path": "Scripts/Stevie Scripts/Items Editing/sr_Trim head of item(s) and delete item(s) before mouse cursor.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/7160992343362ceb7e26d54d192a4853a6bf90cc/Items%20Editing/sr_Trim%20head%20of%20item(s)%20and%20delete%20item(s)%20before%20mouse%20cursor.lua",
+        "sha256": "08r57ynjzw7f0jkdqylyqs5l1sdayb5c5rcvjgmyl1rvg2sjafxz"
+      }
+    ]
+  },
+  "sr_Trim tail of item(s) and delete item(s) after mouse cursor.lua": {
+    "latest": [
+      {
+        "path": "Scripts/Stevie Scripts/Items Editing/sr_Trim tail of item(s) and delete item(s) after mouse cursor.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/7160992343362ceb7e26d54d192a4853a6bf90cc/Items%20Editing/sr_Trim%20tail%20of%20item(s)%20and%20delete%20item(s)%20after%20mouse%20cursor.lua",
+        "sha256": "162mi144vff86f4bx76gnw9f5rv9nissn1k817lpsgh4hvxlc50h"
       }
     ],
-    "1.1": [
+    "1.0": [
       {
-        "path": "Scripts/Stevie Scripts/Items Editing/sr_Render VSTi item(s) without track FX and delete MIDI take(s).lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/cd43a7c6840e56638be3f94f4bb7c236c5b2ccce/Items%20Editing/sr_Render%20VSTi%20item(s)%20without%20track%20FX%20and%20delete%20MIDI%20take(s).lua",
-        "sha256": "04j96hpga094rk1vac3nw9zxxp97qm15zy4lh2zlwwsfp6pkwkd9"
+        "path": "Scripts/Stevie Scripts/Items Editing/sr_Trim tail of item(s) and delete item(s) after mouse cursor.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/7160992343362ceb7e26d54d192a4853a6bf90cc/Items%20Editing/sr_Trim%20tail%20of%20item(s)%20and%20delete%20item(s)%20after%20mouse%20cursor.lua",
+        "sha256": "162mi144vff86f4bx76gnw9f5rv9nissn1k817lpsgh4hvxlc50h"
+      }
+    ]
+  },
+  "sr_Open MIDI editor and zoom to 5 measures (zoom center is edit cursor).lua": {
+    "latest": [
+      {
+        "path": "Scripts/Stevie Scripts/Items Editing/sr_Open MIDI editor and zoom to 5 measures (zoom center is edit cursor).lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/aa31917308fa5b79bea6abca3b2d75fd3428dd1c/Items%20Editing/sr_Open%20MIDI%20editor%20and%20zoom%20to%205%20measures%20(zoom%20center%20is%20edit%20cursor).lua",
+        "sha256": "0dn60lz1b1yj99jm7vvalhx2gx2c0fd0547xdn68c4k42yq8way5"
+      }
+    ],
+    "1.12": [
+      {
+        "path": "Scripts/Stevie Scripts/Items Editing/sr_Open MIDI editor and zoom to 5 measures (zoom center is edit cursor).lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/aa31917308fa5b79bea6abca3b2d75fd3428dd1c/Items%20Editing/sr_Open%20MIDI%20editor%20and%20zoom%20to%205%20measures%20(zoom%20center%20is%20edit%20cursor).lua",
+        "sha256": "0dn60lz1b1yj99jm7vvalhx2gx2c0fd0547xdn68c4k42yq8way5"
       }
     ]
   },
@@ -3648,35 +3673,26 @@
       }
     ]
   },
-  "sr_Trim head of item(s) and delete item(s) before mouse cursor.lua": {
+  "sr_Render VSTi item(s) without track FX and delete MIDI take(s).lua": {
     "latest": [
       {
-        "path": "Scripts/Stevie Scripts/Items Editing/sr_Trim head of item(s) and delete item(s) before mouse cursor.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/7160992343362ceb7e26d54d192a4853a6bf90cc/Items%20Editing/sr_Trim%20head%20of%20item(s)%20and%20delete%20item(s)%20before%20mouse%20cursor.lua",
-        "sha256": "08r57ynjzw7f0jkdqylyqs5l1sdayb5c5rcvjgmyl1rvg2sjafxz"
+        "path": "Scripts/Stevie Scripts/Items Editing/sr_Render VSTi item(s) without track FX and delete MIDI take(s).lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/5f547a2f9803a2843d60bf71e8c9d6466737d0ad/Items%20Editing/sr_Render%20VSTi%20item(s)%20without%20track%20FX%20and%20delete%20MIDI%20take(s).lua",
+        "sha256": "1k27qarngj6b5crwzwpgg0kwprn0yqq0ij16n3kn5ggzxqjxvypi"
       }
     ],
-    "1.0": [
+    "1.11": [
       {
-        "path": "Scripts/Stevie Scripts/Items Editing/sr_Trim head of item(s) and delete item(s) before mouse cursor.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/7160992343362ceb7e26d54d192a4853a6bf90cc/Items%20Editing/sr_Trim%20head%20of%20item(s)%20and%20delete%20item(s)%20before%20mouse%20cursor.lua",
-        "sha256": "08r57ynjzw7f0jkdqylyqs5l1sdayb5c5rcvjgmyl1rvg2sjafxz"
-      }
-    ]
-  },
-  "sr_Open MIDI editor and zoom to 5 measures (zoom center is edit cursor).lua": {
-    "latest": [
-      {
-        "path": "Scripts/Stevie Scripts/Items Editing/sr_Open MIDI editor and zoom to 5 measures (zoom center is edit cursor).lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/aa31917308fa5b79bea6abca3b2d75fd3428dd1c/Items%20Editing/sr_Open%20MIDI%20editor%20and%20zoom%20to%205%20measures%20(zoom%20center%20is%20edit%20cursor).lua",
-        "sha256": "0dn60lz1b1yj99jm7vvalhx2gx2c0fd0547xdn68c4k42yq8way5"
+        "path": "Scripts/Stevie Scripts/Items Editing/sr_Render VSTi item(s) without track FX and delete MIDI take(s).lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/5f547a2f9803a2843d60bf71e8c9d6466737d0ad/Items%20Editing/sr_Render%20VSTi%20item(s)%20without%20track%20FX%20and%20delete%20MIDI%20take(s).lua",
+        "sha256": "1k27qarngj6b5crwzwpgg0kwprn0yqq0ij16n3kn5ggzxqjxvypi"
       }
     ],
-    "1.12": [
+    "1.1": [
       {
-        "path": "Scripts/Stevie Scripts/Items Editing/sr_Open MIDI editor and zoom to 5 measures (zoom center is edit cursor).lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/aa31917308fa5b79bea6abca3b2d75fd3428dd1c/Items%20Editing/sr_Open%20MIDI%20editor%20and%20zoom%20to%205%20measures%20(zoom%20center%20is%20edit%20cursor).lua",
-        "sha256": "0dn60lz1b1yj99jm7vvalhx2gx2c0fd0547xdn68c4k42yq8way5"
+        "path": "Scripts/Stevie Scripts/Items Editing/sr_Render VSTi item(s) without track FX and delete MIDI take(s).lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/cd43a7c6840e56638be3f94f4bb7c236c5b2ccce/Items%20Editing/sr_Render%20VSTi%20item(s)%20without%20track%20FX%20and%20delete%20MIDI%20take(s).lua",
+        "sha256": "04j96hpga094rk1vac3nw9zxxp97qm15zy4lh2zlwwsfp6pkwkd9"
       }
     ]
   },
@@ -3693,22 +3709,6 @@
         "path": "Scripts/Stevie Scripts/Items Editing/sr_Align selected item(s) to item under mouse cursor.lua",
         "url": "https://github.com/StephanRoemer/ReaScripts/raw/cf2530bc95ec3cf25070aab6c1c99c57e28d52ae/Items%20Editing/sr_Align%20selected%20item(s)%20to%20item%20under%20mouse%20cursor.lua",
         "sha256": "17ps64ygzllska6wa1xxyd4d7y91cd9230jzyq5r2gsqy9k3l21p"
-      }
-    ]
-  },
-  "sr_Trim tail of item(s) and delete item(s) after mouse cursor.lua": {
-    "latest": [
-      {
-        "path": "Scripts/Stevie Scripts/Items Editing/sr_Trim tail of item(s) and delete item(s) after mouse cursor.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/7160992343362ceb7e26d54d192a4853a6bf90cc/Items%20Editing/sr_Trim%20tail%20of%20item(s)%20and%20delete%20item(s)%20after%20mouse%20cursor.lua",
-        "sha256": "162mi144vff86f4bx76gnw9f5rv9nissn1k817lpsgh4hvxlc50h"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/Stevie Scripts/Items Editing/sr_Trim tail of item(s) and delete item(s) after mouse cursor.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/7160992343362ceb7e26d54d192a4853a6bf90cc/Items%20Editing/sr_Trim%20tail%20of%20item(s)%20and%20delete%20item(s)%20after%20mouse%20cursor.lua",
-        "sha256": "162mi144vff86f4bx76gnw9f5rv9nissn1k817lpsgh4hvxlc50h"
       }
     ]
   },
@@ -6670,19 +6670,19 @@
       }
     ]
   },
-  "sr_Set end marker at cursor position.lua": {
+  "sr_Set start and end marker to items in project.lua": {
     "latest": [
       {
-        "path": "Scripts/Stevie Scripts/Markers/sr_Set end marker at cursor position.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/f4dc818715b21b6e0c222e3670aad682a09215d4/Markers/sr_Set%20end%20marker%20at%20cursor%20position.lua",
-        "sha256": "0hbhdjiq64xarjmjmhcsac78pxc00apfqw1af706z3qzpd8h6hdk"
+        "path": "Scripts/Stevie Scripts/Regions/sr_Set start and end marker to items in project.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/01c723ce52b9041b9a70d07a9f96cd07bb8c07d9/Regions/sr_Set%20start%20and%20end%20marker%20to%20items%20in%20project.lua",
+        "sha256": "1i1as2kppcsh5bbpzp04s33zryabjyj0vf4ygwizc7aiqiqfsm6g"
       }
     ],
     "1.0": [
       {
-        "path": "Scripts/Stevie Scripts/Markers/sr_Set end marker at cursor position.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/f4dc818715b21b6e0c222e3670aad682a09215d4/Markers/sr_Set%20end%20marker%20at%20cursor%20position.lua",
-        "sha256": "0hbhdjiq64xarjmjmhcsac78pxc00apfqw1af706z3qzpd8h6hdk"
+        "path": "Scripts/Stevie Scripts/Regions/sr_Set start and end marker to items in project.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/01c723ce52b9041b9a70d07a9f96cd07bb8c07d9/Regions/sr_Set%20start%20and%20end%20marker%20to%20items%20in%20project.lua",
+        "sha256": "1i1as2kppcsh5bbpzp04s33zryabjyj0vf4ygwizc7aiqiqfsm6g"
       }
     ]
   },
@@ -6702,19 +6702,19 @@
       }
     ]
   },
-  "sr_Set start and end marker to items in project.lua": {
+  "sr_Set end marker at cursor position.lua": {
     "latest": [
       {
-        "path": "Scripts/Stevie Scripts/Regions/sr_Set start and end marker to items in project.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/01c723ce52b9041b9a70d07a9f96cd07bb8c07d9/Regions/sr_Set%20start%20and%20end%20marker%20to%20items%20in%20project.lua",
-        "sha256": "1i1as2kppcsh5bbpzp04s33zryabjyj0vf4ygwizc7aiqiqfsm6g"
+        "path": "Scripts/Stevie Scripts/Markers/sr_Set end marker at cursor position.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/f4dc818715b21b6e0c222e3670aad682a09215d4/Markers/sr_Set%20end%20marker%20at%20cursor%20position.lua",
+        "sha256": "0hbhdjiq64xarjmjmhcsac78pxc00apfqw1af706z3qzpd8h6hdk"
       }
     ],
     "1.0": [
       {
-        "path": "Scripts/Stevie Scripts/Regions/sr_Set start and end marker to items in project.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/01c723ce52b9041b9a70d07a9f96cd07bb8c07d9/Regions/sr_Set%20start%20and%20end%20marker%20to%20items%20in%20project.lua",
-        "sha256": "1i1as2kppcsh5bbpzp04s33zryabjyj0vf4ygwizc7aiqiqfsm6g"
+        "path": "Scripts/Stevie Scripts/Markers/sr_Set end marker at cursor position.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/f4dc818715b21b6e0c222e3670aad682a09215d4/Markers/sr_Set%20end%20marker%20at%20cursor%20position.lua",
+        "sha256": "0hbhdjiq64xarjmjmhcsac78pxc00apfqw1af706z3qzpd8h6hdk"
       }
     ]
   },
@@ -7233,6 +7233,45 @@
         "path": "Scripts/Stevie Scripts/Tracks Properties/Toggle mute by track prefix (bundle)/sr_Toggle mute by track prefix function.lua",
         "url": "https://github.com/StephanRoemer/ReaScripts/raw/b9c26a60e9c082002c99ca18bba3778334695446/Tracks%20Properties/Toggle%20mute%20by%20track%20prefix%20(bundle)/sr_Toggle%20mute%20by%20track%20prefix%20function.lua",
         "sha256": "0hhvki69nnk1cqrikf45bpcji9hz2ykg759ds4hby1hkxpjb374y"
+      }
+    ]
+  },
+  "sr_Toggle resources window and focus search box.lua": {
+    "latest": [
+      {
+        "path": "Scripts/Stevie Scripts/Various/sr_Toggle resources window and focus search box.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/be0504a335f245e8b2553233435be7f305a96b3a/Various/sr_Toggle%20resources%20window%20and%20focus%20search%20box.lua",
+        "sha256": "0am0dnpy90lls23qklay08kldwwrk2yfg2swczqlk52jj5pxsbp1"
+      }
+    ],
+    "1.1": [
+      {
+        "path": "Scripts/Stevie Scripts/Various/sr_Toggle resources window and focus search box.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/be0504a335f245e8b2553233435be7f305a96b3a/Various/sr_Toggle%20resources%20window%20and%20focus%20search%20box.lua",
+        "sha256": "0am0dnpy90lls23qklay08kldwwrk2yfg2swczqlk52jj5pxsbp1"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/Stevie Scripts/Various/sr_Toggle resources window and focus search box.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/69819ddd38dfc146ec38be8d51ea66ebe2767f70/Various/sr_Toggle%20resources%20window%20and%20focus%20search%20box.lua",
+        "sha256": "1ckgimrgyav0gjvakpw3lp654vqfk8blck36k6yz0hgliifw48pb"
+      }
+    ]
+  },
+  "sr_Zoom to start and end marker.lua": {
+    "latest": [
+      {
+        "path": "Scripts/Stevie Scripts/Various/sr_Zoom to start and end marker.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/4c36f0db5d006af9cee21e7643e45ad1fd4623ad/Various/sr_Zoom%20to%20start%20and%20end%20marker.lua",
+        "sha256": "08114wkqiw4iqphh6ymx97zayipbjpk864xachimdbb05a869hrm"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/Stevie Scripts/Various/sr_Zoom to start and end marker.lua",
+        "url": "https://github.com/StephanRoemer/ReaScripts/raw/4c36f0db5d006af9cee21e7643e45ad1fd4623ad/Various/sr_Zoom%20to%20start%20and%20end%20marker.lua",
+        "sha256": "08114wkqiw4iqphh6ymx97zayipbjpk864xachimdbb05a869hrm"
       }
     ]
   },
@@ -8805,45 +8844,6 @@
         "path": "Scripts/Stevie Scripts/MIDI Editor/Transpose notes (bundle)/sr_Transpose notes function.lua",
         "url": "https://github.com/StephanRoemer/ReaScripts/raw/cbc2c99a72bf4232b1b8295678714f83467bd108/MIDI%20Editor/Transpose%20notes%20(bundle)/sr_Transpose%20notes%20function.lua",
         "sha256": "12c8bqg78gs0hxpqgasa3gxaycyay35i7x06rk3pr795b6665db2"
-      }
-    ]
-  },
-  "sr_Zoom to start and end marker.lua": {
-    "latest": [
-      {
-        "path": "Scripts/Stevie Scripts/Various/sr_Zoom to start and end marker.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/4c36f0db5d006af9cee21e7643e45ad1fd4623ad/Various/sr_Zoom%20to%20start%20and%20end%20marker.lua",
-        "sha256": "08114wkqiw4iqphh6ymx97zayipbjpk864xachimdbb05a869hrm"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/Stevie Scripts/Various/sr_Zoom to start and end marker.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/4c36f0db5d006af9cee21e7643e45ad1fd4623ad/Various/sr_Zoom%20to%20start%20and%20end%20marker.lua",
-        "sha256": "08114wkqiw4iqphh6ymx97zayipbjpk864xachimdbb05a869hrm"
-      }
-    ]
-  },
-  "sr_Toggle resources window and focus search box.lua": {
-    "latest": [
-      {
-        "path": "Scripts/Stevie Scripts/Various/sr_Toggle resources window and focus search box.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/be0504a335f245e8b2553233435be7f305a96b3a/Various/sr_Toggle%20resources%20window%20and%20focus%20search%20box.lua",
-        "sha256": "0am0dnpy90lls23qklay08kldwwrk2yfg2swczqlk52jj5pxsbp1"
-      }
-    ],
-    "1.1": [
-      {
-        "path": "Scripts/Stevie Scripts/Various/sr_Toggle resources window and focus search box.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/be0504a335f245e8b2553233435be7f305a96b3a/Various/sr_Toggle%20resources%20window%20and%20focus%20search%20box.lua",
-        "sha256": "0am0dnpy90lls23qklay08kldwwrk2yfg2swczqlk52jj5pxsbp1"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/Stevie Scripts/Various/sr_Toggle resources window and focus search box.lua",
-        "url": "https://github.com/StephanRoemer/ReaScripts/raw/69819ddd38dfc146ec38be8d51ea66ebe2767f70/Various/sr_Toggle%20resources%20window%20and%20focus%20search%20box.lua",
-        "sha256": "1ckgimrgyav0gjvakpw3lp654vqfk8blck36k6yz0hgliifw48pb"
       }
     ]
   }

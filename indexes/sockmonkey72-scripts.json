@@ -2137,22 +2137,6 @@
       }
     ]
   },
-  "sockmonkey72_Paste at play position.lua": {
-    "latest": [
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_Paste at play position.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/1f72e864647c4de01da51c368807c6e44c0cb825/Items%20Editing/sockmonkey72_Paste%20at%20play%20position.lua",
-        "sha256": "1aw3l4vmfvqfspvxm42l285gbz8xhph7fglf0cazj4z1dansm17d"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_Paste at play position.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/1f72e864647c4de01da51c368807c6e44c0cb825/Items%20Editing/sockmonkey72_Paste%20at%20play%20position.lua",
-        "sha256": "1aw3l4vmfvqfspvxm42l285gbz8xhph7fglf0cazj4z1dansm17d"
-      }
-    ]
-  },
   "sockmonkey72_SelectAllBeforeEditCursor.lua": {
     "latest": [
       {
@@ -2218,6 +2202,22 @@
         "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_SelectAllBeforeEditCursor.lua",
         "url": "https://github.com/jeremybernstein/ReaScripts/raw/356525e6ddbb57e1a8839ca6a545577640d308e1/Items%20Editing/sockmonkey72_SelectAllBeforeEditCursor.lua",
         "sha256": "0qv92yaws0b8sviqcvnj8ml7lzwp7g9dq4s7cx5hnrqzfcw27w4d"
+      }
+    ]
+  },
+  "sockmonkey72_Paste at play position.lua": {
+    "latest": [
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_Paste at play position.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/1f72e864647c4de01da51c368807c6e44c0cb825/Items%20Editing/sockmonkey72_Paste%20at%20play%20position.lua",
+        "sha256": "1aw3l4vmfvqfspvxm42l285gbz8xhph7fglf0cazj4z1dansm17d"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/sockmonkey72 Scripts/Items Editing/sockmonkey72_Paste at play position.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/1f72e864647c4de01da51c368807c6e44c0cb825/Items%20Editing/sockmonkey72_Paste%20at%20play%20position.lua",
+        "sha256": "1aw3l4vmfvqfspvxm42l285gbz8xhph7fglf0cazj4z1dansm17d"
       }
     ]
   },
@@ -2769,6 +2769,42 @@
         "path": "Scripts/sockmonkey72 Scripts/MIDI Editor/sockmonkey72_ExtendMIDIItemToNearestBars.lua",
         "url": "https://github.com/jeremybernstein/ReaScripts/raw/ef19320d9c4e5e681294c46fcb5119bae930f738/MIDI%20Editor/sockmonkey72_ExtendMIDIItemToNearestBars.lua",
         "sha256": "0qmg75f1nr10cr4d9spl6bxp2xsvz3mmgjdl6jlr254v6g9p9ma5"
+      }
+    ]
+  },
+  "sockmonkey72_HarmonizeMIDI.lua": {
+    "latest": [
+      {
+        "path": "Scripts/sockmonkey72 Scripts/MIDI Editor/HarmonizeMIDI/HarmonizeMIDIUtils.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/ef19320d9c4e5e681294c46fcb5119bae930f738/MIDI%20Editor/HarmonizeMIDI/HarmonizeMIDIUtils.lua",
+        "sha256": "01wrr4h6yjd1xxs8fwfbhjhjc5q165if7lbia30ywxg7xhiq0rk5"
+      },
+      {
+        "path": "Scripts/sockmonkey72 Scripts/MIDI Editor/sockmonkey72_HarmonizeMIDI.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/ef19320d9c4e5e681294c46fcb5119bae930f738/MIDI%20Editor/sockmonkey72_HarmonizeMIDI.lua",
+        "sha256": "1jwxj710ab8p31j9hia6qm6fabcmybblb6cjsvdk8q592yyn04v2"
+      },
+      {
+        "path": "Scripts/sockmonkey72 Scripts/MIDI Editor/sockmonkey72_HarmonizeMIDIUsingLastSetting.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/ef19320d9c4e5e681294c46fcb5119bae930f738/MIDI%20Editor/sockmonkey72_HarmonizeMIDIUsingLastSetting.lua",
+        "sha256": "1q5by37hndl74n2csbjwb80dvvryqd4g74q5l3iya5a19y9vz9cv"
+      }
+    ],
+    "1.4.1": [
+      {
+        "path": "Scripts/sockmonkey72 Scripts/MIDI Editor/HarmonizeMIDI/HarmonizeMIDIUtils.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/ef19320d9c4e5e681294c46fcb5119bae930f738/MIDI%20Editor/HarmonizeMIDI/HarmonizeMIDIUtils.lua",
+        "sha256": "01wrr4h6yjd1xxs8fwfbhjhjc5q165if7lbia30ywxg7xhiq0rk5"
+      },
+      {
+        "path": "Scripts/sockmonkey72 Scripts/MIDI Editor/sockmonkey72_HarmonizeMIDI.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/ef19320d9c4e5e681294c46fcb5119bae930f738/MIDI%20Editor/sockmonkey72_HarmonizeMIDI.lua",
+        "sha256": "1jwxj710ab8p31j9hia6qm6fabcmybblb6cjsvdk8q592yyn04v2"
+      },
+      {
+        "path": "Scripts/sockmonkey72 Scripts/MIDI Editor/sockmonkey72_HarmonizeMIDIUsingLastSetting.lua",
+        "url": "https://github.com/jeremybernstein/ReaScripts/raw/ef19320d9c4e5e681294c46fcb5119bae930f738/MIDI%20Editor/sockmonkey72_HarmonizeMIDIUsingLastSetting.lua",
+        "sha256": "1q5by37hndl74n2csbjwb80dvvryqd4g74q5l3iya5a19y9vz9cv"
       }
     ]
   },
@@ -9820,42 +9856,6 @@
         "path": "Scripts/sockmonkey72 Scripts/MIDI Editor/sockmonkey72_MIDIRazorEdits.lua",
         "url": "https://github.com/jeremybernstein/ReaScripts/raw/53a89469c4242582bdfe00f2b5008a4bdab4adff/MIDI%20Editor/sockmonkey72_MIDIRazorEdits.lua",
         "sha256": "1dg5dsdbxxcrvalzphy6dbklg69al187zh7sx4brfiqvm71sb72b"
-      }
-    ]
-  },
-  "sockmonkey72_HarmonizeMIDI.lua": {
-    "latest": [
-      {
-        "path": "Scripts/sockmonkey72 Scripts/MIDI Editor/HarmonizeMIDI/HarmonizeMIDIUtils.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/ef19320d9c4e5e681294c46fcb5119bae930f738/MIDI%20Editor/HarmonizeMIDI/HarmonizeMIDIUtils.lua",
-        "sha256": "01wrr4h6yjd1xxs8fwfbhjhjc5q165if7lbia30ywxg7xhiq0rk5"
-      },
-      {
-        "path": "Scripts/sockmonkey72 Scripts/MIDI Editor/sockmonkey72_HarmonizeMIDI.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/ef19320d9c4e5e681294c46fcb5119bae930f738/MIDI%20Editor/sockmonkey72_HarmonizeMIDI.lua",
-        "sha256": "1jwxj710ab8p31j9hia6qm6fabcmybblb6cjsvdk8q592yyn04v2"
-      },
-      {
-        "path": "Scripts/sockmonkey72 Scripts/MIDI Editor/sockmonkey72_HarmonizeMIDIUsingLastSetting.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/ef19320d9c4e5e681294c46fcb5119bae930f738/MIDI%20Editor/sockmonkey72_HarmonizeMIDIUsingLastSetting.lua",
-        "sha256": "1q5by37hndl74n2csbjwb80dvvryqd4g74q5l3iya5a19y9vz9cv"
-      }
-    ],
-    "1.4.1": [
-      {
-        "path": "Scripts/sockmonkey72 Scripts/MIDI Editor/HarmonizeMIDI/HarmonizeMIDIUtils.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/ef19320d9c4e5e681294c46fcb5119bae930f738/MIDI%20Editor/HarmonizeMIDI/HarmonizeMIDIUtils.lua",
-        "sha256": "01wrr4h6yjd1xxs8fwfbhjhjc5q165if7lbia30ywxg7xhiq0rk5"
-      },
-      {
-        "path": "Scripts/sockmonkey72 Scripts/MIDI Editor/sockmonkey72_HarmonizeMIDI.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/ef19320d9c4e5e681294c46fcb5119bae930f738/MIDI%20Editor/sockmonkey72_HarmonizeMIDI.lua",
-        "sha256": "1jwxj710ab8p31j9hia6qm6fabcmybblb6cjsvdk8q592yyn04v2"
-      },
-      {
-        "path": "Scripts/sockmonkey72 Scripts/MIDI Editor/sockmonkey72_HarmonizeMIDIUsingLastSetting.lua",
-        "url": "https://github.com/jeremybernstein/ReaScripts/raw/ef19320d9c4e5e681294c46fcb5119bae930f738/MIDI%20Editor/sockmonkey72_HarmonizeMIDIUsingLastSetting.lua",
-        "sha256": "1q5by37hndl74n2csbjwb80dvvryqd4g74q5l3iya5a19y9vz9cv"
       }
     ]
   },
@@ -139922,28 +139922,28 @@
       {
         "path": "ColorThemes/Peace_MOD.ReaperThemeZip",
         "url": "https://github.com/jeremybernstein/REAPER_Peace/releases/tag/v1.7.0-beta.4",
-        "sha256": "0f6rxpsspzcj4q420wsp0an8n16kdpdnh3ab7f2rwr1hd9vdvkig"
+        "sha256": "0z4z1p4m703f665g7jlx9wk5dhbgpxvzgzbyip13088297kv2h23"
       }
     ],
     "1.7.0-beta.3": [
       {
         "path": "ColorThemes/Peace_MOD.ReaperThemeZip",
         "url": "https://github.com/jeremybernstein/REAPER_Peace/releases/tag/v1.7.0-beta.3",
-        "sha256": "15akr8kdlyyp05d1vygnq695a5n72g00l7i5nsx269521ivvghp0"
+        "sha256": "11vca3ivydvzkzvcd8mvpcwhknkahdal0zwnmhpqvib9znl1hidy"
       }
     ],
     "1.7.0-beta.2": [
       {
         "path": "ColorThemes/Peace_MOD.ReaperThemeZip",
         "url": "https://github.com/jeremybernstein/REAPER_Peace/releases/tag/v1.7.0-beta.2",
-        "sha256": "1j725mzzydlgp1mjaggzp79jkllkh6mib20qmw76bkvawjqm7z8x"
+        "sha256": "0lg8kzwr4md68h9266i9ikz1da4cvjf11ybj7c6g3laya8x3zny2"
       }
     ],
     "1.7.0-beta.1": [
       {
         "path": "ColorThemes/Peace_MOD.ReaperThemeZip",
         "url": "https://github.com/jeremybernstein/REAPER_Peace/releases/tag/v1.7.0-beta.1",
-        "sha256": "0nzsam3nbwng9h6rawljf3i77lzz1k54cmjb7ras474qd58652my"
+        "sha256": "1lamdz61m940kf24br9qybq88n95y3yn2pw7xchjhmyz4i1k3b19"
       }
     ],
     "1.6.0": [

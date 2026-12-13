@@ -8705,6 +8705,38 @@
       }
     ]
   },
+  "Randomize Takes.lua": {
+    "latest": [
+      {
+        "path": "Scripts/Daniel Lumertz Scripts/Takes/Misc/Randomize Takes.lua",
+        "url": "https://github.com/daniellumertz/DanielLumertz-Scripts/raw/f5051eb942e9a6934aa023c9db07a282479d7b30/Takes/Misc/Randomize%20Takes.lua",
+        "sha256": "0qjrmpriv0np7059wi8c87bh8wrd6xy1nkmjx48aq03vpg4clsa2"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/Daniel Lumertz Scripts/Takes/Misc/Randomize Takes.lua",
+        "url": "https://github.com/daniellumertz/DanielLumertz-Scripts/raw/f5051eb942e9a6934aa023c9db07a282479d7b30/Takes/Misc/Randomize%20Takes.lua",
+        "sha256": "0qjrmpriv0np7059wi8c87bh8wrd6xy1nkmjx48aq03vpg4clsa2"
+      }
+    ]
+  },
+  "Remove All Takes Except Active.lua": {
+    "latest": [
+      {
+        "path": "Scripts/Daniel Lumertz Scripts/Takes/Misc/Remove All Takes Except Active.lua",
+        "url": "https://github.com/daniellumertz/DanielLumertz-Scripts/raw/a9d39e1018f56232b33de4c10a7328cc433f763a/Takes/Misc/Remove%20All%20Takes%20Except%20Active.lua",
+        "sha256": "0724i4808hhj2fkn9r77jv3476shh56ripn5wls3z9i8ri4imfw7"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/Daniel Lumertz Scripts/Takes/Misc/Remove All Takes Except Active.lua",
+        "url": "https://github.com/daniellumertz/DanielLumertz-Scripts/raw/a9d39e1018f56232b33de4c10a7328cc433f763a/Takes/Misc/Remove%20All%20Takes%20Except%20Active.lua",
+        "sha256": "0724i4808hhj2fkn9r77jv3476shh56ripn5wls3z9i8ri4imfw7"
+      }
+    ]
+  },
   "ReaShare.lua": {
     "latest": [
       {
@@ -9376,38 +9408,6 @@
         "path": "Scripts/Daniel Lumertz Scripts/ReaShare/utils/json.lua",
         "url": "https://github.com/daniellumertz/DanielLumertz-Scripts/raw/be94bacc2353fa10c6bfa08962688b5a9f7cadb4/ReaShare/utils/json.lua",
         "sha256": "02nbkj7n90frfd4p0145l4c5fz8dj8b9fqxfkkvviwcimg9y4lcv"
-      }
-    ]
-  },
-  "Remove All Takes Except Active.lua": {
-    "latest": [
-      {
-        "path": "Scripts/Daniel Lumertz Scripts/Takes/Misc/Remove All Takes Except Active.lua",
-        "url": "https://github.com/daniellumertz/DanielLumertz-Scripts/raw/a9d39e1018f56232b33de4c10a7328cc433f763a/Takes/Misc/Remove%20All%20Takes%20Except%20Active.lua",
-        "sha256": "0724i4808hhj2fkn9r77jv3476shh56ripn5wls3z9i8ri4imfw7"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/Daniel Lumertz Scripts/Takes/Misc/Remove All Takes Except Active.lua",
-        "url": "https://github.com/daniellumertz/DanielLumertz-Scripts/raw/a9d39e1018f56232b33de4c10a7328cc433f763a/Takes/Misc/Remove%20All%20Takes%20Except%20Active.lua",
-        "sha256": "0724i4808hhj2fkn9r77jv3476shh56ripn5wls3z9i8ri4imfw7"
-      }
-    ]
-  },
-  "Randomize Takes.lua": {
-    "latest": [
-      {
-        "path": "Scripts/Daniel Lumertz Scripts/Takes/Misc/Randomize Takes.lua",
-        "url": "https://github.com/daniellumertz/DanielLumertz-Scripts/raw/f5051eb942e9a6934aa023c9db07a282479d7b30/Takes/Misc/Randomize%20Takes.lua",
-        "sha256": "0qjrmpriv0np7059wi8c87bh8wrd6xy1nkmjx48aq03vpg4clsa2"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/Daniel Lumertz Scripts/Takes/Misc/Randomize Takes.lua",
-        "url": "https://github.com/daniellumertz/DanielLumertz-Scripts/raw/f5051eb942e9a6934aa023c9db07a282479d7b30/Takes/Misc/Randomize%20Takes.lua",
-        "sha256": "0qjrmpriv0np7059wi8c87bh8wrd6xy1nkmjx48aq03vpg4clsa2"
       }
     ]
   },
