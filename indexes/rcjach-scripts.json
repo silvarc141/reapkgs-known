@@ -1,20 +1,4 @@
 {
-  "AB Comparison - 1INnOUT Stereo.jsfx": {
-    "latest": [
-      {
-        "path": "Effects/RCJacH Scripts/JSFX/Audio/AB Comparison - 1INnOUT Stereo.jsfx",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/dceb56a072678f61ae6a4b6f869c9e57de8d5563/JSFX/Audio/AB%20Comparison%20-%201INnOUT%20Stereo.jsfx",
-        "sha256": "028wsp1gx29vk8b088c9p3m2v19k8hympjw359hj0mrlac80h0az"
-      }
-    ],
-    "1.2": [
-      {
-        "path": "Effects/RCJacH Scripts/JSFX/Audio/AB Comparison - 1INnOUT Stereo.jsfx",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/dceb56a072678f61ae6a4b6f869c9e57de8d5563/JSFX/Audio/AB%20Comparison%20-%201INnOUT%20Stereo.jsfx",
-        "sha256": "028wsp1gx29vk8b088c9p3m2v19k8hympjw359hj0mrlac80h0az"
-      }
-    ]
-  },
   "AB Comparison.jsfx": {
     "latest": [
       {
@@ -35,6 +19,22 @@
         "path": "Effects/RCJacH Scripts/JSFX/Audio/AB Comparison.jsfx",
         "url": "https://github.com/RCJacH/ReaScripts/raw/6c435acc784b9ed67a126ba2701493b11679a95c/JSFX/Audio/AB%20Comparison.jsfx",
         "sha256": "14y3cg6355cw31kkqw9j16426lvwy91p5ranv6r2lnwxqan3mf6v"
+      }
+    ]
+  },
+  "AB Comparison - 1INnOUT Stereo.jsfx": {
+    "latest": [
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/AB Comparison - 1INnOUT Stereo.jsfx",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/dceb56a072678f61ae6a4b6f869c9e57de8d5563/JSFX/Audio/AB%20Comparison%20-%201INnOUT%20Stereo.jsfx",
+        "sha256": "028wsp1gx29vk8b088c9p3m2v19k8hympjw359hj0mrlac80h0az"
+      }
+    ],
+    "1.2": [
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/AB Comparison - 1INnOUT Stereo.jsfx",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/dceb56a072678f61ae6a4b6f869c9e57de8d5563/JSFX/Audio/AB%20Comparison%20-%201INnOUT%20Stereo.jsfx",
+        "sha256": "028wsp1gx29vk8b088c9p3m2v19k8hympjw359hj0mrlac80h0az"
       }
     ]
   },
@@ -74,22 +74,6 @@
         "path": "Effects/RCJacH Scripts/JSFX/Audio/NoiseBuzz.jsfx",
         "url": "https://github.com/RCJacH/ReaScripts/raw/6f8b317f9082e6e7313ad3f8c5050357279c6584/JSFX/Audio/NoiseBuzz.jsfx",
         "sha256": "19an4vhyz5s3xvhqi9jdrhnxpbkdmng5q3p89dgfl6y7h49qah3z"
-      }
-    ]
-  },
-  "RCEveryGain.jsfx": {
-    "latest": [
-      {
-        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCEveryGain.jsfx",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/dc233c3cf6fd00e5e492a848c637b095a8634d5d/JSFX/Audio/RCEveryGain.jsfx",
-        "sha256": "0dpz8384mn2a9rsgl8pl9bbhdpd7c5mqc17yjlh24fx32nd4a698"
-      }
-    ],
-    "1.5": [
-      {
-        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCEveryGain.jsfx",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/dc233c3cf6fd00e5e492a848c637b095a8634d5d/JSFX/Audio/RCEveryGain.jsfx",
-        "sha256": "0dpz8384mn2a9rsgl8pl9bbhdpd7c5mqc17yjlh24fx32nd4a698"
       }
     ]
   },
@@ -141,6 +125,22 @@
         "path": "Effects/RCJacH Scripts/JSFX/Audio/RCInflator.jsfx",
         "url": "https://github.com/RCJacH/ReaScripts/raw/d40d6a97a31250efee6b182e38ad1f74c80d3669/JSFX/Audio/RCInflator.jsfx",
         "sha256": "12yj4fwcb8084f9fw09rqqqp4da9s1h9488ics2hdc2z622ny56q"
+      }
+    ]
+  },
+  "RCEveryGain.jsfx": {
+    "latest": [
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCEveryGain.jsfx",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/dc233c3cf6fd00e5e492a848c637b095a8634d5d/JSFX/Audio/RCEveryGain.jsfx",
+        "sha256": "0dpz8384mn2a9rsgl8pl9bbhdpd7c5mqc17yjlh24fx32nd4a698"
+      }
+    ],
+    "1.5": [
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/Audio/RCEveryGain.jsfx",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/dc233c3cf6fd00e5e492a848c637b095a8634d5d/JSFX/Audio/RCEveryGain.jsfx",
+        "sha256": "0dpz8384mn2a9rsgl8pl9bbhdpd7c5mqc17yjlh24fx32nd4a698"
       }
     ]
   },
@@ -436,6 +436,22 @@
       }
     ]
   },
+  "RC MIDI Harmonizer.jsfx": {
+    "latest": [
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/MIDI/RC MIDI Harmonizer.jsfx",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/214eb381d3806c7c0e1388ac0e9382c29293d478/JSFX/MIDI/RC%20MIDI%20Harmonizer.jsfx",
+        "sha256": "057h6gw6qc03zfzh64cm6wgbxndljnfxk1460qaq2xh2q9q1v452"
+      }
+    ],
+    "1.0.0": [
+      {
+        "path": "Effects/RCJacH Scripts/JSFX/MIDI/RC MIDI Harmonizer.jsfx",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/214eb381d3806c7c0e1388ac0e9382c29293d478/JSFX/MIDI/RC%20MIDI%20Harmonizer.jsfx",
+        "sha256": "057h6gw6qc03zfzh64cm6wgbxndljnfxk1460qaq2xh2q9q1v452"
+      }
+    ]
+  },
   "RC MIDI Circular Note Generator.jsfx": {
     "latest": [
       {
@@ -498,22 +514,6 @@
         "path": "Effects/RCJacH Scripts/JSFX/MIDI/RC MIDI Circular Note Generator.jsfx",
         "url": "https://github.com/RCJacH/ReaScripts/raw/f0dbabf770299e60ff272531cfbc25127a0d58b2/JSFX/MIDI/RC%20MIDI%20Circular%20Note%20Generator.jsfx",
         "sha256": "0p6c36day7g1ipjzmmf9w2jrnprs48c42bng196vnfx0p9vs0yn0"
-      }
-    ]
-  },
-  "RC MIDI Harmonizer.jsfx": {
-    "latest": [
-      {
-        "path": "Effects/RCJacH Scripts/JSFX/MIDI/RC MIDI Harmonizer.jsfx",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/214eb381d3806c7c0e1388ac0e9382c29293d478/JSFX/MIDI/RC%20MIDI%20Harmonizer.jsfx",
-        "sha256": "057h6gw6qc03zfzh64cm6wgbxndljnfxk1460qaq2xh2q9q1v452"
-      }
-    ],
-    "1.0.0": [
-      {
-        "path": "Effects/RCJacH Scripts/JSFX/MIDI/RC MIDI Harmonizer.jsfx",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/214eb381d3806c7c0e1388ac0e9382c29293d478/JSFX/MIDI/RC%20MIDI%20Harmonizer.jsfx",
-        "sha256": "057h6gw6qc03zfzh64cm6wgbxndljnfxk1460qaq2xh2q9q1v452"
       }
     ]
   },
@@ -1161,35 +1161,19 @@
       }
     ]
   },
-  "RCJacH_Quick add or edit take marker under mouse cursor.lua": {
+  "RCJacH_Select Tracks with Regex.lua": {
     "latest": [
       {
-        "path": "Scripts/RCJacH Scripts/Item Editing/RCJacH_Quick add or edit take marker under mouse cursor.lua",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/3ce64f2d072f75d0ab9a3681c71fff9f46dc2966/Item%20Editing/RCJacH_Quick%20add%20or%20edit%20take%20marker%20under%20mouse%20cursor.lua",
-        "sha256": "0n2n53snzwfm2x1ncpl83cwxbihphvkk6s4lv46jqyfz47y8gzlf"
+        "path": "Scripts/RCJacH Scripts/Item Editing/RCJacH_Select Tracks with Regex.lua",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/3ce64f2d072f75d0ab9a3681c71fff9f46dc2966/Item%20Editing/RCJacH_Select%20Tracks%20with%20Regex.lua",
+        "sha256": "1imxdrwv8xwyzng3pw5jq8r3l9fypqsy2g3cxdn7ifh48rxxi255"
       }
     ],
-    "1.0": [
+    "1.0a": [
       {
-        "path": "Scripts/RCJacH Scripts/Item Editing/RCJacH_Quick add or edit take marker under mouse cursor.lua",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/3ce64f2d072f75d0ab9a3681c71fff9f46dc2966/Item%20Editing/RCJacH_Quick%20add%20or%20edit%20take%20marker%20under%20mouse%20cursor.lua",
-        "sha256": "0n2n53snzwfm2x1ncpl83cwxbihphvkk6s4lv46jqyfz47y8gzlf"
-      }
-    ]
-  },
-  "RCJacH_Delete content under mouse (contextual).lua": {
-    "latest": [
-      {
-        "path": "Scripts/RCJacH Scripts/Item Editing/RCJacH_Delete content under mouse (contextual).lua",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/3ce64f2d072f75d0ab9a3681c71fff9f46dc2966/Item%20Editing/RCJacH_Delete%20content%20under%20mouse%20(contextual).lua",
-        "sha256": "035ymva7qpahfsvx8kgilnrgyandr61kl42gfrqgd5f9nvsa0ax5"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/RCJacH Scripts/Item Editing/RCJacH_Delete content under mouse (contextual).lua",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/3ce64f2d072f75d0ab9a3681c71fff9f46dc2966/Item%20Editing/RCJacH_Delete%20content%20under%20mouse%20(contextual).lua",
-        "sha256": "035ymva7qpahfsvx8kgilnrgyandr61kl42gfrqgd5f9nvsa0ax5"
+        "path": "Scripts/RCJacH Scripts/Item Editing/RCJacH_Select Tracks with Regex.lua",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/3ce64f2d072f75d0ab9a3681c71fff9f46dc2966/Item%20Editing/RCJacH_Select%20Tracks%20with%20Regex.lua",
+        "sha256": "1imxdrwv8xwyzng3pw5jq8r3l9fypqsy2g3cxdn7ifh48rxxi255"
       }
     ]
   },
@@ -1225,6 +1209,22 @@
       }
     ]
   },
+  "RCJacH_Quick add or edit take marker under mouse cursor.lua": {
+    "latest": [
+      {
+        "path": "Scripts/RCJacH Scripts/Item Editing/RCJacH_Quick add or edit take marker under mouse cursor.lua",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/3ce64f2d072f75d0ab9a3681c71fff9f46dc2966/Item%20Editing/RCJacH_Quick%20add%20or%20edit%20take%20marker%20under%20mouse%20cursor.lua",
+        "sha256": "0n2n53snzwfm2x1ncpl83cwxbihphvkk6s4lv46jqyfz47y8gzlf"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/RCJacH Scripts/Item Editing/RCJacH_Quick add or edit take marker under mouse cursor.lua",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/3ce64f2d072f75d0ab9a3681c71fff9f46dc2966/Item%20Editing/RCJacH_Quick%20add%20or%20edit%20take%20marker%20under%20mouse%20cursor.lua",
+        "sha256": "0n2n53snzwfm2x1ncpl83cwxbihphvkk6s4lv46jqyfz47y8gzlf"
+      }
+    ]
+  },
   "RCJacH_Spread Items Horizontally.lua": {
     "latest": [
       {
@@ -1241,19 +1241,19 @@
       }
     ]
   },
-  "RCJacH_Select Tracks with Regex.lua": {
+  "RCJacH_Delete content under mouse (contextual).lua": {
     "latest": [
       {
-        "path": "Scripts/RCJacH Scripts/Item Editing/RCJacH_Select Tracks with Regex.lua",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/3ce64f2d072f75d0ab9a3681c71fff9f46dc2966/Item%20Editing/RCJacH_Select%20Tracks%20with%20Regex.lua",
-        "sha256": "1imxdrwv8xwyzng3pw5jq8r3l9fypqsy2g3cxdn7ifh48rxxi255"
+        "path": "Scripts/RCJacH Scripts/Item Editing/RCJacH_Delete content under mouse (contextual).lua",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/3ce64f2d072f75d0ab9a3681c71fff9f46dc2966/Item%20Editing/RCJacH_Delete%20content%20under%20mouse%20(contextual).lua",
+        "sha256": "035ymva7qpahfsvx8kgilnrgyandr61kl42gfrqgd5f9nvsa0ax5"
       }
     ],
-    "1.0a": [
+    "1.0": [
       {
-        "path": "Scripts/RCJacH Scripts/Item Editing/RCJacH_Select Tracks with Regex.lua",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/3ce64f2d072f75d0ab9a3681c71fff9f46dc2966/Item%20Editing/RCJacH_Select%20Tracks%20with%20Regex.lua",
-        "sha256": "1imxdrwv8xwyzng3pw5jq8r3l9fypqsy2g3cxdn7ifh48rxxi255"
+        "path": "Scripts/RCJacH Scripts/Item Editing/RCJacH_Delete content under mouse (contextual).lua",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/3ce64f2d072f75d0ab9a3681c71fff9f46dc2966/Item%20Editing/RCJacH_Delete%20content%20under%20mouse%20(contextual).lua",
+        "sha256": "035ymva7qpahfsvx8kgilnrgyandr61kl42gfrqgd5f9nvsa0ax5"
       }
     ]
   },
@@ -1273,22 +1273,6 @@
       }
     ]
   },
-  "RCJacH_Set Parent Send Channel Offset to Sequentially Stereos for Selected Tracks.lua": {
-    "latest": [
-      {
-        "path": "Scripts/RCJacH Scripts/Track Properties/RCJacH_Set Parent Send Channel Offset to Sequentially Stereos for Selected Tracks.lua",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/3ce64f2d072f75d0ab9a3681c71fff9f46dc2966/Track%20Properties/RCJacH_Set%20Parent%20Send%20Channel%20Offset%20to%20Sequentially%20Stereos%20for%20Selected%20Tracks.lua",
-        "sha256": "166cpp5bimkqw05wpif1x5wf0bnmc3wxd507ahjmxqmkm05asb1f"
-      }
-    ],
-    "1.0a": [
-      {
-        "path": "Scripts/RCJacH Scripts/Track Properties/RCJacH_Set Parent Send Channel Offset to Sequentially Stereos for Selected Tracks.lua",
-        "url": "https://github.com/RCJacH/ReaScripts/raw/3ce64f2d072f75d0ab9a3681c71fff9f46dc2966/Track%20Properties/RCJacH_Set%20Parent%20Send%20Channel%20Offset%20to%20Sequentially%20Stereos%20for%20Selected%20Tracks.lua",
-        "sha256": "166cpp5bimkqw05wpif1x5wf0bnmc3wxd507ahjmxqmkm05asb1f"
-      }
-    ]
-  },
   "RCJacH_Set Parent Send Channel Offset of Selected Tracks.lua": {
     "latest": [
       {
@@ -1302,6 +1286,22 @@
         "path": "Scripts/RCJacH Scripts/Track Properties/RCJacH_Set Parent Send Channel Offset of Selected Tracks.lua",
         "url": "https://github.com/RCJacH/ReaScripts/raw/3ce64f2d072f75d0ab9a3681c71fff9f46dc2966/Track%20Properties/RCJacH_Set%20Parent%20Send%20Channel%20Offset%20of%20Selected%20Tracks.lua",
         "sha256": "1vxryk7c335gvp32aq641x12zpbjnpx9ly3yahnizpxwf87863q3"
+      }
+    ]
+  },
+  "RCJacH_Set Parent Send Channel Offset to Sequentially Stereos for Selected Tracks.lua": {
+    "latest": [
+      {
+        "path": "Scripts/RCJacH Scripts/Track Properties/RCJacH_Set Parent Send Channel Offset to Sequentially Stereos for Selected Tracks.lua",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/3ce64f2d072f75d0ab9a3681c71fff9f46dc2966/Track%20Properties/RCJacH_Set%20Parent%20Send%20Channel%20Offset%20to%20Sequentially%20Stereos%20for%20Selected%20Tracks.lua",
+        "sha256": "166cpp5bimkqw05wpif1x5wf0bnmc3wxd507ahjmxqmkm05asb1f"
+      }
+    ],
+    "1.0a": [
+      {
+        "path": "Scripts/RCJacH Scripts/Track Properties/RCJacH_Set Parent Send Channel Offset to Sequentially Stereos for Selected Tracks.lua",
+        "url": "https://github.com/RCJacH/ReaScripts/raw/3ce64f2d072f75d0ab9a3681c71fff9f46dc2966/Track%20Properties/RCJacH_Set%20Parent%20Send%20Channel%20Offset%20to%20Sequentially%20Stereos%20for%20Selected%20Tracks.lua",
+        "sha256": "166cpp5bimkqw05wpif1x5wf0bnmc3wxd507ahjmxqmkm05asb1f"
       }
     ]
   },

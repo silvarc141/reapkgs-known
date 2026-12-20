@@ -6345,48 +6345,95 @@
     "latest": [
       {
         "path": "UserPlugins/reaper_reallm-aarch64.so",
-        "url": "https://github.com/ak5k/reallm/releases/download/v0.8.0/reaper_reallm-aarch64.so",
-        "sha256": "0j8f89v61dn98iqicrv1la9n4rkzqzrmrxlcc2p53lqv32mhhpas"
+        "url": "https://github.com/ak5k/reallm/releases/download/v0.9.0/reaper_reallm-aarch64.so",
+        "sha256": "172d6awkwkax2wgkxg9nrhgy8jysq70a1xj3yvmjgw1a575lzasr"
       },
       {
         "path": "UserPlugins/reaper_reallm-arm64.dylib",
-        "url": "https://github.com/ak5k/reallm/releases/download/v0.8.0/reaper_reallm-arm64.dylib",
-        "sha256": "1njqqsgylhkqwvjziv4dynqm4kig97swlyzwa8bw3ncajdsv91cd"
+        "url": "https://github.com/ak5k/reallm/releases/download/v0.9.0/reaper_reallm-arm64.dylib",
+        "sha256": "0d3769s8387s8sargvcjhvsk9wdlli1wvlmq8pm4683yc03xfyii"
       },
       {
         "path": "UserPlugins/reaper_reallm-arm64ec.dll",
-        "url": "https://github.com/ak5k/reallm/releases/download/v0.8.0/reaper_reallm-arm64ec.dll",
-        "sha256": "04ld828dmxqcw2vn8r0bs79cba28bya9wfl9bss60y94cg10k0h7"
+        "url": "https://github.com/ak5k/reallm/releases/download/v0.9.0/reaper_reallm-arm64ec.dll",
+        "sha256": "113wzhdkggy321nghlp939bvdlh54z1sqxvc9nfiz02vqnvqqxdy"
       },
       {
         "path": "UserPlugins/reaper_reallm-armv7l.so",
-        "url": "https://github.com/ak5k/reallm/releases/download/v0.8.0/reaper_reallm-armv7l.so",
-        "sha256": "0rhm7nk7jwx860z9wkjfa4r0lxc5i3bh7vmv9c2gr8sfvkaqmy68"
+        "url": "https://github.com/ak5k/reallm/releases/download/v0.9.0/reaper_reallm-armv7l.so",
+        "sha256": "0y1w1n2klfqya6j6jjbw1cqn93fkipplqzplbxd4i2nsra2wdf1k"
       },
       {
         "path": "UserPlugins/reaper_reallm-i686.so",
-        "url": "https://github.com/ak5k/reallm/releases/download/v0.8.0/reaper_reallm-i686.so",
-        "sha256": "01snl325c0md717vxz8nia8d5y4mfjigqx97h9l31d3yv3dqrvhh"
+        "url": "https://github.com/ak5k/reallm/releases/download/v0.9.0/reaper_reallm-i686.so",
+        "sha256": "0hnyz2z34hczzbwn9wb0n29gfhbscjhphh799mzn2szf3yszbdg1"
       },
       {
         "path": "UserPlugins/reaper_reallm-x64.dll",
-        "url": "https://github.com/ak5k/reallm/releases/download/v0.8.0/reaper_reallm-x64.dll",
-        "sha256": "0spj7fn47axg0d9m9zc2j9n7g3bsxs79dx63aqxdmx93nf0kvlfb"
+        "url": "https://github.com/ak5k/reallm/releases/download/v0.9.0/reaper_reallm-x64.dll",
+        "sha256": "06bw61y9f8wxmm5870pbs4l4n7ql251qrrayjyv6zsnpq7d91lyq"
       },
       {
         "path": "UserPlugins/reaper_reallm-x86.dll",
-        "url": "https://github.com/ak5k/reallm/releases/download/v0.8.0/reaper_reallm-x86.dll",
-        "sha256": "1k56fq2c6ba9yg1y73v12bhkwp49awlwlf5gjhiq7yndal1q07bx"
+        "url": "https://github.com/ak5k/reallm/releases/download/v0.9.0/reaper_reallm-x86.dll",
+        "sha256": "17ymj7d2vq4c8c0gr964by29iniq1alw3fykz3nq0jcaca6srcwr"
       },
       {
         "path": "UserPlugins/reaper_reallm-x86_64.dylib",
-        "url": "https://github.com/ak5k/reallm/releases/download/v0.8.0/reaper_reallm-x86_64.dylib",
-        "sha256": "0f6hw4zvq7vpqr3xn09rgs3fx8g9rk8wz33gypggbc6b8d454mxw"
+        "url": "https://github.com/ak5k/reallm/releases/download/v0.9.0/reaper_reallm-x86_64.dylib",
+        "sha256": "0klw44q91cirkhc1dy2yrg0pxvrqvblha52z1n8larbl6dqv99zc"
       },
       {
         "path": "UserPlugins/reaper_reallm-x86_64.so",
-        "url": "https://github.com/ak5k/reallm/releases/download/v0.8.0/reaper_reallm-x86_64.so",
-        "sha256": "0pyjb7n7qm26ll1is1yr7yi5mjslkkm7z91hvmrf3fzw4ddi332c"
+        "url": "https://github.com/ak5k/reallm/releases/download/v0.9.0/reaper_reallm-x86_64.so",
+        "sha256": "1r0s5cz7ai79vf9cxrfdspg5a8wvwhd2pp53lf5h09drvscrbwcs"
+      }
+    ],
+    "0.9.0": [
+      {
+        "path": "UserPlugins/reaper_reallm-aarch64.so",
+        "url": "https://github.com/ak5k/reallm/releases/download/v0.9.0/reaper_reallm-aarch64.so",
+        "sha256": "172d6awkwkax2wgkxg9nrhgy8jysq70a1xj3yvmjgw1a575lzasr"
+      },
+      {
+        "path": "UserPlugins/reaper_reallm-arm64.dylib",
+        "url": "https://github.com/ak5k/reallm/releases/download/v0.9.0/reaper_reallm-arm64.dylib",
+        "sha256": "0d3769s8387s8sargvcjhvsk9wdlli1wvlmq8pm4683yc03xfyii"
+      },
+      {
+        "path": "UserPlugins/reaper_reallm-arm64ec.dll",
+        "url": "https://github.com/ak5k/reallm/releases/download/v0.9.0/reaper_reallm-arm64ec.dll",
+        "sha256": "113wzhdkggy321nghlp939bvdlh54z1sqxvc9nfiz02vqnvqqxdy"
+      },
+      {
+        "path": "UserPlugins/reaper_reallm-armv7l.so",
+        "url": "https://github.com/ak5k/reallm/releases/download/v0.9.0/reaper_reallm-armv7l.so",
+        "sha256": "0y1w1n2klfqya6j6jjbw1cqn93fkipplqzplbxd4i2nsra2wdf1k"
+      },
+      {
+        "path": "UserPlugins/reaper_reallm-i686.so",
+        "url": "https://github.com/ak5k/reallm/releases/download/v0.9.0/reaper_reallm-i686.so",
+        "sha256": "0hnyz2z34hczzbwn9wb0n29gfhbscjhphh799mzn2szf3yszbdg1"
+      },
+      {
+        "path": "UserPlugins/reaper_reallm-x64.dll",
+        "url": "https://github.com/ak5k/reallm/releases/download/v0.9.0/reaper_reallm-x64.dll",
+        "sha256": "06bw61y9f8wxmm5870pbs4l4n7ql251qrrayjyv6zsnpq7d91lyq"
+      },
+      {
+        "path": "UserPlugins/reaper_reallm-x86.dll",
+        "url": "https://github.com/ak5k/reallm/releases/download/v0.9.0/reaper_reallm-x86.dll",
+        "sha256": "17ymj7d2vq4c8c0gr964by29iniq1alw3fykz3nq0jcaca6srcwr"
+      },
+      {
+        "path": "UserPlugins/reaper_reallm-x86_64.dylib",
+        "url": "https://github.com/ak5k/reallm/releases/download/v0.9.0/reaper_reallm-x86_64.dylib",
+        "sha256": "0klw44q91cirkhc1dy2yrg0pxvrqvblha52z1n8larbl6dqv99zc"
+      },
+      {
+        "path": "UserPlugins/reaper_reallm-x86_64.so",
+        "url": "https://github.com/ak5k/reallm/releases/download/v0.9.0/reaper_reallm-x86_64.so",
+        "sha256": "1r0s5cz7ai79vf9cxrfdspg5a8wvwhd2pp53lf5h09drvscrbwcs"
       }
     ],
     "0.8.0": [
@@ -7541,29 +7588,86 @@
   "navelpluisje_ReaSonus Native.ext": {
     "latest": [
       {
+        "path": "UserPlugins/ReaSonus/changelog.ini",
+        "url": "https://github.com/navelpluisje/Reasonus-Native/releases/download/0.13.0/changelog.ini",
+        "sha256": "1bpchzhnc0fzff2f047pn7izjalkjygf4w60lfp8s88xr5wkdvkr"
+      },
+      {
         "path": "UserPlugins/ReaSonus/en-US.ini",
-        "url": "https://github.com/navelpluisje/Reasonus-Native/releases/download/0.12.1/en-US.ini",
-        "sha256": "1wckllyvzvvz8sjmnpi4awmkhvgyy8irwb4dywcigk1gl16bafsp"
+        "url": "https://github.com/navelpluisje/Reasonus-Native/releases/download/0.13.0/en-US.ini",
+        "sha256": "1rpi6a6zaz1c342fs5yijqlrzmb2f22z8x57751mwb1wxhq7hir8"
+      },
+      {
+        "path": "UserPlugins/reaper_ReasonusNative-aarch64.so",
+        "url": "https://github.com/navelpluisje/Reasonus-Native/releases/download/0.13.0/reaper_ReasonusNative-aarch64.so",
+        "sha256": "03jkg0k857wbs2zqz20ss7msx17nih2za8ls80c1pplwwyijy1fv"
       },
       {
         "path": "UserPlugins/reaper_ReasonusNative-arm64-x86_64.dylib",
-        "url": "https://github.com/navelpluisje/Reasonus-Native/releases/download/0.12.1/reaper_ReasonusNative-arm64-x86_64.dylib",
-        "sha256": "1k06sqdirw3560r4nkwqn1n24a0sxyc1xcd6dga8l36khmrnpi66"
+        "url": "https://github.com/navelpluisje/Reasonus-Native/releases/download/0.13.0/reaper_ReasonusNative-arm64-x86_64.dylib",
+        "sha256": "18my6g9l6l5c039nv2ij94n7582xl13p9597cv8bq8b1wlgjgxl6"
       },
       {
         "path": "UserPlugins/reaper_ReasonusNative-arm64-x86_64.dylib",
-        "url": "https://github.com/navelpluisje/Reasonus-Native/releases/download/0.12.1/reaper_ReasonusNative-arm64-x86_64.dylib",
-        "sha256": "1k06sqdirw3560r4nkwqn1n24a0sxyc1xcd6dga8l36khmrnpi66"
+        "url": "https://github.com/navelpluisje/Reasonus-Native/releases/download/0.13.0/reaper_ReasonusNative-arm64-x86_64.dylib",
+        "sha256": "18my6g9l6l5c039nv2ij94n7582xl13p9597cv8bq8b1wlgjgxl6"
       },
       {
         "path": "UserPlugins/reaper_ReasonusNative-x64.dll",
-        "url": "https://github.com/navelpluisje/Reasonus-Native/releases/download/0.12.1/reaper_ReasonusNative-x64.dll",
-        "sha256": "1g9riba6d4x62aybzdrlxz5lychz67sf4cv390fk4bkxzyq880z9"
+        "url": "https://github.com/navelpluisje/Reasonus-Native/releases/download/0.13.0/reaper_ReasonusNative-x64.dll",
+        "sha256": "0jcf8chb3zvp4k5wc9j6m4w7diflf06x7jbvs8n4jwvy0zmq77cs"
       },
       {
         "path": "UserPlugins/reaper_ReasonusNative-x86.dll",
-        "url": "https://github.com/navelpluisje/Reasonus-Native/releases/download/0.12.1/reaper_ReasonusNative-x86.dll",
-        "sha256": "09vyjmxg7079jdypbr55k4hzy5zn7gdp7v08id7vw0g6g92kn10i"
+        "url": "https://github.com/navelpluisje/Reasonus-Native/releases/download/0.13.0/reaper_ReasonusNative-x86.dll",
+        "sha256": "0xq0kh7n2q7jscc583jaw53jkmdky01kpymnblc6wl56z7mx5z83"
+      },
+      {
+        "path": "UserPlugins/reaper_ReasonusNative-x86_64.so",
+        "url": "https://github.com/navelpluisje/Reasonus-Native/releases/download/0.13.0/reaper_ReasonusNative-x86_64.so",
+        "sha256": "1kjvqqik21rlhs9ppk9kka4l9p34wvxfjq5va5jipsgkk8rww961"
+      }
+    ],
+    "0.13.0": [
+      {
+        "path": "UserPlugins/ReaSonus/changelog.ini",
+        "url": "https://github.com/navelpluisje/Reasonus-Native/releases/download/0.13.0/changelog.ini",
+        "sha256": "1bpchzhnc0fzff2f047pn7izjalkjygf4w60lfp8s88xr5wkdvkr"
+      },
+      {
+        "path": "UserPlugins/ReaSonus/en-US.ini",
+        "url": "https://github.com/navelpluisje/Reasonus-Native/releases/download/0.13.0/en-US.ini",
+        "sha256": "1rpi6a6zaz1c342fs5yijqlrzmb2f22z8x57751mwb1wxhq7hir8"
+      },
+      {
+        "path": "UserPlugins/reaper_ReasonusNative-aarch64.so",
+        "url": "https://github.com/navelpluisje/Reasonus-Native/releases/download/0.13.0/reaper_ReasonusNative-aarch64.so",
+        "sha256": "03jkg0k857wbs2zqz20ss7msx17nih2za8ls80c1pplwwyijy1fv"
+      },
+      {
+        "path": "UserPlugins/reaper_ReasonusNative-arm64-x86_64.dylib",
+        "url": "https://github.com/navelpluisje/Reasonus-Native/releases/download/0.13.0/reaper_ReasonusNative-arm64-x86_64.dylib",
+        "sha256": "18my6g9l6l5c039nv2ij94n7582xl13p9597cv8bq8b1wlgjgxl6"
+      },
+      {
+        "path": "UserPlugins/reaper_ReasonusNative-arm64-x86_64.dylib",
+        "url": "https://github.com/navelpluisje/Reasonus-Native/releases/download/0.13.0/reaper_ReasonusNative-arm64-x86_64.dylib",
+        "sha256": "18my6g9l6l5c039nv2ij94n7582xl13p9597cv8bq8b1wlgjgxl6"
+      },
+      {
+        "path": "UserPlugins/reaper_ReasonusNative-x64.dll",
+        "url": "https://github.com/navelpluisje/Reasonus-Native/releases/download/0.13.0/reaper_ReasonusNative-x64.dll",
+        "sha256": "0jcf8chb3zvp4k5wc9j6m4w7diflf06x7jbvs8n4jwvy0zmq77cs"
+      },
+      {
+        "path": "UserPlugins/reaper_ReasonusNative-x86.dll",
+        "url": "https://github.com/navelpluisje/Reasonus-Native/releases/download/0.13.0/reaper_ReasonusNative-x86.dll",
+        "sha256": "0xq0kh7n2q7jscc583jaw53jkmdky01kpymnblc6wl56z7mx5z83"
+      },
+      {
+        "path": "UserPlugins/reaper_ReasonusNative-x86_64.so",
+        "url": "https://github.com/navelpluisje/Reasonus-Native/releases/download/0.13.0/reaper_ReasonusNative-x86_64.so",
+        "sha256": "1kjvqqik21rlhs9ppk9kka4l9p34wvxfjq5va5jipsgkk8rww961"
       }
     ],
     "0.12.1": [

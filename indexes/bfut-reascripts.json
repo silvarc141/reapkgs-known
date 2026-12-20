@@ -89,29 +89,6 @@
       }
     ]
   },
-  "bfut_Paste item properties from clipboard to set selected items property (activetake).lua": {
-    "latest": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items property (activetake).lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/f6760603779369d8e0f463fefd273bfdab9feb56/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20property%20(activetake).lua",
-        "sha256": "1c0zfvc0yy5qxmav37b6hbrcvrc0x3z18lcaaqg9yrp25g3kipjv"
-      }
-    ],
-    "1.6": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items property (activetake).lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/f6760603779369d8e0f463fefd273bfdab9feb56/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20property%20(activetake).lua",
-        "sha256": "1c0zfvc0yy5qxmav37b6hbrcvrc0x3z18lcaaqg9yrp25g3kipjv"
-      }
-    ],
-    "1.5": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items property (activetake).lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/e8652dca5c73f3e29440942ddf80bf6a7fce5dbb/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20property%20(activetake).lua",
-        "sha256": "1cmmky5ywrzpmfrr1jv3bbncn2jy6sgh0yjg177byn6b66h938ra"
-      }
-    ]
-  },
   "bfut_Paste item properties from clipboard to set selected items property (autofadeinlength).lua": {
     "latest": [
       {
@@ -132,6 +109,29 @@
         "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items property (autofadeinlength).lua",
         "url": "https://github.com/bfut/ReaScripts/raw/e8652dca5c73f3e29440942ddf80bf6a7fce5dbb/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20property%20(autofadeinlength).lua",
         "sha256": "0v623zli83476bll4wz9vm07xpimi286nqawqpggmn9q669q6bsp"
+      }
+    ]
+  },
+  "bfut_Paste item properties from clipboard to set selected items property (activetake).lua": {
+    "latest": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items property (activetake).lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/f6760603779369d8e0f463fefd273bfdab9feb56/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20property%20(activetake).lua",
+        "sha256": "1c0zfvc0yy5qxmav37b6hbrcvrc0x3z18lcaaqg9yrp25g3kipjv"
+      }
+    ],
+    "1.6": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items property (activetake).lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/f6760603779369d8e0f463fefd273bfdab9feb56/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20property%20(activetake).lua",
+        "sha256": "1c0zfvc0yy5qxmav37b6hbrcvrc0x3z18lcaaqg9yrp25g3kipjv"
+      }
+    ],
+    "1.5": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items property (activetake).lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/e8652dca5c73f3e29440942ddf80bf6a7fce5dbb/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20property%20(activetake).lua",
+        "sha256": "1cmmky5ywrzpmfrr1jv3bbncn2jy6sgh0yjg177byn6b66h938ra"
       }
     ]
   },
@@ -209,6 +209,29 @@
       }
     ]
   },
+  "bfut_Paste item properties from clipboard to set selected items property (fadeincurvature).lua": {
+    "latest": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items property (fadeincurvature).lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/f6760603779369d8e0f463fefd273bfdab9feb56/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20property%20(fadeincurvature).lua",
+        "sha256": "0imf8g2q2v49js5d81qp9q7bjixba4gh05wqdwisyj5282f9d72w"
+      }
+    ],
+    "1.6": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items property (fadeincurvature).lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/f6760603779369d8e0f463fefd273bfdab9feb56/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20property%20(fadeincurvature).lua",
+        "sha256": "0imf8g2q2v49js5d81qp9q7bjixba4gh05wqdwisyj5282f9d72w"
+      }
+    ],
+    "1.5": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items property (fadeincurvature).lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/e8652dca5c73f3e29440942ddf80bf6a7fce5dbb/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20property%20(fadeincurvature).lua",
+        "sha256": "18caqvwf4sy9xsi4lhnwakca9p7qiaa9hnfvilmic7fg7wqmahnw"
+      }
+    ]
+  },
   "bfut_Paste item properties from clipboard to set selected items property (fadeinshape).lua": {
     "latest": [
       {
@@ -257,29 +280,6 @@
         "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items property (fadeinshape).lua",
         "url": "https://github.com/bfut/ReaScripts/raw/d25caeb2385aaafa40d73402f481d2a62e88f450/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20property%20(fadeinshape).lua",
         "sha256": "1md8hxj62g40m5vks50j023zmk8x59w1w3j9lgnn07m1fkmnbi4b"
-      }
-    ]
-  },
-  "bfut_Paste item properties from clipboard to set selected items property (fadeincurvature).lua": {
-    "latest": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items property (fadeincurvature).lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/f6760603779369d8e0f463fefd273bfdab9feb56/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20property%20(fadeincurvature).lua",
-        "sha256": "0imf8g2q2v49js5d81qp9q7bjixba4gh05wqdwisyj5282f9d72w"
-      }
-    ],
-    "1.6": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items property (fadeincurvature).lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/f6760603779369d8e0f463fefd273bfdab9feb56/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20property%20(fadeincurvature).lua",
-        "sha256": "0imf8g2q2v49js5d81qp9q7bjixba4gh05wqdwisyj5282f9d72w"
-      }
-    ],
-    "1.5": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items property (fadeincurvature).lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/e8652dca5c73f3e29440942ddf80bf6a7fce5dbb/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20property%20(fadeincurvature).lua",
-        "sha256": "18caqvwf4sy9xsi4lhnwakca9p7qiaa9hnfvilmic7fg7wqmahnw"
       }
     ]
   },
@@ -405,6 +405,36 @@
         "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items property (fadeoutshape).lua",
         "url": "https://github.com/bfut/ReaScripts/raw/d25caeb2385aaafa40d73402f481d2a62e88f450/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20property%20(fadeoutshape).lua",
         "sha256": "0hyi5b9idf1v7h5n9z0ww2iy4z8lcwsd2qbrc9cf80025znakmdj"
+      }
+    ]
+  },
+  "bfut_Paste item properties from clipboard to set selected items property (fixedlane).lua": {
+    "latest": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items property (fixedlane).lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/f6760603779369d8e0f463fefd273bfdab9feb56/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20property%20(fixedlane).lua",
+        "sha256": "19a53f2lf9qgjcsrznj7xzwindipzcvmk28xj3mr80aa2y573xzf"
+      }
+    ],
+    "1.6": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items property (fixedlane).lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/f6760603779369d8e0f463fefd273bfdab9feb56/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20property%20(fixedlane).lua",
+        "sha256": "19a53f2lf9qgjcsrznj7xzwindipzcvmk28xj3mr80aa2y573xzf"
+      }
+    ],
+    "1.5": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items property (fixedlane).lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/e8652dca5c73f3e29440942ddf80bf6a7fce5dbb/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20property%20(fixedlane).lua",
+        "sha256": "00nwn9cf5da1sd93pl5yi2v1i2z7vpcw3a3mffjcswxfn45b29kn"
+      }
+    ],
+    "1.4": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items property (fixedlane).lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/b7cd6cf55138fdb79d0daee6c707d8e8df78b493/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20property%20(fixedlane).lua",
+        "sha256": "1f6am0kfhcr724brifcf82imz0gqr3j8gxicgrhw9a605y72hg2x"
       }
     ]
   },
@@ -540,59 +570,6 @@
       }
     ]
   },
-  "bfut_Paste item properties from clipboard to set selected items property (fixedlane).lua": {
-    "latest": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items property (fixedlane).lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/f6760603779369d8e0f463fefd273bfdab9feb56/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20property%20(fixedlane).lua",
-        "sha256": "19a53f2lf9qgjcsrznj7xzwindipzcvmk28xj3mr80aa2y573xzf"
-      }
-    ],
-    "1.6": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items property (fixedlane).lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/f6760603779369d8e0f463fefd273bfdab9feb56/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20property%20(fixedlane).lua",
-        "sha256": "19a53f2lf9qgjcsrznj7xzwindipzcvmk28xj3mr80aa2y573xzf"
-      }
-    ],
-    "1.5": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items property (fixedlane).lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/e8652dca5c73f3e29440942ddf80bf6a7fce5dbb/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20property%20(fixedlane).lua",
-        "sha256": "00nwn9cf5da1sd93pl5yi2v1i2z7vpcw3a3mffjcswxfn45b29kn"
-      }
-    ],
-    "1.4": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items property (fixedlane).lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/b7cd6cf55138fdb79d0daee6c707d8e8df78b493/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20property%20(fixedlane).lua",
-        "sha256": "1f6am0kfhcr724brifcf82imz0gqr3j8gxicgrhw9a605y72hg2x"
-      }
-    ]
-  },
-  "bfut_Paste item properties from clipboard to set selected items property (lowpassfade).lua": {
-    "latest": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items property (lowpassfade).lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/f6760603779369d8e0f463fefd273bfdab9feb56/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20property%20(lowpassfade).lua",
-        "sha256": "0837shp189iz6ijwlaaj48ybk888rfsaqqn4i9p3cxwfjzfwss0j"
-      }
-    ],
-    "1.6": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items property (lowpassfade).lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/f6760603779369d8e0f463fefd273bfdab9feb56/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20property%20(lowpassfade).lua",
-        "sha256": "0837shp189iz6ijwlaaj48ybk888rfsaqqn4i9p3cxwfjzfwss0j"
-      }
-    ],
-    "1.5": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items property (lowpassfade).lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/e8652dca5c73f3e29440942ddf80bf6a7fce5dbb/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20property%20(lowpassfade).lua",
-        "sha256": "0flf10ckhl140b6ql0mdgcq4944ijif08ji9n14wl6l7d77ran55"
-      }
-    ]
-  },
   "bfut_Paste item properties from clipboard to set selected items property (volume).lua": {
     "latest": [
       {
@@ -641,6 +618,61 @@
         "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items property (volume).lua",
         "url": "https://github.com/bfut/ReaScripts/raw/d25caeb2385aaafa40d73402f481d2a62e88f450/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20property%20(volume).lua",
         "sha256": "122968qb0rzls9qs254si6ppdl5s333q5yk00g6hyjc9x14hpjhb"
+      }
+    ]
+  },
+  "bfut_Paste item properties from clipboard to set selected items property (lowpassfade).lua": {
+    "latest": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items property (lowpassfade).lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/f6760603779369d8e0f463fefd273bfdab9feb56/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20property%20(lowpassfade).lua",
+        "sha256": "0837shp189iz6ijwlaaj48ybk888rfsaqqn4i9p3cxwfjzfwss0j"
+      }
+    ],
+    "1.6": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items property (lowpassfade).lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/f6760603779369d8e0f463fefd273bfdab9feb56/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20property%20(lowpassfade).lua",
+        "sha256": "0837shp189iz6ijwlaaj48ybk888rfsaqqn4i9p3cxwfjzfwss0j"
+      }
+    ],
+    "1.5": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items property (lowpassfade).lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/e8652dca5c73f3e29440942ddf80bf6a7fce5dbb/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20property%20(lowpassfade).lua",
+        "sha256": "0flf10ckhl140b6ql0mdgcq4944ijif08ji9n14wl6l7d77ran55"
+      }
+    ]
+  },
+  "bfut_Paste item properties from clipboard to set selected items take markers.lua": {
+    "latest": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items take markers.lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/f6760603779369d8e0f463fefd273bfdab9feb56/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20take%20markers.lua",
+        "sha256": "144si4d4w7n5qd1rwdk0kp6wg2cq0xcfz9vna0cmnqdkxsd0mlrw"
+      }
+    ],
+    "1.6": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items take markers.lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/f6760603779369d8e0f463fefd273bfdab9feb56/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20take%20markers.lua",
+        "sha256": "144si4d4w7n5qd1rwdk0kp6wg2cq0xcfz9vna0cmnqdkxsd0mlrw"
+      }
+    ]
+  },
+  "bfut_Paste item properties from clipboard to set selected items take property (channelmode).lua": {
+    "latest": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items take property (channelmode).lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/f6760603779369d8e0f463fefd273bfdab9feb56/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20take%20property%20(channelmode).lua",
+        "sha256": "0d3ds13qcq3fj4rjpr8q66hf6r3vzlbg1nl3wl4y3ch1n3dzwd3h"
+      }
+    ],
+    "1.6": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items take property (channelmode).lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/f6760603779369d8e0f463fefd273bfdab9feb56/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20take%20property%20(channelmode).lua",
+        "sha256": "0d3ds13qcq3fj4rjpr8q66hf6r3vzlbg1nl3wl4y3ch1n3dzwd3h"
       }
     ]
   },
@@ -695,35 +727,19 @@
       }
     ]
   },
-  "bfut_Paste item properties from clipboard to set selected items take property (channelmode).lua": {
+  "bfut_Paste item properties from clipboard to set selected items take property (panlaw).lua": {
     "latest": [
       {
-        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items take property (channelmode).lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/f6760603779369d8e0f463fefd273bfdab9feb56/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20take%20property%20(channelmode).lua",
-        "sha256": "0d3ds13qcq3fj4rjpr8q66hf6r3vzlbg1nl3wl4y3ch1n3dzwd3h"
+        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items take property (panlaw).lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/f6760603779369d8e0f463fefd273bfdab9feb56/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20take%20property%20(panlaw).lua",
+        "sha256": "1ilf4xqjs44m5dyycskrb439i1q7dibbwsv75ljy76wygwx00zca"
       }
     ],
     "1.6": [
       {
-        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items take property (channelmode).lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/f6760603779369d8e0f463fefd273bfdab9feb56/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20take%20property%20(channelmode).lua",
-        "sha256": "0d3ds13qcq3fj4rjpr8q66hf6r3vzlbg1nl3wl4y3ch1n3dzwd3h"
-      }
-    ]
-  },
-  "bfut_Paste item properties from clipboard to set selected items take markers.lua": {
-    "latest": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items take markers.lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/f6760603779369d8e0f463fefd273bfdab9feb56/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20take%20markers.lua",
-        "sha256": "144si4d4w7n5qd1rwdk0kp6wg2cq0xcfz9vna0cmnqdkxsd0mlrw"
-      }
-    ],
-    "1.6": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items take markers.lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/f6760603779369d8e0f463fefd273bfdab9feb56/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20take%20markers.lua",
-        "sha256": "144si4d4w7n5qd1rwdk0kp6wg2cq0xcfz9vna0cmnqdkxsd0mlrw"
+        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items take property (panlaw).lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/f6760603779369d8e0f463fefd273bfdab9feb56/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20take%20property%20(panlaw).lua",
+        "sha256": "1ilf4xqjs44m5dyycskrb439i1q7dibbwsv75ljy76wygwx00zca"
       }
     ]
   },
@@ -778,38 +794,6 @@
       }
     ]
   },
-  "bfut_Paste item properties from clipboard to set selected items take property (panlaw).lua": {
-    "latest": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items take property (panlaw).lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/f6760603779369d8e0f463fefd273bfdab9feb56/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20take%20property%20(panlaw).lua",
-        "sha256": "1ilf4xqjs44m5dyycskrb439i1q7dibbwsv75ljy76wygwx00zca"
-      }
-    ],
-    "1.6": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items take property (panlaw).lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/f6760603779369d8e0f463fefd273bfdab9feb56/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20take%20property%20(panlaw).lua",
-        "sha256": "1ilf4xqjs44m5dyycskrb439i1q7dibbwsv75ljy76wygwx00zca"
-      }
-    ]
-  },
-  "bfut_Paste item properties from clipboard to set selected items take property (pitchmode).lua": {
-    "latest": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items take property (pitchmode).lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/f6760603779369d8e0f463fefd273bfdab9feb56/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20take%20property%20(pitchmode).lua",
-        "sha256": "0ncpgk6zdzx47xwfq9ajjim98p1k3m0n2185kcfpzg665panmzba"
-      }
-    ],
-    "1.6": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items take property (pitchmode).lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/f6760603779369d8e0f463fefd273bfdab9feb56/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20take%20property%20(pitchmode).lua",
-        "sha256": "0ncpgk6zdzx47xwfq9ajjim98p1k3m0n2185kcfpzg665panmzba"
-      }
-    ]
-  },
   "bfut_Paste item properties from clipboard to set selected items take property (playrate).lua": {
     "latest": [
       {
@@ -861,6 +845,22 @@
       }
     ]
   },
+  "bfut_Paste item properties from clipboard to set selected items take property (pitchmode).lua": {
+    "latest": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items take property (pitchmode).lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/f6760603779369d8e0f463fefd273bfdab9feb56/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20take%20property%20(pitchmode).lua",
+        "sha256": "0ncpgk6zdzx47xwfq9ajjim98p1k3m0n2185kcfpzg665panmzba"
+      }
+    ],
+    "1.6": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items take property (pitchmode).lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/f6760603779369d8e0f463fefd273bfdab9feb56/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20take%20property%20(pitchmode).lua",
+        "sha256": "0ncpgk6zdzx47xwfq9ajjim98p1k3m0n2185kcfpzg665panmzba"
+      }
+    ]
+  },
   "bfut_Paste item properties from clipboard to set selected items take property (startoffset).lua": {
     "latest": [
       {
@@ -909,22 +909,6 @@
         "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items take property (startoffset).lua",
         "url": "https://github.com/bfut/ReaScripts/raw/d25caeb2385aaafa40d73402f481d2a62e88f450/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20take%20property%20(startoffset).lua",
         "sha256": "1fx9cfd8hgn72lzw16lw5mn95yf75skc33kycb1d7cjhlqp80551"
-      }
-    ]
-  },
-  "bfut_Paste item properties from clipboard to set selected items take property (recordpassid).lua": {
-    "latest": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items take property (recordpassid).lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/f6760603779369d8e0f463fefd273bfdab9feb56/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20take%20property%20(recordpassid).lua",
-        "sha256": "0x1ic2gialvsf4qfrgq7ms4kp8qk70sw4axgpjdzncpwgb30yicd"
-      }
-    ],
-    "1.6": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items take property (recordpassid).lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/f6760603779369d8e0f463fefd273bfdab9feb56/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20take%20property%20(recordpassid).lua",
-        "sha256": "0x1ic2gialvsf4qfrgq7ms4kp8qk70sw4axgpjdzncpwgb30yicd"
       }
     ]
   },
@@ -995,6 +979,22 @@
       }
     ]
   },
+  "bfut_Paste item properties from clipboard to set selected items take property (recordpassid).lua": {
+    "latest": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items take property (recordpassid).lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/f6760603779369d8e0f463fefd273bfdab9feb56/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20take%20property%20(recordpassid).lua",
+        "sha256": "0x1ic2gialvsf4qfrgq7ms4kp8qk70sw4axgpjdzncpwgb30yicd"
+      }
+    ],
+    "1.6": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Properties/bfut_Paste item properties from clipboard to set selected items take property (recordpassid).lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/f6760603779369d8e0f463fefd273bfdab9feb56/Items%20Properties/bfut_Paste%20item%20properties%20from%20clipboard%20to%20set%20selected%20items%20take%20property%20(recordpassid).lua",
+        "sha256": "0x1ic2gialvsf4qfrgq7ms4kp8qk70sw4axgpjdzncpwgb30yicd"
+      }
+    ]
+  },
   "bfut_Paste item properties from clipboard to set selected items take stretch markers.lua": {
     "latest": [
       {
@@ -1032,45 +1032,6 @@
       }
     ]
   },
-  "bfut_Delete regions of less than 1 sample in length.lua": {
-    "latest": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Regions/bfut_Delete regions of less than 1 sample in length.lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/94875c3aea1fcd0334e381ef5059e3bbd8457462/Regions/bfut_Delete%20regions%20of%20less%20than%201%20sample%20in%20length.lua",
-        "sha256": "1chxiqmjgq6f3pc23lgh9pbfpmll292b88kq275ayab3xnvm3sd7"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Regions/bfut_Delete regions of less than 1 sample in length.lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/94875c3aea1fcd0334e381ef5059e3bbd8457462/Regions/bfut_Delete%20regions%20of%20less%20than%201%20sample%20in%20length.lua",
-        "sha256": "1chxiqmjgq6f3pc23lgh9pbfpmll292b88kq275ayab3xnvm3sd7"
-      }
-    ]
-  },
-  "bfut_Extract loop section under mouse cursor to new item.lua": {
-    "latest": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Extract loop section under mouse cursor to new item.lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/6b2a01ad987cc1103383bcaf6e0098fbfe0b0d11/Items%20Editing/bfut_Extract%20loop%20section%20under%20mouse%20cursor%20to%20new%20item.lua",
-        "sha256": "1dfq1xdfb2yprhbxlq9dxk6dprf3vdcqq0s45bc31ksnikfv70d6"
-      }
-    ],
-    "1.1": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Extract loop section under mouse cursor to new item.lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/6b2a01ad987cc1103383bcaf6e0098fbfe0b0d11/Items%20Editing/bfut_Extract%20loop%20section%20under%20mouse%20cursor%20to%20new%20item.lua",
-        "sha256": "1dfq1xdfb2yprhbxlq9dxk6dprf3vdcqq0s45bc31ksnikfv70d6"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Extract loop section under mouse cursor to new item.lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/0b3dc44e7b06992ecdefd59f1f4ae46b2c757eb5/Items%20Editing/bfut_Extract%20loop%20section%20under%20mouse%20cursor%20to%20new%20item.lua",
-        "sha256": "07n9a5prfzyw4cq2gjlhyf62f0d48khg99mxn0vdnshms77nrpzg"
-      }
-    ]
-  },
   "bfut_Copy items to regions.lua": {
     "latest": [
       {
@@ -1084,6 +1045,50 @@
         "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Copy items to regions.lua",
         "url": "https://github.com/bfut/ReaScripts/raw/74892c97352335da38592901180543f7b5cfc196/Items%20Editing/bfut_Copy%20items%20to%20regions.lua",
         "sha256": "0fwpwrqa4swalbxzf1ffdy44hrhklkgbi0z6k8q72xry1gi03cvv"
+      }
+    ]
+  },
+  "bfut_Copy items to project markers, remove overlaps.lua": {
+    "latest": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Copy items to project markers, remove overlaps.lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/566f070bc827cf0bc53ec362ad81389bc7d34e5c/Items%20Editing/bfut_Copy%20items%20to%20project%20markers,%20remove%20overlaps.lua",
+        "sha256": "0ia9yrpqnx7x1yaxccdfjpbwig74w45p0hllplhwlqkc2jfby3hl"
+      }
+    ],
+    "2.3": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Copy items to project markers, remove overlaps.lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/566f070bc827cf0bc53ec362ad81389bc7d34e5c/Items%20Editing/bfut_Copy%20items%20to%20project%20markers,%20remove%20overlaps.lua",
+        "sha256": "0ia9yrpqnx7x1yaxccdfjpbwig74w45p0hllplhwlqkc2jfby3hl"
+      }
+    ],
+    "2.2": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Copy items to project markers, remove overlaps.lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/e65ec48b908b5e9af07fc9668fa5c4e15d8872b9/Items%20Editing/bfut_Copy%20items%20to%20project%20markers,%20remove%20overlaps.lua",
+        "sha256": "044cc6pyvmivp2pcrg5cc67y7z7wzq9bf75m58vjwly0jgr16lag"
+      }
+    ],
+    "2.1": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Copy items to project markers, remove overlaps.lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/5d45a1705cc6e8ee437bc095bcb51fa548f3d222/Items%20Editing/bfut_Copy%20items%20to%20project%20markers,%20remove%20overlaps.lua",
+        "sha256": "13wfqhndqby0z1ym1p7d5k1falwjhry492glvc8q40r3mckm91g4"
+      }
+    ],
+    "2.0": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Copy items to project markers, remove overlaps.lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/f3158e4807a7d21cdeb441b6b99fdbfbbe2dc6dd/Items%20Editing/bfut_Copy%20items%20to%20project%20markers,%20remove%20overlaps.lua",
+        "sha256": "13xk9kqn1nh0ni87d22zxpx6f82qdhdpjdlrk7issvmc1pfvk0lg"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Copy items to project markers, remove overlaps.lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/94ec804d13e2b9073d8ad3d4b3ea68e221a24456/Items%20Editing/bfut_Copy%20items%20to%20project%20markers,%20remove%20overlaps.lua",
+        "sha256": "1b8i132wbfkm614gjlrjmw5yrxkv1ykg28zzpny7smrpgiqpap0q"
       }
     ]
   },
@@ -1154,47 +1159,19 @@
       }
     ]
   },
-  "bfut_Copy items to project markers, remove overlaps.lua": {
+  "bfut_Create razor edit area from take marker section under mouse.lua": {
     "latest": [
       {
-        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Copy items to project markers, remove overlaps.lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/566f070bc827cf0bc53ec362ad81389bc7d34e5c/Items%20Editing/bfut_Copy%20items%20to%20project%20markers,%20remove%20overlaps.lua",
-        "sha256": "0ia9yrpqnx7x1yaxccdfjpbwig74w45p0hllplhwlqkc2jfby3hl"
-      }
-    ],
-    "2.3": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Copy items to project markers, remove overlaps.lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/566f070bc827cf0bc53ec362ad81389bc7d34e5c/Items%20Editing/bfut_Copy%20items%20to%20project%20markers,%20remove%20overlaps.lua",
-        "sha256": "0ia9yrpqnx7x1yaxccdfjpbwig74w45p0hllplhwlqkc2jfby3hl"
-      }
-    ],
-    "2.2": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Copy items to project markers, remove overlaps.lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/e65ec48b908b5e9af07fc9668fa5c4e15d8872b9/Items%20Editing/bfut_Copy%20items%20to%20project%20markers,%20remove%20overlaps.lua",
-        "sha256": "044cc6pyvmivp2pcrg5cc67y7z7wzq9bf75m58vjwly0jgr16lag"
-      }
-    ],
-    "2.1": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Copy items to project markers, remove overlaps.lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/5d45a1705cc6e8ee437bc095bcb51fa548f3d222/Items%20Editing/bfut_Copy%20items%20to%20project%20markers,%20remove%20overlaps.lua",
-        "sha256": "13wfqhndqby0z1ym1p7d5k1falwjhry492glvc8q40r3mckm91g4"
-      }
-    ],
-    "2.0": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Copy items to project markers, remove overlaps.lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/f3158e4807a7d21cdeb441b6b99fdbfbbe2dc6dd/Items%20Editing/bfut_Copy%20items%20to%20project%20markers,%20remove%20overlaps.lua",
-        "sha256": "13xk9kqn1nh0ni87d22zxpx6f82qdhdpjdlrk7issvmc1pfvk0lg"
+        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Create razor edit area from take marker section under mouse.lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/5075161017214dc8a801c648cf7cbdae7364cf99/Items%20Editing/bfut_Create%20razor%20edit%20area%20from%20take%20marker%20section%20under%20mouse.lua",
+        "sha256": "1hyi7l7sd43pjr1pbp50pqaw2884zq83drlk5zimp45kaczhfi44"
       }
     ],
     "1.0": [
       {
-        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Copy items to project markers, remove overlaps.lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/94ec804d13e2b9073d8ad3d4b3ea68e221a24456/Items%20Editing/bfut_Copy%20items%20to%20project%20markers,%20remove%20overlaps.lua",
-        "sha256": "1b8i132wbfkm614gjlrjmw5yrxkv1ykg28zzpny7smrpgiqpap0q"
+        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Create razor edit area from take marker section under mouse.lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/5075161017214dc8a801c648cf7cbdae7364cf99/Items%20Editing/bfut_Create%20razor%20edit%20area%20from%20take%20marker%20section%20under%20mouse.lua",
+        "sha256": "1hyi7l7sd43pjr1pbp50pqaw2884zq83drlk5zimp45kaczhfi44"
       }
     ]
   },
@@ -1314,22 +1291,6 @@
       }
     ]
   },
-  "bfut_Create razor edit area from take marker section under mouse.lua": {
-    "latest": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Create razor edit area from take marker section under mouse.lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/5075161017214dc8a801c648cf7cbdae7364cf99/Items%20Editing/bfut_Create%20razor%20edit%20area%20from%20take%20marker%20section%20under%20mouse.lua",
-        "sha256": "1hyi7l7sd43pjr1pbp50pqaw2884zq83drlk5zimp45kaczhfi44"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Create razor edit area from take marker section under mouse.lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/5075161017214dc8a801c648cf7cbdae7364cf99/Items%20Editing/bfut_Create%20razor%20edit%20area%20from%20take%20marker%20section%20under%20mouse.lua",
-        "sha256": "1hyi7l7sd43pjr1pbp50pqaw2884zq83drlk5zimp45kaczhfi44"
-      }
-    ]
-  },
   "bfut_MIDI notes to empty items (notes to subtrack, note pitch as item rate).lua": {
     "latest": [
       {
@@ -1385,6 +1346,29 @@
         "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_MIDI notes to empty items (notes to subtrack, note pitch as item rate).lua",
         "url": "https://github.com/bfut/ReaScripts/raw/328d641568bf15aee8364e90a331392dd4e98088/Items%20Editing/bfut_MIDI%20notes%20to%20empty%20items%20(notes%20to%20subtrack,%20note%20pitch%20as%20item%20rate).lua",
         "sha256": "0gyd5x3sbvji2zk8m2rfgbzy18g1vr3zbz0ir6is030vv8244r8h"
+      }
+    ]
+  },
+  "bfut_Extract loop section under mouse cursor to new item.lua": {
+    "latest": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Extract loop section under mouse cursor to new item.lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/6b2a01ad987cc1103383bcaf6e0098fbfe0b0d11/Items%20Editing/bfut_Extract%20loop%20section%20under%20mouse%20cursor%20to%20new%20item.lua",
+        "sha256": "1dfq1xdfb2yprhbxlq9dxk6dprf3vdcqq0s45bc31ksnikfv70d6"
+      }
+    ],
+    "1.1": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Extract loop section under mouse cursor to new item.lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/6b2a01ad987cc1103383bcaf6e0098fbfe0b0d11/Items%20Editing/bfut_Extract%20loop%20section%20under%20mouse%20cursor%20to%20new%20item.lua",
+        "sha256": "1dfq1xdfb2yprhbxlq9dxk6dprf3vdcqq0s45bc31ksnikfv70d6"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Extract loop section under mouse cursor to new item.lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/0b3dc44e7b06992ecdefd59f1f4ae46b2c757eb5/Items%20Editing/bfut_Extract%20loop%20section%20under%20mouse%20cursor%20to%20new%20item.lua",
+        "sha256": "07n9a5prfzyw4cq2gjlhyf62f0d48khg99mxn0vdnshms77nrpzg"
       }
     ]
   },
@@ -1671,6 +1655,22 @@
       }
     ]
   },
+  "bfut_Set time selection to take marker section under mouse.lua": {
+    "latest": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Set time selection to take marker section under mouse.lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/5075161017214dc8a801c648cf7cbdae7364cf99/Items%20Editing/bfut_Set%20time%20selection%20to%20take%20marker%20section%20under%20mouse.lua",
+        "sha256": "0yp5iqr0j2phly9lr97nh2qhiar3cd6s4pbirw1cawfzilmpjjzq"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Set time selection to take marker section under mouse.lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/5075161017214dc8a801c648cf7cbdae7364cf99/Items%20Editing/bfut_Set%20time%20selection%20to%20take%20marker%20section%20under%20mouse.lua",
+        "sha256": "0yp5iqr0j2phly9lr97nh2qhiar3cd6s4pbirw1cawfzilmpjjzq"
+      }
+    ]
+  },
   "bfut_Replace item under mouse cursor with selected item.lua": {
     "latest": [
       {
@@ -1768,100 +1768,6 @@
       }
     ]
   },
-  "bfut_Step sequencer (copy first item on track to grid bar under mouse).lua": {
-    "latest": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Step sequencer (copy first item on track to grid bar under mouse).lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/b7cd6cf55138fdb79d0daee6c707d8e8df78b493/Items%20Editing/bfut_Step%20sequencer%20(copy%20first%20item%20on%20track%20to%20grid%20bar%20under%20mouse).lua",
-        "sha256": "1548qhxf8f9cnmqjybfyqiw79prrgjaqrj5ii2wa9d4s5p0yb7rq"
-      }
-    ],
-    "2.6": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Step sequencer (copy first item on track to grid bar under mouse).lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/b7cd6cf55138fdb79d0daee6c707d8e8df78b493/Items%20Editing/bfut_Step%20sequencer%20(copy%20first%20item%20on%20track%20to%20grid%20bar%20under%20mouse).lua",
-        "sha256": "1548qhxf8f9cnmqjybfyqiw79prrgjaqrj5ii2wa9d4s5p0yb7rq"
-      }
-    ],
-    "2.5": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Step sequencer (copy first item on track to grid bar under mouse).lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/e3c84f1e1d7d7a246a724c65146e08326dc6a998/Items%20Editing/bfut_Step%20sequencer%20(copy%20first%20item%20on%20track%20to%20grid%20bar%20under%20mouse).lua",
-        "sha256": "1ag6ppp67mk5ivisg6nxmkhkrw24ib3i090v5rg5rx60fvzq28p4"
-      }
-    ],
-    "2.0": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Step sequencer (copy first item on track to grid bar under mouse).lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/45940cb86b82e7716918e195375985b4bc5e9102/Items%20Editing/bfut_Step%20sequencer%20(copy%20first%20item%20on%20track%20to%20grid%20bar%20under%20mouse).lua",
-        "sha256": "1a5j9mdlr8max5g46a0mmds4dxwb273rlk849kp8kycz6ynvnz9l"
-      }
-    ]
-  },
-  "bfut_Set time selection to take marker section under mouse.lua": {
-    "latest": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Set time selection to take marker section under mouse.lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/5075161017214dc8a801c648cf7cbdae7364cf99/Items%20Editing/bfut_Set%20time%20selection%20to%20take%20marker%20section%20under%20mouse.lua",
-        "sha256": "0yp5iqr0j2phly9lr97nh2qhiar3cd6s4pbirw1cawfzilmpjjzq"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Set time selection to take marker section under mouse.lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/5075161017214dc8a801c648cf7cbdae7364cf99/Items%20Editing/bfut_Set%20time%20selection%20to%20take%20marker%20section%20under%20mouse.lua",
-        "sha256": "0yp5iqr0j2phly9lr97nh2qhiar3cd6s4pbirw1cawfzilmpjjzq"
-      }
-    ]
-  },
-  "bfut_Unselect items outside time selection.lua": {
-    "latest": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Unselect items outside time selection.lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/77aaff49a1221540b009af6503145e9a6d2fb2a3/Items%20Editing/bfut_Unselect%20items%20outside%20time%20selection.lua",
-        "sha256": "1bmrq1gf2lcm5vph5kvi7q9mgssf90hvhm67nh3q12170viidxyh"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Unselect items outside time selection.lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/77aaff49a1221540b009af6503145e9a6d2fb2a3/Items%20Editing/bfut_Unselect%20items%20outside%20time%20selection.lua",
-        "sha256": "1bmrq1gf2lcm5vph5kvi7q9mgssf90hvhm67nh3q12170viidxyh"
-      }
-    ]
-  },
-  "bfut_Select items of less than 1 sample in length.lua": {
-    "latest": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Select items of less than 1 sample in length.lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/cf43cdf8bb76f489fc993d218c85df7c9a8b0539/Items%20Editing/bfut_Select%20items%20of%20less%20than%201%20sample%20in%20length.lua",
-        "sha256": "0mrscab0wywd8l4s187am7645w8np5aljf286rgly0rhgs3y97dz"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Select items of less than 1 sample in length.lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/cf43cdf8bb76f489fc993d218c85df7c9a8b0539/Items%20Editing/bfut_Select%20items%20of%20less%20than%201%20sample%20in%20length.lua",
-        "sha256": "0mrscab0wywd8l4s187am7645w8np5aljf286rgly0rhgs3y97dz"
-      }
-    ]
-  },
-  "bfut_Unselect items touching time selection.lua": {
-    "latest": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Unselect items touching time selection.lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/0198c966592fdcfd636cf880b4f3d73b844f7918/Items%20Editing/bfut_Unselect%20items%20touching%20time%20selection.lua",
-        "sha256": "0iq579bzydmq8qnhmgya0kl7bhb9ygmf9r68zhmarw6n312dwj7s"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Unselect items touching time selection.lua",
-        "url": "https://github.com/bfut/ReaScripts/raw/0198c966592fdcfd636cf880b4f3d73b844f7918/Items%20Editing/bfut_Unselect%20items%20touching%20time%20selection.lua",
-        "sha256": "0iq579bzydmq8qnhmgya0kl7bhb9ygmf9r68zhmarw6n312dwj7s"
-      }
-    ]
-  },
   "bfut_Step sequencer (copy first item on track and fill grid bar under mouse).lua": {
     "latest": [
       {
@@ -1892,6 +1798,68 @@
       }
     ]
   },
+  "bfut_Select items of less than 1 sample in length.lua": {
+    "latest": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Select items of less than 1 sample in length.lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/cf43cdf8bb76f489fc993d218c85df7c9a8b0539/Items%20Editing/bfut_Select%20items%20of%20less%20than%201%20sample%20in%20length.lua",
+        "sha256": "0mrscab0wywd8l4s187am7645w8np5aljf286rgly0rhgs3y97dz"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Select items of less than 1 sample in length.lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/cf43cdf8bb76f489fc993d218c85df7c9a8b0539/Items%20Editing/bfut_Select%20items%20of%20less%20than%201%20sample%20in%20length.lua",
+        "sha256": "0mrscab0wywd8l4s187am7645w8np5aljf286rgly0rhgs3y97dz"
+      }
+    ]
+  },
+  "bfut_Step sequencer (copy first item on track to grid bar under mouse).lua": {
+    "latest": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Step sequencer (copy first item on track to grid bar under mouse).lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/b7cd6cf55138fdb79d0daee6c707d8e8df78b493/Items%20Editing/bfut_Step%20sequencer%20(copy%20first%20item%20on%20track%20to%20grid%20bar%20under%20mouse).lua",
+        "sha256": "1548qhxf8f9cnmqjybfyqiw79prrgjaqrj5ii2wa9d4s5p0yb7rq"
+      }
+    ],
+    "2.6": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Step sequencer (copy first item on track to grid bar under mouse).lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/b7cd6cf55138fdb79d0daee6c707d8e8df78b493/Items%20Editing/bfut_Step%20sequencer%20(copy%20first%20item%20on%20track%20to%20grid%20bar%20under%20mouse).lua",
+        "sha256": "1548qhxf8f9cnmqjybfyqiw79prrgjaqrj5ii2wa9d4s5p0yb7rq"
+      }
+    ],
+    "2.5": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Step sequencer (copy first item on track to grid bar under mouse).lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/e3c84f1e1d7d7a246a724c65146e08326dc6a998/Items%20Editing/bfut_Step%20sequencer%20(copy%20first%20item%20on%20track%20to%20grid%20bar%20under%20mouse).lua",
+        "sha256": "1ag6ppp67mk5ivisg6nxmkhkrw24ib3i090v5rg5rx60fvzq28p4"
+      }
+    ],
+    "2.0": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Step sequencer (copy first item on track to grid bar under mouse).lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/45940cb86b82e7716918e195375985b4bc5e9102/Items%20Editing/bfut_Step%20sequencer%20(copy%20first%20item%20on%20track%20to%20grid%20bar%20under%20mouse).lua",
+        "sha256": "1a5j9mdlr8max5g46a0mmds4dxwb273rlk849kp8kycz6ynvnz9l"
+      }
+    ]
+  },
+  "bfut_Unselect items touching time selection.lua": {
+    "latest": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Unselect items touching time selection.lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/0198c966592fdcfd636cf880b4f3d73b844f7918/Items%20Editing/bfut_Unselect%20items%20touching%20time%20selection.lua",
+        "sha256": "0iq579bzydmq8qnhmgya0kl7bhb9ygmf9r68zhmarw6n312dwj7s"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Unselect items touching time selection.lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/0198c966592fdcfd636cf880b4f3d73b844f7918/Items%20Editing/bfut_Unselect%20items%20touching%20time%20selection.lua",
+        "sha256": "0iq579bzydmq8qnhmgya0kl7bhb9ygmf9r68zhmarw6n312dwj7s"
+      }
+    ]
+  },
   "bfut_Unselect grouped items.lua": {
     "latest": [
       {
@@ -1905,6 +1873,22 @@
         "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Unselect grouped items.lua",
         "url": "https://github.com/bfut/ReaScripts/raw/0ce6227f17bdc72caf5be76454507bfede7e2c97/Items%20Editing/bfut_Unselect%20grouped%20items.lua",
         "sha256": "1n5y2219pav4bsb5avlqzandbs57icfiwnv1z16ld6riabjrifrd"
+      }
+    ]
+  },
+  "bfut_Unselect items outside time selection.lua": {
+    "latest": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Unselect items outside time selection.lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/77aaff49a1221540b009af6503145e9a6d2fb2a3/Items%20Editing/bfut_Unselect%20items%20outside%20time%20selection.lua",
+        "sha256": "1bmrq1gf2lcm5vph5kvi7q9mgssf90hvhm67nh3q12170viidxyh"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Unselect items outside time selection.lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/77aaff49a1221540b009af6503145e9a6d2fb2a3/Items%20Editing/bfut_Unselect%20items%20outside%20time%20selection.lua",
+        "sha256": "1bmrq1gf2lcm5vph5kvi7q9mgssf90hvhm67nh3q12170viidxyh"
       }
     ]
   },
@@ -1937,6 +1921,22 @@
         "path": "Scripts/bfut_ReaScripts/Items Editing/bfut_Unselect items within time selection.lua",
         "url": "https://github.com/bfut/ReaScripts/raw/3f8e773b00fe34769d41cb7dee1cd5c70ad8b7d5/Items%20Editing/bfut_Unselect%20items%20within%20time%20selection.lua",
         "sha256": "1aczph75q1msrjq1r3wpd81cvz7b8vc95xc5m65v2jnv9grg1z75"
+      }
+    ]
+  },
+  "bfut_Delete regions of less than 1 sample in length.lua": {
+    "latest": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Regions/bfut_Delete regions of less than 1 sample in length.lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/94875c3aea1fcd0334e381ef5059e3bbd8457462/Regions/bfut_Delete%20regions%20of%20less%20than%201%20sample%20in%20length.lua",
+        "sha256": "1chxiqmjgq6f3pc23lgh9pbfpmll292b88kq275ayab3xnvm3sd7"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/bfut_ReaScripts/Regions/bfut_Delete regions of less than 1 sample in length.lua",
+        "url": "https://github.com/bfut/ReaScripts/raw/94875c3aea1fcd0334e381ef5059e3bbd8457462/Regions/bfut_Delete%20regions%20of%20less%20than%201%20sample%20in%20length.lua",
+        "sha256": "1chxiqmjgq6f3pc23lgh9pbfpmll292b88kq275ayab3xnvm3sd7"
       }
     ]
   }

@@ -36,6 +36,22 @@
       }
     ]
   },
+  "Rename FX Instance.lua": {
+    "latest": [
+      {
+        "path": "Scripts/Souk21 ReaPack/Scripts/Rename FX Instance.lua",
+        "url": "https://github.com/Souk21/REAPER-scripts-and-effects/raw/25805a1abfea3550194358ea85b6fa0a6cc2d3f4/Scripts/Rename%20FX%20Instance.lua",
+        "sha256": "0yi8f5r14jwzl9m201z3cm4805r3apigg08s5is5qyvr875a1fcc"
+      }
+    ],
+    "1.0": [
+      {
+        "path": "Scripts/Souk21 ReaPack/Scripts/Rename FX Instance.lua",
+        "url": "https://github.com/Souk21/REAPER-scripts-and-effects/raw/25805a1abfea3550194358ea85b6fa0a6cc2d3f4/Scripts/Rename%20FX%20Instance.lua",
+        "sha256": "0yi8f5r14jwzl9m201z3cm4805r3apigg08s5is5qyvr875a1fcc"
+      }
+    ]
+  },
   "Key Sequences.lua": {
     "latest": [
       {
@@ -161,22 +177,6 @@
         "path": "Scripts/Souk21 ReaPack/Scripts/Key Sequences.lua",
         "url": "https://github.com/Souk21/REAPER-scripts-and-effects/raw/9ba7c7f12ebed0a1042e233bd2470c1c77cbfa35/Scripts/Key%20Sequences.lua",
         "sha256": "0f62872d79n7ddybfxvjbl0xcfjqqhgkssdnzjcdw638kamddnjh"
-      }
-    ]
-  },
-  "Rename FX Instance.lua": {
-    "latest": [
-      {
-        "path": "Scripts/Souk21 ReaPack/Scripts/Rename FX Instance.lua",
-        "url": "https://github.com/Souk21/REAPER-scripts-and-effects/raw/25805a1abfea3550194358ea85b6fa0a6cc2d3f4/Scripts/Rename%20FX%20Instance.lua",
-        "sha256": "0yi8f5r14jwzl9m201z3cm4805r3apigg08s5is5qyvr875a1fcc"
-      }
-    ],
-    "1.0": [
-      {
-        "path": "Scripts/Souk21 ReaPack/Scripts/Rename FX Instance.lua",
-        "url": "https://github.com/Souk21/REAPER-scripts-and-effects/raw/25805a1abfea3550194358ea85b6fa0a6cc2d3f4/Scripts/Rename%20FX%20Instance.lua",
-        "sha256": "0yi8f5r14jwzl9m201z3cm4805r3apigg08s5is5qyvr875a1fcc"
       }
     ]
   },
