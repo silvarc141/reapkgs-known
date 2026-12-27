@@ -1269,23 +1269,6 @@
         "sha256": "1v7qwaz4kr0nd92q5kxzn9kz34yh0cv5cbgk52j29g5ppjgr4fwi"
       }
     ],
-    "0.17": [
-      {
-        "path": "Effects/Saike Tools/Basics/BandJoiner.jsfx",
-        "url": "https://github.com/JoepVanlier/JSFX/raw/ac8fa170f0f28a56314497abbee4e4ca9fa29077/Basics/BandJoiner.jsfx",
-        "sha256": "06ji8xvv1jpi34b0572lbd51n15g6va9665fss7591ggqw07gv00"
-      },
-      {
-        "path": "Effects/Saike Tools/Basics/BandSplitter.jsfx",
-        "url": "https://github.com/JoepVanlier/JSFX/raw/ac8fa170f0f28a56314497abbee4e4ca9fa29077/Basics/BandSplitter.jsfx",
-        "sha256": "027c2fwdimw5xc3abrfl8p6ahba9zds8ylsp0qxnrspxpisjszfj"
-      },
-      {
-        "path": "Effects/Saike Tools/Basics/BandSplitter_phasematcher.jsfx",
-        "url": "https://github.com/JoepVanlier/JSFX/raw/ac8fa170f0f28a56314497abbee4e4ca9fa29077/Basics/BandSplitter_phasematcher.jsfx",
-        "sha256": "02mvqvsfxy1j8c0h9cw49wa43iyv25hyrc96a6j4kz6kr8bqcrrj"
-      }
-    ],
     "0.16": [
       {
         "path": "Effects/Saike Tools/Basics/BandJoiner.jsfx",
@@ -1301,6 +1284,23 @@
         "path": "Effects/Saike Tools/Basics/BandSplitter_phasematcher.jsfx",
         "url": "https://github.com/JoepVanlier/JSFX/raw/49308781f04b570f7cbb8a19c11690d2b9a859b4/Basics/BandSplitter_phasematcher.jsfx",
         "sha256": "06q5j75187zicbyr9qbjfsqr0kbqz0wzbjp61h6lhxx2dwzhas54"
+      }
+    ],
+    "0.17": [
+      {
+        "path": "Effects/Saike Tools/Basics/BandJoiner.jsfx",
+        "url": "https://github.com/JoepVanlier/JSFX/raw/ac8fa170f0f28a56314497abbee4e4ca9fa29077/Basics/BandJoiner.jsfx",
+        "sha256": "06ji8xvv1jpi34b0572lbd51n15g6va9665fss7591ggqw07gv00"
+      },
+      {
+        "path": "Effects/Saike Tools/Basics/BandSplitter.jsfx",
+        "url": "https://github.com/JoepVanlier/JSFX/raw/ac8fa170f0f28a56314497abbee4e4ca9fa29077/Basics/BandSplitter.jsfx",
+        "sha256": "027c2fwdimw5xc3abrfl8p6ahba9zds8ylsp0qxnrspxpisjszfj"
+      },
+      {
+        "path": "Effects/Saike Tools/Basics/BandSplitter_phasematcher.jsfx",
+        "url": "https://github.com/JoepVanlier/JSFX/raw/ac8fa170f0f28a56314497abbee4e4ca9fa29077/Basics/BandSplitter_phasematcher.jsfx",
+        "sha256": "02mvqvsfxy1j8c0h9cw49wa43iyv25hyrc96a6j4kz6kr8bqcrrj"
       }
     ],
     "0.15": [
@@ -1924,6 +1924,50 @@
       }
     ]
   },
+  "saike_smooth.jsfx": {
+    "latest": [
+      {
+        "path": "Effects/Saike Tools/Basics/saike_smooth.jsfx",
+        "url": "https://github.com/JoepVanlier/JSFX/raw/53560d66cf4608658d305f569012eb2d43341246/Basics/saike_smooth.jsfx",
+        "sha256": "05p8y5mfymq0lcjmnb1wyi5hq567g3mkzrd37avw6w47cya732mb"
+      }
+    ],
+    "0.05": [
+      {
+        "path": "Effects/Saike Tools/Basics/saike_smooth.jsfx",
+        "url": "https://github.com/JoepVanlier/JSFX/raw/53560d66cf4608658d305f569012eb2d43341246/Basics/saike_smooth.jsfx",
+        "sha256": "05p8y5mfymq0lcjmnb1wyi5hq567g3mkzrd37avw6w47cya732mb"
+      }
+    ],
+    "0.04": [
+      {
+        "path": "Effects/Saike Tools/Basics/saike_smooth.jsfx",
+        "url": "https://github.com/JoepVanlier/JSFX/raw/d9bdca101ee37cb4faa5943bab09d481f93fcee7/Basics/saike_smooth.jsfx",
+        "sha256": "10mi3z6d7fddr29njcbfvd43dhgm6vgdsziy0d9kcr6ikfgy5vf7"
+      }
+    ],
+    "0.03": [
+      {
+        "path": "Effects/Saike Tools/Basics/saike_smooth.jsfx",
+        "url": "https://github.com/JoepVanlier/JSFX/raw/8d3794aa597685497c7b1ee050057649f3c692cd/Basics/saike_smooth.jsfx",
+        "sha256": "0sb9g9v7x3mwjsprq4b47gvwyy053abcw8k02ipvjx4daf83pnw8"
+      }
+    ],
+    "0.02": [
+      {
+        "path": "Effects/Saike Tools/Basics/saike_smooth.jsfx",
+        "url": "https://github.com/JoepVanlier/JSFX/raw/9b6165fe3f574e2a5dbb3a8066de32b8f1f2d20c/Basics/saike_smooth.jsfx",
+        "sha256": "0hx4ckpns79fnhr2kig678gk2608fvbblrbp2ps3hmp9djvlnyxw"
+      }
+    ],
+    "0.01": [
+      {
+        "path": "Effects/Saike Tools/Basics/saike_smooth.jsfx",
+        "url": "https://github.com/JoepVanlier/JSFX/raw/ecc223512bbe50018ed74cf35a8c7ba34dc36c4e/Basics/saike_smooth.jsfx",
+        "sha256": "1lfv2mh7w4f2pqga9y2kvlcvznqd646qx5qbivdycg8f4wz1r66j"
+      }
+    ]
+  },
   "Tanh_Saturator_AA.jsfx": {
     "latest": [
       {
@@ -2059,50 +2103,6 @@
         "path": "Effects/Saike Tools/Basics/Tanh_Saturator_AA.jsfx",
         "url": "https://github.com/JoepVanlier/JSFX/raw/655f392664294a7e01d0d46bb096e1617e23f3f3/Basics/Tanh_Saturator_AA.jsfx",
         "sha256": "11mmqr41f88ijig4qsi5nk8ryhjczsm69n01lwvlvn7q6551vprl"
-      }
-    ]
-  },
-  "saike_smooth.jsfx": {
-    "latest": [
-      {
-        "path": "Effects/Saike Tools/Basics/saike_smooth.jsfx",
-        "url": "https://github.com/JoepVanlier/JSFX/raw/53560d66cf4608658d305f569012eb2d43341246/Basics/saike_smooth.jsfx",
-        "sha256": "05p8y5mfymq0lcjmnb1wyi5hq567g3mkzrd37avw6w47cya732mb"
-      }
-    ],
-    "0.05": [
-      {
-        "path": "Effects/Saike Tools/Basics/saike_smooth.jsfx",
-        "url": "https://github.com/JoepVanlier/JSFX/raw/53560d66cf4608658d305f569012eb2d43341246/Basics/saike_smooth.jsfx",
-        "sha256": "05p8y5mfymq0lcjmnb1wyi5hq567g3mkzrd37avw6w47cya732mb"
-      }
-    ],
-    "0.04": [
-      {
-        "path": "Effects/Saike Tools/Basics/saike_smooth.jsfx",
-        "url": "https://github.com/JoepVanlier/JSFX/raw/d9bdca101ee37cb4faa5943bab09d481f93fcee7/Basics/saike_smooth.jsfx",
-        "sha256": "10mi3z6d7fddr29njcbfvd43dhgm6vgdsziy0d9kcr6ikfgy5vf7"
-      }
-    ],
-    "0.03": [
-      {
-        "path": "Effects/Saike Tools/Basics/saike_smooth.jsfx",
-        "url": "https://github.com/JoepVanlier/JSFX/raw/8d3794aa597685497c7b1ee050057649f3c692cd/Basics/saike_smooth.jsfx",
-        "sha256": "0sb9g9v7x3mwjsprq4b47gvwyy053abcw8k02ipvjx4daf83pnw8"
-      }
-    ],
-    "0.02": [
-      {
-        "path": "Effects/Saike Tools/Basics/saike_smooth.jsfx",
-        "url": "https://github.com/JoepVanlier/JSFX/raw/9b6165fe3f574e2a5dbb3a8066de32b8f1f2d20c/Basics/saike_smooth.jsfx",
-        "sha256": "0hx4ckpns79fnhr2kig678gk2608fvbblrbp2ps3hmp9djvlnyxw"
-      }
-    ],
-    "0.01": [
-      {
-        "path": "Effects/Saike Tools/Basics/saike_smooth.jsfx",
-        "url": "https://github.com/JoepVanlier/JSFX/raw/ecc223512bbe50018ed74cf35a8c7ba34dc36c4e/Basics/saike_smooth.jsfx",
-        "sha256": "1lfv2mh7w4f2pqga9y2kvlcvznqd646qx5qbivdycg8f4wz1r66j"
       }
     ]
   },
@@ -22005,18 +22005,18 @@
         "sha256": "0qj58b7475dd6hqswfwkr2699rr0522nap4srkgcdcvfjgicampj"
       }
     ],
-    "0.13": [
-      {
-        "path": "Effects/Saike Tools/SequencedFX/SequencedFX.jsfx",
-        "url": "https://github.com/JoepVanlier/JSFX/raw/cb4645ab33e73a6ce320a2d423e0d45bf95adfd1/SequencedFX/SequencedFX.jsfx",
-        "sha256": "0cpk2si8x64b1dfgj9ny1dyxlza6x78zi07596cjmykh41lkqchr"
-      }
-    ],
     "0.14": [
       {
         "path": "Effects/Saike Tools/SequencedFX/SequencedFX.jsfx",
         "url": "https://github.com/JoepVanlier/JSFX/raw/bbe42a75e538c79d2bae72e23c973a919ebbb68b/SequencedFX/SequencedFX.jsfx",
         "sha256": "0s208swv6v7wdj7lvyri0xqc7maslcms04m8fnv2qlzfq8xnkhph"
+      }
+    ],
+    "0.13": [
+      {
+        "path": "Effects/Saike Tools/SequencedFX/SequencedFX.jsfx",
+        "url": "https://github.com/JoepVanlier/JSFX/raw/cb4645ab33e73a6ce320a2d423e0d45bf95adfd1/SequencedFX/SequencedFX.jsfx",
+        "sha256": "0cpk2si8x64b1dfgj9ny1dyxlza6x78zi07596cjmykh41lkqchr"
       }
     ],
     "0.12": [
@@ -24676,13 +24676,6 @@
         "sha256": "1rirh2gphkzdfzc84h1r94dmnix6c6an1crb0pmmg1cz0xggrqlq"
       }
     ],
-    "0.03": [
-      {
-        "path": "Effects/Saike Tools/NOTT/nott.jsfx",
-        "url": "https://github.com/JoepVanlier/JSFX/raw/1ae9ce8830fd545c677abe0858e50a45de6f9e7b/NOTT/nott.jsfx",
-        "sha256": "1aq18y8nacf8k8x9ryxnqipcwibddkjcmin86p1nx1bvkq55mhzs"
-      }
-    ],
     "0.04": [
       {
         "path": "Effects/Saike Tools/NOTT/nott.jsfx",
@@ -24690,18 +24683,25 @@
         "sha256": "0n1hlnpfxb41fy8fnsxdnrv4ncyvx8nkllizspvl1156v50iw1fx"
       }
     ],
-    "0.02": [
-      {
-        "path": "Effects/Saike Tools/NOTT/nott.jsfx",
-        "url": "https://github.com/JoepVanlier/JSFX/raw/1a0d529187c692dc8ad1bebc87beffeebe5502f2/NOTT/nott.jsfx",
-        "sha256": "14ih1an9pd2gpg5x5dfp5gpknxppwi65jr3pssan8zdqkiq1shrw"
-      }
-    ],
     "0.01": [
       {
         "path": "Effects/Saike Tools/NOTT/nott.jsfx",
         "url": "https://github.com/JoepVanlier/JSFX/raw/6e6ae7e870c304a6e4dbabc3a8f10677d825fae0/NOTT/nott.jsfx",
         "sha256": "0qcwlp0fd7wsrincj5qw7w6wb35jril99bn7rj6k03d6z3h31s4b"
+      }
+    ],
+    "0.03": [
+      {
+        "path": "Effects/Saike Tools/NOTT/nott.jsfx",
+        "url": "https://github.com/JoepVanlier/JSFX/raw/1ae9ce8830fd545c677abe0858e50a45de6f9e7b/NOTT/nott.jsfx",
+        "sha256": "1aq18y8nacf8k8x9ryxnqipcwibddkjcmin86p1nx1bvkq55mhzs"
+      }
+    ],
+    "0.02": [
+      {
+        "path": "Effects/Saike Tools/NOTT/nott.jsfx",
+        "url": "https://github.com/JoepVanlier/JSFX/raw/1a0d529187c692dc8ad1bebc87beffeebe5502f2/NOTT/nott.jsfx",
+        "sha256": "14ih1an9pd2gpg5x5dfp5gpknxppwi65jr3pssan8zdqkiq1shrw"
       }
     ]
   },
@@ -31640,28 +31640,6 @@
         "sha256": "0ii25cyw26q4d4f045mphhhk4s6rakr34k2qrhmysp2y417lgykn"
       }
     ],
-    "0.27": [
-      {
-        "path": "Effects/Saike Tools/saike_midi_arp/midi_arp_dependencies/saike_arp_midi_handling.jsfx-inc",
-        "url": "https://github.com/JoepVanlier/JSFX/raw/fdbb7d9ef30d3998fe40be13e237b4ac0cf2d7ed/saike_midi_arp/midi_arp_dependencies/saike_arp_midi_handling.jsfx-inc",
-        "sha256": "1yf4hl59pfym1jin3g5n6qvz4bbfaq2k03a1300b215999dbpbj6"
-      },
-      {
-        "path": "Effects/Saike Tools/saike_midi_arp/midi_arp_dependencies/saike_midi_arp_gfx_funcs.jsfx-inc",
-        "url": "https://github.com/JoepVanlier/JSFX/raw/fdbb7d9ef30d3998fe40be13e237b4ac0cf2d7ed/saike_midi_arp/midi_arp_dependencies/saike_midi_arp_gfx_funcs.jsfx-inc",
-        "sha256": "18z83nqdq51rqv86jx5d0q1v4g14nyvaxmzfnflp8fnk7pw6d9v0"
-      },
-      {
-        "path": "Effects/Saike Tools/saike_midi_arp/midi_arp_dependencies/saike_midi_arp_pattern_handling.jsfx-inc",
-        "url": "https://github.com/JoepVanlier/JSFX/raw/fdbb7d9ef30d3998fe40be13e237b4ac0cf2d7ed/saike_midi_arp/midi_arp_dependencies/saike_midi_arp_pattern_handling.jsfx-inc",
-        "sha256": "13l5wnp4w29hhg30j43vh7rydr9cn52sx79n7z6ryz2lyb5ybc61"
-      },
-      {
-        "path": "Effects/Saike Tools/saike_midi_arp/saike_midi_arp.jsfx",
-        "url": "https://github.com/JoepVanlier/JSFX/raw/fdbb7d9ef30d3998fe40be13e237b4ac0cf2d7ed/saike_midi_arp/saike_midi_arp.jsfx",
-        "sha256": "1259i0cyvmgzfw2zyf4m6qlmic15x2091g951wwi5wc4apq5h0ga"
-      }
-    ],
     "0.26": [
       {
         "path": "Effects/Saike Tools/saike_midi_arp/midi_arp_dependencies/saike_arp_midi_handling.jsfx-inc",
@@ -31682,6 +31660,28 @@
         "path": "Effects/Saike Tools/saike_midi_arp/saike_midi_arp.jsfx",
         "url": "https://github.com/JoepVanlier/JSFX/raw/7143d3695c0f850ce24745c7c30f2349aa12e89c/saike_midi_arp/saike_midi_arp.jsfx",
         "sha256": "1nrd6cna6xzl1s9q5n9z12vs2wkw7hihkdwc19nh1w17iq2bmdmn"
+      }
+    ],
+    "0.27": [
+      {
+        "path": "Effects/Saike Tools/saike_midi_arp/midi_arp_dependencies/saike_arp_midi_handling.jsfx-inc",
+        "url": "https://github.com/JoepVanlier/JSFX/raw/fdbb7d9ef30d3998fe40be13e237b4ac0cf2d7ed/saike_midi_arp/midi_arp_dependencies/saike_arp_midi_handling.jsfx-inc",
+        "sha256": "1yf4hl59pfym1jin3g5n6qvz4bbfaq2k03a1300b215999dbpbj6"
+      },
+      {
+        "path": "Effects/Saike Tools/saike_midi_arp/midi_arp_dependencies/saike_midi_arp_gfx_funcs.jsfx-inc",
+        "url": "https://github.com/JoepVanlier/JSFX/raw/fdbb7d9ef30d3998fe40be13e237b4ac0cf2d7ed/saike_midi_arp/midi_arp_dependencies/saike_midi_arp_gfx_funcs.jsfx-inc",
+        "sha256": "18z83nqdq51rqv86jx5d0q1v4g14nyvaxmzfnflp8fnk7pw6d9v0"
+      },
+      {
+        "path": "Effects/Saike Tools/saike_midi_arp/midi_arp_dependencies/saike_midi_arp_pattern_handling.jsfx-inc",
+        "url": "https://github.com/JoepVanlier/JSFX/raw/fdbb7d9ef30d3998fe40be13e237b4ac0cf2d7ed/saike_midi_arp/midi_arp_dependencies/saike_midi_arp_pattern_handling.jsfx-inc",
+        "sha256": "13l5wnp4w29hhg30j43vh7rydr9cn52sx79n7z6ryz2lyb5ybc61"
+      },
+      {
+        "path": "Effects/Saike Tools/saike_midi_arp/saike_midi_arp.jsfx",
+        "url": "https://github.com/JoepVanlier/JSFX/raw/fdbb7d9ef30d3998fe40be13e237b4ac0cf2d7ed/saike_midi_arp/saike_midi_arp.jsfx",
+        "sha256": "1259i0cyvmgzfw2zyf4m6qlmic15x2091g951wwi5wc4apq5h0ga"
       }
     ],
     "0.25": [
@@ -32058,18 +32058,18 @@
         "sha256": "0axliadxbd1565xz1kmx4wlclkgxzspkwdq6is7k1hpi580rgzfz"
       }
     ],
-    "0.08": [
-      {
-        "path": "Effects/Saike Tools/saike_midi_arp/saike_midi_arp.jsfx",
-        "url": "https://github.com/JoepVanlier/JSFX/raw/3db16bc643d49dc2d8d24a248df31fdaa30eefc9/saike_midi_arp/saike_midi_arp.jsfx",
-        "sha256": "1ss6n2rnbrypph5lngl2788y2zw51lfngqxmp0pj22gz5rxxc8c2"
-      }
-    ],
     "0.06": [
       {
         "path": "Effects/Saike Tools/saike_midi_arp/saike_midi_arp.jsfx",
         "url": "https://github.com/JoepVanlier/JSFX/raw/f900c7f02b8625b1b3c3c34a2e5cf7628aa50635/saike_midi_arp/saike_midi_arp.jsfx",
         "sha256": "1cy0rdas2miznpjf50vi23pwv0gi3vp8rbf5sbw13z9zj675i7xq"
+      }
+    ],
+    "0.08": [
+      {
+        "path": "Effects/Saike Tools/saike_midi_arp/saike_midi_arp.jsfx",
+        "url": "https://github.com/JoepVanlier/JSFX/raw/3db16bc643d49dc2d8d24a248df31fdaa30eefc9/saike_midi_arp/saike_midi_arp.jsfx",
+        "sha256": "1ss6n2rnbrypph5lngl2788y2zw51lfngqxmp0pj22gz5rxxc8c2"
       }
     ],
     "0.05": [
@@ -32079,18 +32079,18 @@
         "sha256": "1x11hln4rsmc87vy54gkmwjw3500yir3m22123g5cibnmjwb2888"
       }
     ],
+    "0.01": [
+      {
+        "path": "Effects/Saike Tools/saike_midi_arp/saike_midi_arp.jsfx",
+        "url": "https://github.com/JoepVanlier/JSFX/raw/4f3238b52f5bb671f5f532235803151a047a5c6b/saike_midi_arp/saike_midi_arp.jsfx",
+        "sha256": "1r0agnvnbwmp6yn0gm0gc637dsz08h34mqpnr696gvkrnlss42ww"
+      }
+    ],
     "0.04": [
       {
         "path": "Effects/Saike Tools/saike_midi_arp/saike_midi_arp.jsfx",
         "url": "https://github.com/JoepVanlier/JSFX/raw/02ec82c0b2491eeda946a820c37c735bcda86166/saike_midi_arp/saike_midi_arp.jsfx",
         "sha256": "0m819s9ghsyr3pyglmpj4rlgkhbih289r87vw4mrgnsjwbjli5h5"
-      }
-    ],
-    "0.03": [
-      {
-        "path": "Effects/Saike Tools/saike_midi_arp/saike_midi_arp.jsfx",
-        "url": "https://github.com/JoepVanlier/JSFX/raw/4e565b5c947797160661427efd601dbf85946524/saike_midi_arp/saike_midi_arp.jsfx",
-        "sha256": "0n237r023nyr8s6bi1dxbz44rg480vlwjdjaaay154p3wlrxiikc"
       }
     ],
     "0.02": [
@@ -32100,11 +32100,11 @@
         "sha256": "08739qqaqcfmkx3mwgrsn5kha325nwlfz9ajzg2qnxvxiqwwkk93"
       }
     ],
-    "0.01": [
+    "0.03": [
       {
         "path": "Effects/Saike Tools/saike_midi_arp/saike_midi_arp.jsfx",
-        "url": "https://github.com/JoepVanlier/JSFX/raw/4f3238b52f5bb671f5f532235803151a047a5c6b/saike_midi_arp/saike_midi_arp.jsfx",
-        "sha256": "1r0agnvnbwmp6yn0gm0gc637dsz08h34mqpnr696gvkrnlss42ww"
+        "url": "https://github.com/JoepVanlier/JSFX/raw/4e565b5c947797160661427efd601dbf85946524/saike_midi_arp/saike_midi_arp.jsfx",
+        "sha256": "0n237r023nyr8s6bi1dxbz44rg480vlwjdjaaay154p3wlrxiikc"
       }
     ]
   },
